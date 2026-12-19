@@ -3,12 +3,11 @@ import { menuItems } from "common/Navigation/menuItems";
 import useContent from "common/useContent";
 import projects from "content/projects";
 import { AnimatePresence } from "framer-motion";
-import gitHubIcon from "images/gitHubIcon.webp";
-import { useEffect, useRef, useState } from "react";
+import gitHubIcon from "images/github_icon.webp";
+import { lazy, Suspense, useEffect, useRef, useState } from "react";
 import { FiChevronLeft, FiChevronRight } from "react-icons/fi";
 
 import CarouselSlide from "./CarouselSlide";
-import ProjectModal from "./ProjectModal";
 import {
   CarouselButton,
   DragLayer,
@@ -21,6 +20,8 @@ import {
   TitleWrapper,
   Wrapper,
 } from "./styled";
+
+const ProjectModal = lazy(() => import("./ProjectModal"));
 
 const Projects = ({ id }) => {
   const { projects: projectsContent } = useContent();
@@ -38,10 +39,12 @@ const Projects = ({ id }) => {
     const el = sectionRef.current;
     if (!el || typeof IntersectionObserver === "undefined") return;
 
-    const prefetch = () =>
+    const prefetch = () => {
+      void import("./ProjectModal");
       projects.forEach((p) => {
         if (p.modalImageURL) new Image().src = p.modalImageURL;
       });
+    };
 
     const observer = new IntersectionObserver(
       (entries) => {
@@ -181,21 +184,23 @@ const Projects = ({ id }) => {
           />
         ))}
       </NavDots>
-      <AnimatePresence>
-        {expandedProject && (
-          <ProjectModal
-            project={expandedProject}
-            onClose={() => setExpandedIndex(null)}
-            onPrev={() => setExpandedIndex((i) => Math.max(0, i - 1))}
-            onNext={() =>
-              setExpandedIndex((i) => Math.min(projects.length - 1, i + 1))
-            }
-            hasPrev={expandedIndex > 0}
-            hasNext={expandedIndex < projects.length - 1}
-            returnFocusRef={expandTriggerRef}
-          />
-        )}
-      </AnimatePresence>
+      <Suspense fallback={null}>
+        <AnimatePresence>
+          {expandedProject && (
+            <ProjectModal
+              project={expandedProject}
+              onClose={() => setExpandedIndex(null)}
+              onPrev={() => setExpandedIndex((i) => Math.max(0, i - 1))}
+              onNext={() =>
+                setExpandedIndex((i) => Math.min(projects.length - 1, i + 1))
+              }
+              hasPrev={expandedIndex > 0}
+              hasNext={expandedIndex < projects.length - 1}
+              returnFocusRef={expandTriggerRef}
+            />
+          )}
+        </AnimatePresence>
+      </Suspense>
     </Wrapper>
   );
 };
