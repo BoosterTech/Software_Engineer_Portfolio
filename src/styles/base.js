@@ -25,15 +25,8 @@ export const base = css`
     overflow-x: clip;
     color: var(--color-text-primary);
     font-family:
-      "Inter",
-      -apple-system,
-      BlinkMacSystemFont,
-      "Segoe UI",
-      "Roboto",
-      "Oxygen",
-      "Ubuntu",
-      "Cantarell",
-      sans-serif;
+      -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen",
+      "Ubuntu", "Cantarell", sans-serif;
     font-size: 16px;
     font-weight: 400;
     line-height: 1.6;
@@ -53,24 +46,24 @@ export const base = css`
     right: 0;
     height: 100vh;
     height: 100lvh;
-    background-image: url(${import.meta.env.BASE_URL}backgroundLight.webp);
+    background-image: url(${import.meta.env.BASE_URL}background_light.webp);
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-    z-index: -1;
+    z-index: var(--z-underlay);
   }
 
   [data-theme="dark"] body::before {
-    background-image: url(${import.meta.env.BASE_URL}backgroundDark.webp);
+    background-image: url(${import.meta.env.BASE_URL}background_dark.webp);
   }
 
   @media (max-width: ${themes.breakpoint.lg}) {
     body::before {
-      background-image: url(${import.meta.env.BASE_URL}backgroundLightMobile.webp);
+      background-image: url(${import.meta.env.BASE_URL}background_light_mobile.webp);
     }
 
     [data-theme="dark"] body::before {
-      background-image: url(${import.meta.env.BASE_URL}backgroundDarkMobile.webp);
+      background-image: url(${import.meta.env.BASE_URL}background_dark_mobile.webp);
     }
   }
 
@@ -140,6 +133,25 @@ export const base = css`
     clip: rect(0, 0, 0, 0);
     white-space: nowrap;
     border: 0;
+  }
+
+  .skip-link {
+    position: fixed;
+    top: var(--spacing-sm);
+    left: var(--spacing-sm);
+    z-index: var(--z-modal);
+    padding: var(--spacing-sm) var(--spacing-md);
+    background-color: var(--color-primary);
+    color: var(--color-on-primary);
+    border-radius: var(--radius-md);
+    font-weight: 600;
+    transform: translateY(calc(-100% - var(--spacing-md)));
+    transition: transform var(--transition-fast);
+  }
+
+  .skip-link:focus-visible {
+    transform: translateY(0);
+    color: var(--color-on-primary);
   }
 
   /* Custom scrollbar */

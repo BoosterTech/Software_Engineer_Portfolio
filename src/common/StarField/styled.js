@@ -9,8 +9,16 @@ export const StarField = styled.div`
   position: fixed;
   inset: 0;
   pointer-events: none;
-  z-index: -1;
+  z-index: var(--z-underlay);
   overflow: hidden;
+  /* Stars are a night-sky motif: light theme (default, no data-theme attr)
+     hides the whole field — invisible stars would still cost nothing to
+     render either way since display:none skips layout/animation entirely. */
+  display: none;
+
+  [data-theme="dark"] & {
+    display: block;
+  }
 
   span {
     position: absolute;

@@ -89,12 +89,18 @@ export const es = {
     headerAccent: "contacto",
     contactParagraph: "Construyamos algo increíble juntos.",
   },
+  error: {
+    title: "Algo salió mal",
+    message: "Se produjo un error inesperado. Recarga la página.",
+    reloadLabel: "Recargar página",
+  },
   footer: {
     tagline: "Excelencia en ingeniería a través del código y el diseño.",
     rightsReserved: "Todos los derechos reservados.",
   },
   nav: {
     mainAriaLabel: "Navegación principal",
+    skipLinkLabel: "Saltar al contenido",
     menuToggleLabel: "Alternar menú de navegación",
     themeToggleLabel: "Cambiar modo oscuro",
     languageGroupLabel: "Selector de idioma",
@@ -107,6 +113,7 @@ export const es = {
     shareError: "No se pudo copiar el enlace",
   },
   projects: {
+    // No ȷ stylization in Spanish — regular "y", so the $lang nudge defaults to none.
     header: "Proyectos",
     regionLabel: "Carrusel de proyectos",
     previousLabel: "Proyecto anterior",

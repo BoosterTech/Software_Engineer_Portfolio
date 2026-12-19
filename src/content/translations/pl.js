@@ -95,12 +95,18 @@ export const pl = {
     headerAccent: "do mnie",
     contactParagraph: "Stwórzmy razem coś wyjątkowego.",
   },
+  error: {
+    title: "Coś poszło nie tak",
+    message: "Wystąpił nieoczekiwany błąd. Odśwież stronę.",
+    reloadLabel: "Odśwież stronę",
+  },
   footer: {
     tagline: "Doskonałość inżynieryjna w kodzie i designie.",
     rightsReserved: "Wszelkie prawa zastrzeżone.",
   },
   nav: {
     mainAriaLabel: "Nawigacja główna",
+    skipLinkLabel: "Przejdź do treści",
     menuToggleLabel: "Przełącz menu nawigacji",
     themeToggleLabel: "Przełącz tryb ciemny",
     languageGroupLabel: "Selektor języka",
@@ -113,6 +119,8 @@ export const pl = {
     shareError: "Nie udało się skopiować linku",
   },
   projects: {
+    // Intentional brand glyph: ȷ is U+0237 (dotless j), not a typo. Per-language
+    // optical nudges live in Projects/styled.js `Header` ($lang transforms).
     header: "Proȷekty",
     regionLabel: "Karuzela projektów",
     previousLabel: "Poprzedni projekt",

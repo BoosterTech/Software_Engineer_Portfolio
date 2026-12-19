@@ -23,7 +23,7 @@ export const Slide = styled(m.div)`
   ${({ $isActive, $position }) =>
     $isActive
       ? css`
-          z-index: 2;
+          z-index: var(--z-raised);
           border-color: var(--color-primary);
           box-shadow: 0 8px 24px rgba(var(--color-primary-rgb), 0.18);
         `
@@ -78,7 +78,7 @@ export const Overlay = styled(m.div)`
 
 export const BottomBar = styled.div`
   position: relative;
-  z-index: 1;
+  z-index: var(--z-content);
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -102,7 +102,7 @@ export const BottomRow = styled.div`
 
 export const CTAContainer = styled.div`
   position: relative;
-  z-index: 1;
+  z-index: var(--z-content);
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -156,7 +156,7 @@ export const ExpandButton = styled.button`
   position: absolute;
   top: var(--spacing-sm);
   right: var(--spacing-sm);
-  z-index: 4;
+  z-index: var(--z-float);
   width: 32px;
   height: 32px;
   border-radius: 50%;
@@ -185,9 +185,5 @@ export const ExpandButton = styled.button`
   svg {
     width: 14px;
     height: 14px;
-  }
-
-  @media (max-width: ${({ theme }) => theme.breakpoint.lg}) {
-    display: none;
   }
 `;

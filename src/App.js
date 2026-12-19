@@ -1,4 +1,5 @@
 import { useLanguage } from "common/LanguageProvider";
+import useContent from "common/useContent";
 import { useEffect } from "react";
 
 import Main from "./common/Main";
@@ -13,6 +14,7 @@ import Projects from "./features/portfolio/Projects";
 
 const App = () => {
   const { language } = useLanguage();
+  const { nav } = useContent();
 
   useEffect(() => {
     const id = window.location.hash.slice(1);
@@ -25,9 +27,12 @@ const App = () => {
 
   return (
     <>
-      <StarField />
+      <a className="skip-link" href="#main-content">
+        {nav.skipLinkLabel}
+      </a>
+      <StarField aria-hidden="true" />
       <Navigation />
-      <Main>
+      <Main id="main-content">
         <Home id={menuItems[language][0].slug} />
         <About id={menuItems[language][1].slug} />
         <Projects id={menuItems[language][2].slug} />

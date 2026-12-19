@@ -43,6 +43,10 @@ export const gradientDrift = css`
     animation: ${gradientFade} 15s ease-in-out infinite;
     pointer-events: none;
 
+    @media (prefers-reduced-motion: reduce) {
+      animation: none;
+    }
+
     @media (forced-colors: active) {
       content: none;
     }
