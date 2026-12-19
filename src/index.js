@@ -4,6 +4,7 @@ import ReactDOM from "react-dom/client";
 import { ThemeProvider } from "styled-components";
 
 import App from "./App";
+import ErrorBoundary from "./common/ErrorBoundary";
 import { LanguageProvider } from "./common/LanguageProvider";
 import { ThemeModeProvider } from "./common/ThemeModeProvider";
 import { GlobalStyles } from "./GlobalStyles";
@@ -21,7 +22,9 @@ root.render(
               INEFFECTIVE_DYNAMIC_IMPORT). `strict` turns the m.*-only
               convention into a dev-time error instead of a silent regression. */}
           <LazyMotion features={domMax} strict>
-            <App />
+            <ErrorBoundary>
+              <App />
+            </ErrorBoundary>
           </LazyMotion>
         </ThemeProvider>
       </ThemeModeProvider>
