@@ -1,12 +1,12 @@
 import useContent from "common/useContent";
-import nextIcon from "images/nextIcon.webp";
-import reactIcon from "images/React_wordmark_light.svg";
-import reactQueryIcon from "images/reactQueryIcon.webp";
+import nextIcon from "images/next_icon.webp";
+import reactQueryIcon from "images/react_query_icon.webp";
+import reactIcon from "images/react_wordmark_light.svg";
 import reduxIcon from "images/redux.svg";
-import styledComponentsIcon from "images/styledcomponents.webp";
-import supabaseIcon from "images/Supabase_wordmark_light.svg";
-import typeScriptIcon from "images/typeScriptIcon.webp";
-import vercelIcon from "images/vercelIcon.webp";
+import styledComponentsIcon from "images/styled_components.webp";
+import supabaseIcon from "images/supabase_wordmark_light.svg";
+import typeScriptIcon from "images/typescript_icon.webp";
+import vercelIcon from "images/vercel_icon.webp";
 import {
   FaBolt,
   FaExpandArrowsAlt,

@@ -26,7 +26,7 @@ import {
 import TalkingPortrait from "./TalkingPortrait";
 import { ToolsShowcase } from "./ToolsShowcase";
 
-const profileImage = `${import.meta.env.BASE_URL}profileImage.webp`;
+const profileImage = `${import.meta.env.BASE_URL}profile_image.webp`;
 const lightProfileImage = `${import.meta.env.BASE_URL}light_theme_profile.webp`;
 
 const Home = ({ id }) => {
