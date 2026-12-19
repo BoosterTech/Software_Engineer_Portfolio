@@ -17,7 +17,7 @@ module.exports = {
         "cumulative-layout-shift": ["error", { maxNumericValue: 0.05 }],
         "total-blocking-time": ["error", { maxNumericValue: 2000 }],
         "total-byte-weight": ["error", { maxNumericValue: 300 * 1024 }],
-        "categories:performance": ["error", { minScore: 0.6 }],
+        "categories:performance": ["error", { minScore: 0.7 }],
       },
     },
     upload: {
