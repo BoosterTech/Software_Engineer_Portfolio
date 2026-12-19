@@ -43,6 +43,9 @@ export const Header = styled.h2`
   position: relative;
   padding-bottom: 0.3em;
   padding-left: 16px;
+  /* The heading spells "Proȷects"/"Proȷekty" with U+0237 (dotless j) — an
+     intentional brand glyph, not a typo. Its side bearings differ from j,
+     so the per-language nudges below optically recenter the heading. */
   transform: ${({ $lang }) =>
     $lang === "English"
       ? "translateX(0px)"
@@ -67,6 +70,7 @@ export const Header = styled.h2`
   }
 
   @media (max-width: ${({ theme }) => theme.breakpoint.lg}) {
+    /* Same ȷ compensation, smaller optical offset at mobile size. */
     transform: ${({ $lang }) =>
       $lang === "English"
         ? "translateX(0px)"
@@ -130,6 +134,10 @@ export const ProjectIcon = styled.img`
     height: 70px;
     margin-bottom: calc(-3 * var(--spacing-sm));
   }
+
+  @media (prefers-reduced-motion: reduce) {
+    animation: none;
+  }
 `;
 
 export const ProjectsTrack = styled.div`
@@ -161,7 +169,7 @@ export const CarouselButton = styled.button`
   ${({ $left }) =>
     $left ? "left: var(--spacing-md)" : "right: var(--spacing-md)"};
   transform: translateY(-50%);
-  z-index: 10;
+  z-index: var(--z-sticky);
   display: flex;
   align-items: center;
   justify-content: center;

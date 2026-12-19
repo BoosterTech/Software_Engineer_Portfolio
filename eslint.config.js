@@ -46,8 +46,6 @@ module.exports = [
     settings: { react: { version: "detect" } },
     rules: {
       // Bare src/ specifiers (jsconfig baseUrl) resolve via vite.config's
-      // src-absolute-imports plugin — the node resolver can't see them.
-      // Bare src/ specifiers (jsconfig baseUrl) resolve via vite.config's
       // resolve.alias — the node resolver can't see them.
       "import/no-unresolved": "off",
       // Export-map rules crash: typescript is installed (for madge) so the

@@ -15,13 +15,6 @@
  */
 
 /**
- * @typedef {Object} LocalizedRecord
- * @property {string} English
- * @property {string} Polish
- * @property {string} Spanish
- */
-
-/**
  * @typedef {Object} Project
  * @property {LocalizedText} title
  * @property {LocalizedText} description
@@ -31,10 +24,7 @@
  * @property {string} GitHubRepoURL
  * @property {LocalizedText} [GitHubPagesURLTag]
  * @property {LocalizedText} [GitHubRepoURLTag]
- * @property {boolean} [inverted]
- * @property {boolean} [border]
  * @property {string} [variant]
- * @property {string} [available]
  * @property {string[]} [technologies]
  */
 
@@ -49,8 +39,4 @@
 /**
  * @typedef {Object} LanguageState
  * @property {Language} language
- */
-
-/**
- * @typedef {Object} GeneralState
  */

@@ -6,10 +6,10 @@ import {
   PortraitCaption,
   PortraitPlayButton,
   PortraitVideo,
-} from "./homeStyles";
+} from "./portraitStyles";
 
-const TALKING_PORTRAIT_SRC = `${import.meta.env.BASE_URL}talking-portrait/profile-dark-en.mp4`;
-const TALKING_PORTRAIT_CAPTIONS = `${import.meta.env.BASE_URL}talking-portrait/profile-dark-en.vtt`;
+const TALKING_PORTRAIT_SRC = `${import.meta.env.BASE_URL}talking_portrait/profile_dark_en.mp4`;
+const TALKING_PORTRAIT_CAPTIONS = `${import.meta.env.BASE_URL}talking_portrait/profile_dark_en.vtt`;
 const CAPTION_LINGER_MS = 3500;
 const CAPTION_FADE_MS = 500;
 

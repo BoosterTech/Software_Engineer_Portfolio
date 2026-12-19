@@ -21,7 +21,7 @@ export const Wrapper = styled.section`
   -webkit-backdrop-filter: blur(20px);
   position: relative;
   overflow: hidden;
-  z-index: 1;
+  z-index: var(--z-content);
   animation: ${fadeInUp} 0.8s ease-out;
 
   &::before {
@@ -113,7 +113,7 @@ export const Header = styled.h2`
   margin: 0 0 var(--spacing-sm) 0;
   color: var(--color-off-white);
   position: relative;
-  z-index: 1;
+  z-index: var(--z-content);
 
   span {
     display: inline-block;
@@ -143,7 +143,7 @@ export const Subtitle = styled.p`
   margin: 0 auto var(--spacing-2xl) auto;
   max-width: 520px;
   position: relative;
-  z-index: 1;
+  z-index: var(--z-content);
 
   @media (max-width: ${({ theme }) => theme.breakpoint.md}) {
     margin-bottom: var(--spacing-xl);
@@ -155,7 +155,7 @@ export const CardsGrid = styled.div`
   grid-template-columns: repeat(4, 1fr);
   gap: var(--spacing-lg);
   position: relative;
-  z-index: 1;
+  z-index: var(--z-content);
   text-align: left;
 
   @media (max-width: ${({ theme }) => theme.breakpoint.lg}) {
