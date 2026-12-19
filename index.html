@@ -17,7 +17,7 @@
         link.as = "image";
         link.type = "image/webp";
         link.href =
-          "./" + (dark ? "profileImage.webp" : "light_theme_profile.webp");
+          "./" + (dark ? "profile_image.webp" : "light_theme_profile.webp");
         link.setAttribute("fetchpriority", "high");
         document.head.appendChild(link);
       })();
@@ -42,6 +42,9 @@
       content="AI-directed engineering and modern web applications — Trim, Ireland."
     />
     <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="pl_PL" />
+    <meta property="og:locale:alternate" content="es_ES" />
     <meta
       property="og:url"
       content="https://boostertech.github.io/Software_Engineer_Portfolio/"
@@ -75,6 +78,45 @@
     />
     <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
     <link rel="manifest" href="./manifest.json" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Person",
+            "@id": "https://boostertech.github.io/Software_Engineer_Portfolio/#person",
+            "name": "Dariusz Podczasik",
+            "url": "https://boostertech.github.io/Software_Engineer_Portfolio/",
+            "jobTitle": "Software Engineer",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Trim",
+              "addressCountry": "IE"
+            },
+            "sameAs": [
+              "https://github.com/BoosterTech",
+              "https://www.linkedin.com/in/Dariusz-Podczasik"
+            ],
+            "knowsAbout": [
+              "React",
+              "JavaScript",
+              "TypeScript",
+              "Next.js",
+              "Frontend Development",
+              "AI-assisted Engineering"
+            ]
+          },
+          {
+            "@type": "ProfilePage",
+            "mainEntity": {
+              "@id": "https://boostertech.github.io/Software_Engineer_Portfolio/#person"
+            },
+            "name": "Dariusz Podczasik Portfolio",
+            "url": "https://boostertech.github.io/Software_Engineer_Portfolio/"
+          }
+        ]
+      }
+    </script>
     <title>Dariusz Podczasik Portfolio</title>
   </head>
   <body>
