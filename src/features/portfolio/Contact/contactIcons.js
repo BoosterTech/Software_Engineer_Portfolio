@@ -1,7 +1,7 @@
-import emailIcon from "images/emailIcon.webp";
-import gitHubIcon from "images/gitHubIcon.webp";
-import linkedInIcon from "images/linkedInIcon.webp";
-import whatsAppIcon from "images/whatsappIcon.webp";
+import emailIcon from "images/email_icon.webp";
+import gitHubIcon from "images/github_icon.webp";
+import linkedInIcon from "images/linkedin_icon.webp";
+import whatsAppIcon from "images/whatsapp_icon.webp";
 
 export const icons = [
   {
@@ -9,7 +9,7 @@ export const icons = [
     iconWidth: 72,
     iconHeight: 72,
     id: "whatsApp",
-    link: "https://wa.me/003530862013944",
+    link: "https://wa.me/353862013944",
     name: "WhatsApp",
     label: {
       English: "Chat with me instantly",

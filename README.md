@@ -49,6 +49,7 @@ Check out my portfolio: [Derek.dev](https://boostertech.github.io/Software_Engin
 - Content: all UI copy lives in `src/content/translations/` (English/Polish/Spanish parity enforced by `translations.test.js`), including `home.toolsShowcase` for the technology section; `projects.js` remains a single module under the size-check exclusion.
 - Color-token guard: `npm run check:colors` runs in CI and fails the build if any hardcoded colors are found in any `src/**/*.js` or `src/**/*.jsx` file (with an allowlist for `tokens.js`, `contactIcons.js`, and `animations.js`).
 - Circular-dependency guard: `npm run check:circular` (via `madge`) runs in CI and fails the build if any import cycles are introduced.
+- Asset-reference guard: `npm run check:assets` runs in CI and fails the build if any `import.meta.env.BASE_URL` reference in `src/`, asset URL in `index.html`/`public/*.html`, manifest icon, or robots.txt `Sitemap:` line points at a file missing from `public/`.
 - Bundle-impact gate: PR template requires `npm run build && npm run bundle:check` and confirmation that the total gzipped bundle stays under the 250 KB budget.
 - Fixed section slugs: `home`, `about`, `projects`, `contact` are used for `react-scroll` anchors in all languages.
 - Quality gates: `npm run test:coverage` enforces the 70% Vitest coverage thresholds in CI (80 tests across 13 suites), `npm run test:e2e` runs 17 Playwright specs on Chromium + WebKit (34 tests) against the production `build/` served on port 3100 by `scripts/serve-e2e.js` (requires `npm run build` first), and `npm run lighthouse:check` audits the production build against the budgets in `.lighthouserc.js` — median of 3 runs, asserting LCP ≤ 3.5s, CLS ≤ 0.05, TBT ≤ 2s, total byte weight ≤ 300 KiB, and performance score ≥ 0.6.
@@ -58,7 +59,7 @@ Check out my portfolio: [Derek.dev](https://boostertech.github.io/Software_Engin
 
 ## 🚀 Projects Showcase
 
-### � WTM AI Music Generation Website
+### 🎵 WTM AI Music Generation Website
 
 - **Description**: Production-grade SaaS platform for generating and managing AI-generated music.
 - **Tech Stack**: Next.js 16, React 19, TypeScript.
@@ -71,7 +72,7 @@ Check out my portfolio: [Derek.dev](https://boostertech.github.io/Software_Engin
 - **Live Demo**: [The Paradise Lodge](https://paradise-lodge-web.vercel.app)
 - **GitHub Repo**: [ParadiseLodge-website](https://github.com/BoosterTech/ParadiseLodge-website)
 
-### �🎥 Movies Browser
+### 🎥 Movies Browser
 
 - **Description**: A movie search app with detailed information on movies, cast, and crew.
 - **Tech Stack**: React, Redux, React Router, Axios, Styled-Components.
@@ -89,8 +90,8 @@ Check out my portfolio: [Derek.dev](https://boostertech.github.io/Software_Engin
 
 - **Description**: A real-time currency converter using data from the European Central Bank.
 - **Tech Stack**: React, Axios, Styled-Components.
-- **Live Demo**: [Currency Converter](https://boostertech.github.io/Currency-Converter-Fetch-Module-12/)
-- **GitHub Repo**: [Currency-Converter-Fetch](https://github.com/BoosterTech/Currency-Converter-Fetch-Module-12)
+- **Live Demo**: [Currency Converter](https://boostertech.github.io/Currency-Converter/)
+- **GitHub Repo**: [Currency-Converter](https://github.com/BoosterTech/Currency-Converter)
 
 ### ❓ React Quiz App
 
