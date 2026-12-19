@@ -211,6 +211,11 @@ backend, no API layer, no auth, no database, no state library. Keep it that way.
   pixels and mid-fade opacity produces flaky contrast reads. Scan dark theme
   via `addInitScript(localStorage.theme = "dark")`, not the toggle — the
   bootstrap applies it pre-paint with zero transition
+- Local WebKit on Windows is flaky: Playwright-WebKit reports click targets
+  as "not stable" and times out even though bounding boxes are provably
+  static (infinite CSS animations keep `getAnimations()` non-settled).
+  CI on Ubuntu is the authoritative WebKit run — treat local Windows-WebKit
+  timeouts as environmental unless CI reproduces them
 
 ## Verify before committing
 
@@ -221,6 +226,8 @@ npm run lint         # eslint . — whole repo; env blocks in eslint.config.js
 npm run format:check # prettier --check . — whole repo
 npm run check:colors
 npm run check:circular
+npm run check:assets # every public/ reference must resolve — guards the
+                     # regression class that shipped a broken CV link
 npm run size-check
 npm run build       # before shipping UI changes
 npm run test:e2e    # needs the build above; serves it via scripts/serve-e2e.js
@@ -239,9 +246,9 @@ barely touched, it's stale CRLF on disk — re-checkout or `prettier --write`.
   workaround died with react-scripts; installs resolve strictly now.)
 - Quality-gate tools are pinned devDeps (`prettier`, `@lhci/cli`);
   `depcheck` stays CI-only via `npx --yes depcheck@<pinned>` in `ci.yml`.
-- Never run `npm audit fix --force` — the remaining advisories are dev-only
-  transitives of `@lhci/cli` (already latest); force downgrades it to 0.1.0
-  and the install dies on a missing `master` git ref anyway
+- Never run `npm audit fix --force` — force resolves to incompatible major
+  downgrades (historically: `@lhci/cli` → 0.1.0 with a missing `master` git
+  ref). Plain `npm audit fix` is fine and currently leaves 0 vulnerabilities
 
 ## Commits
 
