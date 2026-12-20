@@ -51,6 +51,9 @@ const jsxInJs = {
 // CSP via <meta> (GitHub Pages can't send headers). Injected build-only: the
 // dev server needs ws:// HMR + /@vite/client, which a shipped policy would
 // break — so index.html stays clean in dev and gets the policy in dist.
+// No upgrade-insecure-requests: every asset is same-origin relative and
+// WebKitGTK applies UIR even to http://localhost (bugs.webkit.org/250776),
+// which 404'd all e2e subresources on CI. Pages is https-only anyway.
 const cspMeta = {
   name: "csp-meta",
   apply: "build",
@@ -68,7 +71,6 @@ const cspMeta = {
       "frame-src 'none'",
       "base-uri 'self'",
       "form-action 'none'",
-      "upgrade-insecure-requests",
     ].join("; ");
     return html.replace(
       '<meta charset="utf-8" />',
