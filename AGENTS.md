@@ -208,7 +208,10 @@ backend, no API layer, no auth, no database, no state library. Keep it that way.
 - `e2e/accessibility.spec.js` runs `@axe-core/playwright` scans (wcag2a/2aa/
   21a/21aa) on key app states — new violations fail the suite. Before
   `analyze()`, wait for finite animations to finish: axe samples rendered
-  pixels and mid-fade opacity produces flaky contrast reads. Scan dark theme
+  pixels and mid-fade opacity produces flaky contrast reads. The poll can't
+  see the infinite `gradientDrift` ::before crossfade on `data-text` accents —
+  `scan()` freezes it via a `[data-text]::before` style tag or contrast
+  flakes mid-fade (verified: 3 false-positives on webkit CI). Scan dark theme
   via `addInitScript(localStorage.theme = "dark")`, not the toggle — the
   bootstrap applies it pre-paint with zero transition
 - Local WebKit on Windows is flaky: Playwright-WebKit reports click targets

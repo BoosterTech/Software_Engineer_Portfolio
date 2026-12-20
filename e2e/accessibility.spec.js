@@ -31,6 +31,14 @@ const scan = async (page) => {
       { timeout: 15_000 }
     )
     .toBe(true);
+  // gradientDrift's ::before text clone crossfades infinitely (excluded from
+  // the wait above), so axe can sample accent text mid-fade as a dimmer
+  // blended color — verified flake: 3 contrast false-positives on webkit CI.
+  // Killing the animation restores the clone's base opacity:0, leaving the
+  // element's own static gradient text — the reduced-motion resting state.
+  await page.addStyleTag({
+    content: "[data-text]::before { animation: none !important; }",
+  });
   const results = await new AxeBuilder({ page })
     .withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"])
     .analyze();
