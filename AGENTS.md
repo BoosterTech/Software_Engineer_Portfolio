@@ -211,7 +211,11 @@ backend, no API layer, no auth, no database, no state library. Keep it that way.
   pixels and mid-fade opacity produces flaky contrast reads. The poll can't
   see the infinite `gradientDrift` ::before crossfade on `data-text` accents —
   `scan()` freezes it via a `[data-text]::before` style tag or contrast
-  flakes mid-fade (verified: 3 false-positives on webkit CI). Scan dark theme
+  flakes mid-fade (verified: 3 false-positives on webkit CI). It also can't
+  see fm springs (JS/rAF-driven, not WAAPI) — `src/index.js` sets
+  `MotionGlobalConfig.skipAnimations` under `navigator.webdriver` so e2e
+  never samples elements mid-fade (Playwright sets webdriver; users don't).
+  Scan dark theme
   via `addInitScript(localStorage.theme = "dark")`, not the toggle — the
   bootstrap applies it pre-paint with zero transition
 - Local WebKit on Windows is flaky: Playwright-WebKit reports click targets
