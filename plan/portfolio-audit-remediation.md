@@ -7,7 +7,7 @@ P3 informational.
 
 **Verdict summary:** CONDITIONAL PASS at audit time — excellent engineering
 baseline with one production P0 (CV link 404 for ~2.5 months). All P0–P6 plan
-items shipped across 16 atomic commits; verification: 83/83 unit tests
+items shipped across 19 atomic commits; verification: 83/83 unit tests
 (~90% stmts coverage), 34 e2e (17 specs × Chromium + WebKit, incl. 5 axe
 scans), all quality gates green, npm audit 39 → 0 vulns, Lighthouse median
 perf 0.85 (a11y/bp/seo 1.00, LCP 2.8s, TBT 400ms, CLS 0, 291 KiB).
@@ -52,8 +52,10 @@ perf 0.85 (a11y/bp/seo 1.00, LCP 2.8s, TBT 400ms, CLS 0, 291 KiB).
   flat-config settings object — silences the per-file warning outside src
 - `b31b8d6` docs: playbook CI-engine claim corrected, `bundle:check` added
   to the AGENTS.md verify block, this record created
+- `28c2fcb` docs: record the CI-caught defects in AGENTS.md, playbook,
+  README + this file
 
-## Defects caught by CI post-PR (both fixed)
+## Defects caught by CI post-PR (all fixed)
 
 - `5231b0f` fix(repo): **case-only renames never reached the index** —
   `git mv` on case-insensitive Windows left
@@ -69,6 +71,14 @@ perf 0.85 (a11y/bp/seo 1.00, LCP 2.8s, TBT 400ms, CLS 0, 291 KiB).
   removed — every asset is same-origin relative and Pages is https-only,
   so it bought nothing on prod. Landmine recorded in AGENTS.md, the
   playbook Future guidance, and the `csp-meta` plugin comment.
+- `c49354f` + `e92947b` fix(e2e): **axe contrast flakes** — axe sampled
+  `data-text` accent elements mid-fade and computed blended foregrounds
+  (e.g. `#163d65` on `#0a0f1c` = 1.72). Two mechanisms, two fixes:
+  `scan()` now freezes the infinite `gradientDrift` `::before` crossfade
+  via `addStyleTag`, and `src/index.js` sets
+  `MotionGlobalConfig.skipAnimations` under `navigator.webdriver` —
+  fm springs are JS/rAF-driven so the getAnimations settle-poll never
+  saw them. Playwright sets webdriver in both engines; users don't.
 
 ## Deliberately deferred (decision record)
 
