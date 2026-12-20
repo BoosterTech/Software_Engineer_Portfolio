@@ -58,7 +58,7 @@ export const Dropdown = styled.div`
     opacity var(--transition-fast),
     transform var(--transition-fast),
     visibility var(--transition-fast);
-  z-index: 1001;
+  z-index: var(--z-nav-menu);
 
   &.open {
     opacity: 1;

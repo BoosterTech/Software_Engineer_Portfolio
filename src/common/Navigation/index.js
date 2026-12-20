@@ -184,7 +184,6 @@ const Navigation = () => {
         smooth={true}
         offset={menuItems[language][0].offset}
         duration={700}
-        key={1}
         onClick={handleClick}
       >
         <DevWrapper data-text="Derek.dev">
@@ -197,6 +196,7 @@ const Navigation = () => {
           return (
             <StyledScrollLink
               className={activeId === item.slug ? "active" : undefined}
+              aria-current={activeId === item.slug ? "location" : undefined}
               data-testid={`nav-link-${item.slug}`}
               href={`#${item.slug}`}
               to={item.slug}
@@ -205,7 +205,7 @@ const Navigation = () => {
               duration={700}
               key={index}
             >
-              <StyledListItem key={index}>
+              <StyledListItem>
                 {activeId === item.slug && (
                   <ActivePill
                     layoutId={shouldReduceMotion ? undefined : "nav-pill"}
@@ -239,6 +239,7 @@ const Navigation = () => {
           return (
             <MobileNavItem
               className={activeId === item.slug ? "active" : undefined}
+              aria-current={activeId === item.slug ? "location" : undefined}
               href={`#${item.slug}`}
               to={item.slug}
               smooth={true}

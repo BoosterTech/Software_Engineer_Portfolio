@@ -126,6 +126,18 @@ export const tokens = css`
     --nav-height: 64px;
     --nav-height-mobile: 80px;
     --breakpoint-xl2: 1100px;
+
+    /* Stacking scale — the only sanctioned z-index values */
+    --z-underlay: -1;
+    --z-base: 0;
+    --z-content: 1;
+    --z-raised: 2;
+    --z-media: 3;
+    --z-float: 4;
+    --z-sticky: 10;
+    --z-nav: 1000;
+    --z-nav-menu: 1001;
+    --z-modal: 1100;
   }
 
   [data-theme="dark"] {

@@ -91,7 +91,7 @@ describe("Projects", () => {
     expect(activeDotIndex()).toBe(0);
   });
 
-  it("opens the modal from the active slide expand button", () => {
+  it("opens the modal from the active slide expand button", async () => {
     renderWithProviders(<Projects id="projects" />);
 
     fireEvent.click(
@@ -101,11 +101,15 @@ describe("Projects", () => {
     );
 
     expect(
-      screen.getByRole("dialog", { name: projects[1].title.English })
+      await screen.findByRole(
+        "dialog",
+        { name: projects[1].title.English },
+        { timeout: 5000 }
+      )
     ).toBeInTheDocument();
   });
 
-  it("navigates between projects inside the modal", () => {
+  it("navigates between projects inside the modal", async () => {
     renderWithProviders(<Projects id="projects" />);
 
     fireEvent.click(
@@ -113,13 +117,17 @@ describe("Projects", () => {
         name: `Expand ${projects[1].title.English}`,
       })
     );
-    const dialog = screen.getByRole("dialog");
+    const dialog = await screen.findByRole("dialog", {}, { timeout: 5000 });
     fireEvent.click(
       within(dialog).getByRole("button", { name: "Next project" })
     );
 
     expect(
-      screen.getByRole("dialog", { name: projects[2].title.English })
+      await screen.findByRole(
+        "dialog",
+        { name: projects[2].title.English },
+        { timeout: 5000 }
+      )
     ).toBeInTheDocument();
   });
 
@@ -131,7 +139,9 @@ describe("Projects", () => {
         name: `Expand ${projects[1].title.English}`,
       })
     );
-    fireEvent.click(screen.getByRole("button", { name: "Close" }));
+    fireEvent.click(
+      await screen.findByRole("button", { name: "Close" }, { timeout: 5000 })
+    );
 
     await waitFor(() =>
       expect(screen.queryByRole("dialog")).not.toBeInTheDocument()

@@ -1,5 +1,5 @@
 const fs = require("fs");
-const buf = fs.readFileSync("public/talking-portrait/profile-dark-en.mp4");
+const buf = fs.readFileSync("public/talking_portrait/profile_dark_en.mp4");
 const N = buf.length;
 console.log("FILE SIZE:", N, "=", (N / 1048576).toFixed(2), "MB");
 

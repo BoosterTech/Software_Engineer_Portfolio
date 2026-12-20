@@ -80,7 +80,7 @@ export const ComingSoonBadge = styled(m.div)`
           bottom: var(--spacing-md);
           left: 50%;
           transform: translateX(-50%);
-          z-index: 3;
+          z-index: var(--z-media);
         `}
 
   @media (prefers-reduced-motion: reduce) {

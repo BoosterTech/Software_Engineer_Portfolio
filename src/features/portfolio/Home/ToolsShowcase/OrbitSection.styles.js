@@ -21,7 +21,7 @@ export const LinesSvg = styled.svg`
   inset: 0;
   width: 100%;
   height: 100%;
-  z-index: 0;
+  z-index: var(--z-base);
   pointer-events: none;
   overflow: visible;
 
@@ -37,13 +37,13 @@ export const CenterWrapper = styled.div`
   width: ${({ $size }) => $size}px;
   height: ${({ $size }) => $size}px;
   transform: translate(-50%, -50%);
-  z-index: 2;
+  z-index: var(--z-raised);
   pointer-events: none;
 `;
 
 export const CenterNode = styled(m.div)`
   position: relative;
-  z-index: 1;
+  z-index: var(--z-content);
   width: 100%;
   height: 100%;
   border-radius: 50%;
@@ -78,7 +78,7 @@ export const TechCardWrapper = styled.div`
   left: 50%;
   width: ${({ $width }) => $width}px;
   height: ${({ $height }) => $height}px;
-  z-index: 2;
+  z-index: var(--z-raised);
   pointer-events: none;
 `;
 
@@ -88,6 +88,10 @@ export const TechCardFloat = styled.div`
   will-change: transform;
   animation: ${float} 4s ease-in-out infinite;
   animation-delay: ${({ $delay }) => $delay}s;
+
+  @media (prefers-reduced-motion: reduce) {
+    animation: none;
+  }
 `;
 
 export const TechCard = styled(m.div)`

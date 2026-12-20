@@ -27,7 +27,7 @@ export const Wrapper = styled.footer`
       transparent
     );
     box-shadow: 0 0 20px rgba(var(--color-cyan-rgb), 0.6);
-    z-index: 2;
+    z-index: var(--z-raised);
   }
 
   @media (prefers-reduced-motion: reduce) {
@@ -48,7 +48,7 @@ export const Container = styled.div`
   gap: var(--spacing-sm) var(--spacing-lg);
   align-items: center;
   position: relative;
-  z-index: 1;
+  z-index: var(--z-content);
 
   @media (max-width: ${({ theme }) => theme.breakpoint.sm}) {
     grid-template-columns: 1fr;

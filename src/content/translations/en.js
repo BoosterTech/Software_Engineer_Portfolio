@@ -87,12 +87,18 @@ A Software Engineer focused on building modern web applications and AI-powered S
     headerAccent: "Connect",
     contactParagraph: "Let's build something great together.",
   },
+  error: {
+    title: "Something went wrong",
+    message: "An unexpected error occurred. Please reload the page.",
+    reloadLabel: "Reload page",
+  },
   footer: {
     tagline: "Engineering excellence through code and design.",
     rightsReserved: "All rights reserved.",
   },
   nav: {
     mainAriaLabel: "Main navigation",
+    skipLinkLabel: "Skip to main content",
     menuToggleLabel: "Toggle navigation menu",
     themeToggleLabel: "Toggle dark mode",
     languageGroupLabel: "Language selector",
@@ -105,6 +111,8 @@ A Software Engineer focused on building modern web applications and AI-powered S
     shareError: "Couldn't copy link",
   },
   projects: {
+    // Intentional brand glyph: ȷ is U+0237 (dotless j), not a typo. Per-language
+    // optical nudges live in Projects/styled.js `Header` ($lang transforms).
     header: "Proȷects",
     regionLabel: "Projects carousel",
     previousLabel: "Previous project",

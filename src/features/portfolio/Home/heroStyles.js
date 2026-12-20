@@ -82,11 +82,6 @@ export const HeroDescription = styled.p`
   }
 `;
 
-export const LocationSpan = styled.span`
-  color: var(--color-primary);
-  font-weight: 600;
-`;
-
 export const ButtonsContainer = styled.div`
   display: flex;
   flex-wrap: wrap;

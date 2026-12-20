@@ -1,12 +1,12 @@
-import currencyConverterImage from "images/projects/CurrencycalculatorProject.webp";
-import eatNsplitmage from "images/projects/EatNSplitProject.webp";
-import fastReactPizzaImage from "images/projects/FastPizzaProject.webp";
-import movieBrowserImage from "images/projects/MoviebrowserProject.webp";
-import paradiselodgeImage from "images/projects/ParadiseLodgeProject.webp";
-import plasmaLibraryImage from "images/projects/PlasmaLibraryProject.webp";
-import reactQuizImage from "images/projects/ReactQuizProject.webp";
-import tasksListImage from "images/projects/TaskListProject.webp";
-import wtmMusicAIImage from "images/projects/WTMMusicProject.webp";
+import currencyConverterImage from "images/projects/currency_converter_project.webp";
+import eatNsplitmage from "images/projects/eat_n_split_project.webp";
+import fastReactPizzaImage from "images/projects/fast_pizza_project.webp";
+import movieBrowserImage from "images/projects/movie_browser_project.webp";
+import paradiselodgeImage from "images/projects/paradise_lodge_project.webp";
+import plasmaLibraryImage from "images/projects/plasma_library_project.webp";
+import reactQuizImage from "images/projects/react_quiz_project.webp";
+import tasksListImage from "images/projects/tasks_list_project.webp";
+import wtmMusicAIImage from "images/projects/wtm_music_project.webp";
 import currencyConverterModalImage from "images/projects_modal/currency_converter_modal.webp";
 import eatNsplitModalImage from "images/projects_modal/eat_n_split_modal.webp";
 import fastPizzaModalImage from "images/projects_modal/fast_pizza_co_modal.webp";
@@ -28,7 +28,6 @@ const projects = [
       Spanish:
         "🎵 WTM AI Music Generation - Sitio Web de Generación de Música con IA",
     },
-    available: "web",
     description: {
       English: `<p>WTM is a production-grade SaaS platform for generating and managing AI-generated music, built with Next.js 16, React 19, and TypeScript on managed cloud infrastructure.</p>
               <p>Users queue generation jobs, monitor progress in real time, and manage their track library through a full-stack architecture designed for production workloads.</p>
@@ -77,8 +76,6 @@ const projects = [
       Polish: "Przejdź do Repozytorium GitHub",
       Spanish: "Ir al Repositorio de GitHub",
     },
-    inverted: true,
-    border: false,
     variant: "comingSoon",
   },
   {
@@ -87,7 +84,6 @@ const projects = [
       Polish: `🏡 The Paradise Lodge - Luksusowa Strona Rezerwacji Domków`,
       Spanish: `🏡 The Paradise Lodge - Sitio Web de Reservas de Cabañas de Lujo`,
     },
-    available: "web",
     description: {
       English: `<p>Cabin booking platform built with Next.js App Router and Supabase. Users browse cabins, check real-time availability, and create and manage reservations through authenticated accounts.</p>
                 <ul>
@@ -139,8 +135,6 @@ const projects = [
     },
     GitHubPagesURL: "https://paradise-lodge-web.vercel.app",
     GitHubRepoURL: "https://github.com/BoosterTech/ParadiseLodge-website.git",
-    inverted: true,
-    border: false,
   },
 
   {
@@ -149,7 +143,6 @@ const projects = [
       Polish: `🎥 Przeglądarka Filmów `,
       Spanish: `🎥 Navegador de Películas `,
     },
-    available: "web & mob",
     description: {
       English: `<p>Movie discovery app built with React, Redux, and React Router on the TMDb API — browse films, actors, and crew with detailed views. Final team project of the YouCode Front-End program: three developers, four weeks, professional Git workflow.</p>
                 <ul>
@@ -199,7 +192,6 @@ const projects = [
     },
     GitHubPagesURL: "https://boostertech.github.io/MovieBrowser/#/movies",
     GitHubRepoURL: "https://github.com/BoosterTech/MovieBrowser.git",
-    inverted: false,
   },
   {
     title: {
@@ -256,8 +248,6 @@ const projects = [
       "https://boostertech.github.io/To-Do-List-Redux-Saga-Module-14/#/todo-list-module-14/tasks",
     GitHubRepoURL:
       "https://github.com/BoosterTech/To-Do-List-Redux-Saga-Module-14.git",
-    inverted: true,
-    border: true,
   },
   {
     title: {
@@ -265,7 +255,6 @@ const projects = [
       Polish: `💱Kalkulator Walut`,
       Spanish: `💱Conversor de Divisas`,
     },
-    available: "web & mob",
     description: {
       English: `<p>Currency converter built with React and styled-components, powered by live exchange rates from the European Central Bank API.</p>
                 <ul>
@@ -301,12 +290,8 @@ const projects = [
       Polish: "Przejdź do Repozytorium GitHub",
       Spanish: "Ir al Repositorio de GitHub",
     },
-    GitHubPagesURL:
-      "https://boostertech.github.io/Currency-Converter-Fetch-Module-12/",
-    GitHubRepoURL:
-      "https://github.com/BoosterTech/Currency-Converter-Fetch-Module-12.git",
-    inverted: false,
-    border: true,
+    GitHubPagesURL: "https://boostertech.github.io/Currency-Converter/",
+    GitHubRepoURL: "https://github.com/BoosterTech/Currency-Converter.git",
   },
   {
     title: {
@@ -334,7 +319,6 @@ const projects = [
                   <li><strong>Fundamentos</strong> — componentes funcionales, hooks, estado derivado</li>
                 </ul>`,
     },
-    available: "web & mob",
     imageURL: `${reactQuizImage}`,
     modalImageURL: `${reactQuizModalImage}`,
     modalImageWidth: 656,
@@ -352,8 +336,6 @@ const projects = [
     },
     GitHubPagesURL: "https://boostertech.github.io/react-quiz/",
     GitHubRepoURL: "https://github.com/BoosterTech/react-quiz.git",
-    inverted: true,
-    border: true,
   },
   {
     title: {
@@ -381,7 +363,6 @@ const projects = [
                   <li><strong>Contenido</strong> — libros y publicaciones seleccionados sobre física de plasmas</li>
                 </ul>`,
     },
-    available: "web & mob",
     imageURL: `${plasmaLibraryImage}`,
     modalImageURL: `${plasmaLibraryModalImage}`,
     modalImageWidth: 1903,
@@ -399,8 +380,6 @@ const projects = [
     },
     GitHubPagesURL: "https://boostertech.github.io/Plasma-Library/",
     GitHubRepoURL: "https://github.com/BoosterTech/Plasma-Library.git",
-    inverted: false,
-    border: true,
   },
   {
     title: {
@@ -428,7 +407,6 @@ const projects = [
                   <li><strong>Fundamentos</strong> — props, composición de componentes, renderizado condicional</li>
                 </ul>`,
     },
-    available: "web",
     imageURL: `${eatNsplitmage}`,
     modalImageURL: `${eatNsplitModalImage}`,
     modalImageWidth: 906,
@@ -446,8 +424,6 @@ const projects = [
     },
     GitHubPagesURL: "https://boostertech.github.io/eat-n-split/",
     GitHubRepoURL: "https://github.com/BoosterTech/eat-n-split.git",
-    inverted: true,
-    border: true,
   },
   {
     title: {
@@ -478,7 +454,6 @@ const projects = [
                   <li><strong>Herramientas</strong> — build con Vite, desplegada en GitHub Pages</li>
                 </ul>`,
     },
-    available: "web & mob",
     imageURL: `${fastReactPizzaImage}`,
     modalImageURL: `${fastPizzaModalImage}`,
     modalImageWidth: 573,
@@ -496,8 +471,6 @@ const projects = [
     },
     GitHubPagesURL: "https://boostertech.github.io/Fast-Pizza-Co/",
     GitHubRepoURL: "https://github.com/BoosterTech/Fast-Pizza-Co.git",
-    inverted: false,
-    border: false,
   },
 ];
 

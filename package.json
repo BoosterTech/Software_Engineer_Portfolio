@@ -1,15 +1,19 @@
 {
-  "name": "front-end-portfolio",
+  "name": "software-engineer-portfolio",
   "version": "0.1.0",
+  "description": "Personal portfolio SPA — React 18 + Vite, styled-components, Framer Motion. Trilingual (EN/PL/ES), unit + e2e + axe tested, deployed to GitHub Pages.",
   "homepage": "https://boostertech.github.io/Software_Engineer_Portfolio/",
   "private": true,
+  "engines": {
+    "node": ">=22.0.0"
+  },
   "dependencies": {
     "framer-motion": "12.43.0",
-    "react": "18.2.0",
-    "react-dom": "18.2.0",
-    "react-icons": "5.0.1",
-    "react-scroll": "1.9.0",
-    "styled-components": "6.5.3"
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "react-icons": "5.7.0",
+    "react-scroll": "1.9.3",
+    "styled-components": "6.7.0"
   },
   "scripts": {
     "start": "vite",
@@ -24,33 +28,34 @@
     "bundle:check": "node scripts/bundle-size.js",
     "check:colors": "node scripts/check-hardcoded-colors.js",
     "check:circular": "node scripts/check-circular.js",
+    "check:assets": "node scripts/check-public-refs.js",
     "lighthouse:check": "vite build --base=./ && lhci autorun",
     "test:e2e": "playwright test",
     "test:e2e:ui": "playwright test --ui"
   },
   "devDependencies": {
-    "@axe-core/playwright": "4.13.0",
+    "@axe-core/playwright": "4.14.1",
     "@eslint/js": "^9.39.5",
-    "@lhci/cli": "0.15.1",
+    "@lhci/cli": "0.18.0",
     "@playwright/test": "1.62.1",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/react": "13.4.0",
-    "@vitejs/plugin-react": "6.1.1",
-    "@vitest/coverage-v8": "5.0.1",
+    "@vitejs/plugin-react": "6.3.1",
+    "@vitest/coverage-v8": "5.1.2",
     "eslint": "9.39.5",
     "eslint-plugin-import": "2.32.0",
-    "eslint-plugin-jest-dom": "5.10.1",
+    "eslint-plugin-jest-dom": "5.12.4",
     "eslint-plugin-jsx-a11y": "6.10.2",
     "eslint-plugin-react": "7.37.5",
     "eslint-plugin-react-hooks": "7.1.1",
-    "eslint-plugin-testing-library": "7.16.2",
-    "gh-pages": "6.1.1",
-    "globals": "17.12.0",
+    "eslint-plugin-testing-library": "7.16.3",
+    "gh-pages": "6.3.0",
+    "globals": "17.15.0",
     "jsdom": "29.1.1",
     "madge": "8.0.0",
-    "prettier": "3.9.8",
+    "prettier": "3.10.3",
     "typescript": "5.9.3",
-    "vite": "8.3.0",
-    "vitest": "5.0.1"
+    "vite": "8.4.4",
+    "vitest": "5.1.2"
   }
 }

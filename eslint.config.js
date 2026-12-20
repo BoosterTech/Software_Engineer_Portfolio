@@ -36,6 +36,11 @@ module.exports = [
   testingLibrary.configs["flat/react"],
   jestDom.configs["flat/recommended"],
   {
+    // Flat config doesn't share settings across objects — keep this global
+    // or files outside the src block emit "React version not specified".
+    settings: { react: { version: "detect" } },
+  },
+  {
     files: ["src/**/*.js"],
     languageOptions: {
       ecmaVersion: "latest",
@@ -43,10 +48,7 @@ module.exports = [
       parserOptions: { ecmaFeatures: { jsx: true } },
       globals: { ...globals.browser },
     },
-    settings: { react: { version: "detect" } },
     rules: {
-      // Bare src/ specifiers (jsconfig baseUrl) resolve via vite.config's
-      // src-absolute-imports plugin — the node resolver can't see them.
       // Bare src/ specifiers (jsconfig baseUrl) resolve via vite.config's
       // resolve.alias — the node resolver can't see them.
       "import/no-unresolved": "off",

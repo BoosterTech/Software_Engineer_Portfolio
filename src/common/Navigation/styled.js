@@ -4,11 +4,11 @@ import { Link } from "react-scroll";
 import styled from "styled-components";
 
 export const StyledList = styled.nav`
-  width: 100vw;
+  width: 100%;
   position: fixed;
   top: 0;
   left: 0;
-  z-index: 1000;
+  z-index: var(--z-nav);
   display: flex;
   flex-direction: row;
   list-style: none;
@@ -89,7 +89,7 @@ export const StyledScrollLink = styled(Link)`
 export const ActivePill = styled(m.span)`
   position: absolute;
   inset: 0;
-  z-index: 0;
+  z-index: var(--z-base);
   border-radius: 20px;
   border: 1px solid var(--color-primary);
   background: linear-gradient(
@@ -105,7 +105,7 @@ export const ActivePill = styled(m.span)`
 
 export const ItemLabel = styled.span`
   position: relative;
-  z-index: 1;
+  z-index: var(--z-content);
   display: inline-flex;
   align-items: center;
 `;
@@ -134,7 +134,7 @@ export const DevWrapper = styled.div`
   background-size: 200% 200%;
   ${gradientDrift}
   ${forcedColorsText}
-  z-index: 10;
+  z-index: var(--z-sticky);
   display: flex;
   flex-wrap: nowrap;
 
@@ -208,7 +208,7 @@ export const MobileMenuBackdrop = styled.div`
   transition:
     opacity var(--transition-normal),
     visibility var(--transition-normal);
-  z-index: 1;
+  z-index: var(--z-content);
 
   &.open {
     opacity: 1;
@@ -242,7 +242,7 @@ export const MobileMenuPanel = styled.div`
     opacity var(--transition-normal),
     transform var(--transition-normal),
     visibility var(--transition-normal);
-  z-index: 2;
+  z-index: var(--z-raised);
 
   &.open {
     transform: translateY(0);

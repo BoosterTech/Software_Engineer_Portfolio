@@ -8,7 +8,7 @@ export const Backdrop = styled(m.div)`
   left: 0;
   right: 0;
   bottom: 0;
-  z-index: 1100;
+  z-index: var(--z-modal);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -68,7 +68,7 @@ export const ModalScroll = styled.div`
 
 const modalButtonChrome = css`
   position: absolute;
-  z-index: 10;
+  z-index: var(--z-sticky);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -136,7 +136,7 @@ export const ModalImageWrapper = styled.div`
       top: 0;
       bottom: 0;
       width: 72px;
-      z-index: 2;
+      z-index: var(--z-raised);
       pointer-events: none;
     }
 

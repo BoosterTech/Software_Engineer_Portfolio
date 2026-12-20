@@ -1,8 +1,8 @@
 import { useLanguage } from "common/LanguageProvider";
 import useContent from "common/useContent";
-import IRLIcon from "images/englishIcon.webp";
-import PLIcon from "images/PolandIcon.webp";
-import ESPIcon from "images/SpainIcon.webp";
+import IRLIcon from "images/english_icon.webp";
+import PLIcon from "images/poland_icon.webp";
+import ESPIcon from "images/spain_icon.webp";
 import { useEffect, useRef, useState } from "react";
 import { FaGlobe } from "react-icons/fa";
 

@@ -18,7 +18,7 @@ backend, no API layer, no auth, no database, no state library. Keep it that way.
 - `src/content/` — all user-facing copy (`translations/` per language, `projects.js`)
 - Styles live in a co-located `styled.js` (or `<Name>.styles.js`) per component folder
 - `plan/` — architecture and roadmap docs; `architecture-playbook.md` is the source of truth,
-  `post-migration-audit-remediation.md` is the latest remediation record
+  `portfolio-audit-remediation.md` is the latest remediation record
   (all items shipped), `plan/archive/` holds superseded plans
 - `scripts/` — production tooling (`serve-e2e.js`, checks, `remove-maps.js`);
   `scripts/probes/` holds reusable one-off diagnostic probes — see its README
@@ -211,6 +211,16 @@ backend, no API layer, no auth, no database, no state library. Keep it that way.
   pixels and mid-fade opacity produces flaky contrast reads. Scan dark theme
   via `addInitScript(localStorage.theme = "dark")`, not the toggle — the
   bootstrap applies it pre-paint with zero transition
+- Local WebKit on Windows is flaky: Playwright-WebKit reports click targets
+  as "not stable" and times out even though bounding boxes are provably
+  static (infinite CSS animations keep `getAnimations()` non-settled).
+  CI on Ubuntu is the authoritative WebKit run — treat local Windows-WebKit
+  timeouts as environmental unless CI reproduces them
+- Never put `upgrade-insecure-requests` in the build CSP meta — WebKit
+  applies it even to `http://localhost` (bugs.webkit.org/250776; Chromium
+  exempts localhost), so every e2e subresource HTTPS-upgrades and
+  TLS-fails against the plain-HTTP server: 17/17 webkit specs timed out
+  on an unmounted app (verified on CI 2026-12-19)
 
 ## Verify before committing
 
@@ -221,8 +231,11 @@ npm run lint         # eslint . — whole repo; env blocks in eslint.config.js
 npm run format:check # prettier --check . — whole repo
 npm run check:colors
 npm run check:circular
+npm run check:assets # every public/ reference must resolve — guards the
+                     # regression class that shipped a broken CV link
 npm run size-check
 npm run build       # before shipping UI changes
+npm run bundle:check # needs the build above; 350 KB/chunk + 250 KB total gz
 npm run test:e2e    # needs the build above; serves it via scripts/serve-e2e.js
 npm run lighthouse:check  # perf gate: median-of-3 runs; LCP/CLS/TBT/byte-weight/perf-score assertions in .lighthouserc.js
 ```
@@ -239,9 +252,9 @@ barely touched, it's stale CRLF on disk — re-checkout or `prettier --write`.
   workaround died with react-scripts; installs resolve strictly now.)
 - Quality-gate tools are pinned devDeps (`prettier`, `@lhci/cli`);
   `depcheck` stays CI-only via `npx --yes depcheck@<pinned>` in `ci.yml`.
-- Never run `npm audit fix --force` — the remaining advisories are dev-only
-  transitives of `@lhci/cli` (already latest); force downgrades it to 0.1.0
-  and the install dies on a missing `master` git ref anyway
+- Never run `npm audit fix --force` — force resolves to incompatible major
+  downgrades (historically: `@lhci/cli` → 0.1.0 with a missing `master` git
+  ref). Plain `npm audit fix` is fine and currently leaves 0 vulnerabilities
 
 ## Commits
 
