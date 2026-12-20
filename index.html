@@ -2,6 +2,7 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self' data:; connect-src 'self'; manifest-src 'self'; object-src 'none'; frame-src 'none'; base-uri 'self'; form-action 'none'" />
     <link rel="icon" href="./icon.webp" />
 
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -17,7 +18,7 @@
         link.as = "image";
         link.type = "image/webp";
         link.href =
-          "./" + (dark ? "profileImage.webp" : "light_theme_profile.webp");
+          "./" + (dark ? "profile_image.webp" : "light_theme_profile.webp");
         link.setAttribute("fetchpriority", "high");
         document.head.appendChild(link);
       })();
@@ -42,6 +43,9 @@
       content="AI-directed engineering and modern web applications — Trim, Ireland."
     />
     <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="pl_PL" />
+    <meta property="og:locale:alternate" content="es_ES" />
     <meta
       property="og:url"
       content="https://boostertech.github.io/Software_Engineer_Portfolio/"
@@ -75,8 +79,49 @@
     />
     <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
     <link rel="manifest" href="./manifest.json" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Person",
+            "@id": "https://boostertech.github.io/Software_Engineer_Portfolio/#person",
+            "name": "Dariusz Podczasik",
+            "url": "https://boostertech.github.io/Software_Engineer_Portfolio/",
+            "jobTitle": "Software Engineer",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Trim",
+              "addressCountry": "IE"
+            },
+            "sameAs": [
+              "https://github.com/BoosterTech",
+              "https://www.linkedin.com/in/Dariusz-Podczasik"
+            ],
+            "knowsAbout": [
+              "React",
+              "JavaScript",
+              "TypeScript",
+              "Next.js",
+              "Frontend Development",
+              "AI-assisted Engineering"
+            ]
+          },
+          {
+            "@type": "ProfilePage",
+            "mainEntity": {
+              "@id": "https://boostertech.github.io/Software_Engineer_Portfolio/#person"
+            },
+            "name": "Dariusz Podczasik Portfolio",
+            "url": "https://boostertech.github.io/Software_Engineer_Portfolio/"
+          }
+        ]
+      }
+    </script>
     <title>Dariusz Podczasik Portfolio</title>
-    <script type="module" crossorigin src="/Software_Engineer_Portfolio/assets/index-DAY-9pzg.js"></script>
+    <script type="module" crossorigin src="/Software_Engineer_Portfolio/assets/index-D4m4OfGb.js"></script>
+    <link rel="modulepreload" crossorigin href="/Software_Engineer_Portfolio/assets/rolldown-runtime-Dd404Og2.js">
+    <link rel="modulepreload" crossorigin href="/Software_Engineer_Portfolio/assets/vendor-D9rfR1G9.js">
   </head>
   <body>
     <noscript>You need to enable JavaScript to run this app.</noscript>
