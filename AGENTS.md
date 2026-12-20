@@ -216,6 +216,11 @@ backend, no API layer, no auth, no database, no state library. Keep it that way.
   static (infinite CSS animations keep `getAnimations()` non-settled).
   CI on Ubuntu is the authoritative WebKit run — treat local Windows-WebKit
   timeouts as environmental unless CI reproduces them
+- Never put `upgrade-insecure-requests` in the build CSP meta — WebKit
+  applies it even to `http://localhost` (bugs.webkit.org/250776; Chromium
+  exempts localhost), so every e2e subresource HTTPS-upgrades and
+  TLS-fails against the plain-HTTP server: 17/17 webkit specs timed out
+  on an unmounted app (verified on CI 2026-12-19)
 
 ## Verify before committing
 

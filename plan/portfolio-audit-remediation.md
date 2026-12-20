@@ -7,10 +7,10 @@ P3 informational.
 
 **Verdict summary:** CONDITIONAL PASS at audit time — excellent engineering
 baseline with one production P0 (CV link 404 for ~2.5 months). All P0–P6 plan
-items shipped across 12 atomic commits; verification: 83/83 unit tests
-(~90% stmts coverage), 17/17 e2e chromium incl. 5 axe scans, all quality
-gates green, npm audit 39 → 0 vulns, Lighthouse median perf 0.85
-(a11y/bp/seo 1.00, LCP 2.8s, TBT 400ms, CLS 0, 291 KiB).
+items shipped across 16 atomic commits; verification: 83/83 unit tests
+(~90% stmts coverage), 34 e2e (17 specs × Chromium + WebKit, incl. 5 axe
+scans), all quality gates green, npm audit 39 → 0 vulns, Lighthouse median
+perf 0.85 (a11y/bp/seo 1.00, LCP 2.8s, TBT 400ms, CLS 0, 291 KiB).
 
 ## Shipped (by commit)
 
@@ -48,6 +48,27 @@ gates green, npm audit 39 → 0 vulns, Lighthouse median perf 0.85
 - `b6fd45e` docs: AGENTS.md updated for new gates + verified quirks
 - `89700fd` docs(readme): synced test count (83/14) and lighthouse
   budget (0.7) with reality
+- `b7c6973` fix(lint): `react.version: "detect"` hoisted to a global
+  flat-config settings object — silences the per-file warning outside src
+- `b31b8d6` docs: playbook CI-engine claim corrected, `bundle:check` added
+  to the AGENTS.md verify block, this record created
+
+## Defects caught by CI post-PR (both fixed)
+
+- `5231b0f` fix(repo): **case-only renames never reached the index** —
+  `git mv` on case-insensitive Windows left
+  `React_wordmark_light.svg`/`Supabase_wordmark_light.svg` tracked under
+  their old capitalized names, so imports resolved locally but failed
+  `vite:import-analysis` on Linux CI. Re-renamed via temp files; audited
+  all of `src/images` + `public` for remaining index/disk case drift.
+- `661fd03` fix(build): **`upgrade-insecure-requests` in the CSP meta
+  broke all WebKit e2e** — WebKitGTK enforces UIR even on
+  `http://localhost` (bugs.webkit.org/250776; Chromium exempts it), so
+  every subresource HTTPS-upgraded and TLS-failed against the plain-HTTP
+  server: 17/17 webkit specs timed out on an unmounted app. Directive
+  removed — every asset is same-origin relative and Pages is https-only,
+  so it bought nothing on prod. Landmine recorded in AGENTS.md, the
+  playbook Future guidance, and the `csp-meta` plugin comment.
 
 ## Deliberately deferred (decision record)
 
