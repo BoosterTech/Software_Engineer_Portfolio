@@ -1,3 +1,4 @@
+import { readStorage, writeStorage } from "common/storage";
 import {
   createContext,
   startTransition,
@@ -16,7 +17,7 @@ const LanguageContext = createContext({
 
 export const LanguageProvider = ({ children, initialLanguage = "English" }) => {
   const [language, setLanguageState] = useState(() => {
-    const stored = localStorage.getItem("language");
+    const stored = readStorage("language");
     return LANG_MAP[stored] ? stored : initialLanguage;
   });
 
@@ -29,7 +30,7 @@ export const LanguageProvider = ({ children, initialLanguage = "English" }) => {
 
   useEffect(() => {
     document.documentElement.lang = LANG_MAP[language] || "en";
-    localStorage.setItem("language", language);
+    writeStorage("language", language);
   }, [language]);
 
   return (
