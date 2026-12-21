@@ -104,6 +104,33 @@ test.describe("Portfolio E2E", () => {
     await expect(expandButton).toBeFocused();
   });
 
+  test("project modal opened via thumbnail restores focus to the slide", async ({
+    page,
+  }) => {
+    await page.goto("/");
+    await page.locator('[data-testid="nav-link-projects"]').click();
+
+    // The active slide is the one carrying the expand button
+    const activeSlide = page.locator('[aria-roledescription="slide"]', {
+      has: page.locator('[aria-label*="Expand"]'),
+    });
+    // Click the slide surface itself — the expand trigger is its onClick,
+    // not the (pointer-events: none) image inside it
+    await activeSlide.click({ position: { x: 100, y: 80 } });
+
+    const dialog = page.getByRole("dialog");
+    await expect(dialog).toBeVisible();
+    await expect(
+      dialog.getByRole("button", { name: "Close" })
+    ).toBeFocused();
+
+    // The slide container is not a button — focus must still land on it
+    // (tabIndex={-1}) instead of falling through to <body>
+    await page.keyboard.press("Escape");
+    await expect(dialog).not.toBeVisible();
+    await expect(activeSlide).toBeFocused();
+  });
+
   test("project modal navigates between projects with arrow keys", async ({
     page,
   }) => {

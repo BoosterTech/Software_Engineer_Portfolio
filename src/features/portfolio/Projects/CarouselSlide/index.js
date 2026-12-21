@@ -32,6 +32,7 @@ const CarouselSlide = ({ project, isActive, position, onClick, onExpand }) => {
       role="group"
       aria-roledescription="slide"
       aria-label={project.title[language]}
+      tabIndex={-1}
       onClick={isActive ? (e) => onExpand(e.currentTarget) : onClick}
       onMouseEnter={prefetchModalImage}
     >
