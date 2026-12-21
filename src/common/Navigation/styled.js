@@ -82,7 +82,7 @@ export const StyledScrollLink = styled(Link)`
   white-space: nowrap;
 
   &.active ${StyledListItem} {
-    color: var(--color-white);
+    color: var(--color-on-primary);
   }
 `;
 
@@ -91,12 +91,7 @@ export const ActivePill = styled(m.span)`
   inset: 0;
   z-index: var(--z-base);
   border-radius: 20px;
-  border: 1px solid var(--color-primary);
-  background: linear-gradient(
-    135deg,
-    var(--color-primary),
-    var(--color-accent)
-  );
+  background: var(--color-primary);
 
   @media (max-width: ${({ theme }) => theme.breakpoint.xl2}) {
     border-radius: 50%;
@@ -281,15 +276,11 @@ export const MobileNavItem = styled(Link)`
   }
 
   &.active {
-    background: linear-gradient(
-      135deg,
-      var(--color-primary),
-      var(--color-accent)
-    );
-    color: var(--color-white);
+    background: var(--color-primary);
+    color: var(--color-on-primary);
 
     svg {
-      color: var(--color-white);
+      color: var(--color-on-primary);
     }
   }
 `;
