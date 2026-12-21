@@ -56,6 +56,12 @@ jobs:
           name: lighthouse-reports
           path: .lighthouseci/
           retention-days: 30
+          # .lighthouseci is a dot-dir — upload-artifact@v4 skips hidden
+          # files by default, so without this flag the step is a no-op
+          # (verified: "No files were found" in CI logs). Error on empty
+          # so a missing report dir fails visibly instead of passing.
+          include-hidden-files: true
+          if-no-files-found: error
 
       - name: Install Playwright browsers
         run: npx playwright install --with-deps chromium webkit

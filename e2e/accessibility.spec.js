@@ -31,13 +31,16 @@ const scan = async (page) => {
       { timeout: 15_000 }
     )
     .toBe(true);
-  // gradientDrift's ::before text clone crossfades infinitely (excluded from
-  // the wait above), so axe can sample accent text mid-fade as a dimmer
-  // blended color — verified flake: 3 contrast false-positives on webkit CI.
-  // Killing the animation restores the clone's base opacity:0, leaving the
-  // element's own static gradient text — the reduced-motion resting state.
+  // Freeze every CSS animation and transition — the settle poll above only
+  // sees animations already running, so a fade that mounts afterwards can
+  // still be sampled mid-flight (re-audit REV-011: .sc-TtXNf contrast
+  // flake on a fresh run after the ::before freeze). Freezing everything
+  // lands axe on the deterministic resting state instead of chasing each
+  // remaining transition source. gradientDrift's infinite ::before clone
+  // is covered by the same rule (base opacity:0).
   await page.addStyleTag({
-    content: "[data-text]::before { animation: none !important; }",
+    content:
+      "*, *::before, *::after { animation: none !important; transition: none !important; }",
   });
   const results = await new AxeBuilder({ page })
     .withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"])
