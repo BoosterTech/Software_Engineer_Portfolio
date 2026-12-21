@@ -120,9 +120,7 @@ test.describe("Portfolio E2E", () => {
 
     const dialog = page.getByRole("dialog");
     await expect(dialog).toBeVisible();
-    await expect(
-      dialog.getByRole("button", { name: "Close" })
-    ).toBeFocused();
+    await expect(dialog.getByRole("button", { name: "Close" })).toBeFocused();
 
     // The slide container is not a button — focus must still land on it
     // (tabIndex={-1}) instead of falling through to <body>
