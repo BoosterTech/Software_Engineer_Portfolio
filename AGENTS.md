@@ -217,15 +217,19 @@ backend, no API layer, no auth, no database, no state library. Keep it that way.
   restore, thread the trigger element explicitly (`returnFocusRef` in
   `Projects/index.js` → `ProjectModal`); never rely on `document.activeElement`
 - `e2e/accessibility.spec.js` runs `@axe-core/playwright` scans (wcag2a/2aa/
-  21a/21aa) on key app states — new violations fail the suite. Before
-  `analyze()`, wait for finite animations to finish: axe samples rendered
-  pixels and mid-fade opacity produces flaky contrast reads. The poll can't
-  see the infinite `gradientDrift` ::before crossfade on `data-text` accents —
-  `scan()` freezes it via a `[data-text]::before` style tag or contrast
-  flakes mid-fade (verified: 3 false-positives on webkit CI). It also can't
-  see fm springs (JS/rAF-driven, not WAAPI) — `src/index.js` sets
-  `MotionGlobalConfig.skipAnimations` under `navigator.webdriver` so e2e
-  never samples elements mid-fade (Playwright sets webdriver; users don't).
+  21a/21aa) on key app states — new violations fail the suite. `scan()` waits
+  for already-running finite animations, then freezes EVERYTHING via
+  `*, *::before, *::after { animation: none; transition: none }` — a scoped
+  `[data-text]::before` freeze was not enough: a fade that mounts after the
+  poll can still be sampled mid-flight (re-audit REV-011 flake on
+  `.sc-TtXNf`), so the whole class is frozen rather than patched per-source.
+  fm springs are JS/rAF-driven (invisible to the poll AND to the CSS freeze)
+  — `src/index.js` sets `MotionGlobalConfig.skipAnimations` under
+  `navigator.webdriver` so e2e never samples them mid-fade (Playwright sets
+  webdriver; users don't). `MotionConfig reducedMotion="user"` in the same
+  file honors the OS reduced-motion preference for all fm consumers —
+  transform/layout animations go instant; opacity/color stay (fm's
+  documented scope).
   Scan dark theme
   via `addInitScript(localStorage.theme = "dark")`, not the toggle — the
   bootstrap applies it pre-paint with zero transition

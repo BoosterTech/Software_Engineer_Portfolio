@@ -151,3 +151,35 @@ repo-settings action, not code.
   diagnosis. Keep watching CI for residual axe flakes.
 - **INFO-01/02** — optional: measure the ~493 KiB modal-image prefetch
   hit, CSP `unsafe-inline` hardening.
+
+## Re-audit follow-up — 2026-12-21, later (branch `fix/reaudit-followup`)
+
+Independent re-audit of `ff69277` (PR #10 merge) confirmed 10/15 closed,
+2 partial, 3 open — including two real defects in this remediation's own
+fixes. Follow-up commits:
+
+- `ci.yml` upload step was a **no-op**: `.lighthouseci` is a dot-dir and
+  `upload-artifact@v4` skips hidden files by default — CI log showed
+  "No files were found" + empty artifact list. Added
+  `include-hidden-files: true` + `if-no-files-found: error` (REV-014).
+- `keyPaths` treated arrays as leaves — deleting
+  `features[0].subtitle` passed undetected (auditor's counterexample,
+  verified 4 PASS → now 1 FAIL on mutation). Arrays now recurse via
+  index paths (REV-006).
+- Residual axe flake on `.sc-TtXNf` in auditor's nonstandard WPE-webkit:
+  the settle poll only sees animations already running, so a fade
+  mounting after the poll can still be sampled mid-blend. `scan()` now
+  freezes `*, *::before, *::after` animation+transition — whole class
+  instead of per-source (REV-011).
+- `MotionConfig reducedMotion="user"` in `index.js` — every fm
+  transform/layout animation now honors the OS reduced-motion
+  preference (covers OrbitSection/About/ToolsShowcase entrances, not
+  just the four scroll sites) (REV-012).
+
+### Still open after follow-up
+
+- **REV-009** — branch protection remains the owner's GitHub action.
+- **INFO-01/02** — optional measurements.
+- Re-audit §5 caveat noted: under `navigator.webdriver` e2e asserts the
+  animation end-state, not the real animation path — accepted
+  trade-off (Lighthouse median identical with/without automation: 96).
