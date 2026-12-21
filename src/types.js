@@ -33,7 +33,17 @@
  * @property {Object} home
  * @property {Object} about
  * @property {Object} contact
+ * @property {Object} error
  * @property {Object} footer
+ * @property {Object} nav
+ * @property {Object} projects
+ */
+
+/**
+ * @typedef {Object} Translations
+ * @property {TranslationSet} English
+ * @property {TranslationSet} Polish
+ * @property {TranslationSet} Spanish
  */
 
 /**

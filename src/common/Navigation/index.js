@@ -181,7 +181,7 @@ const Navigation = () => {
       <Link
         href="#home"
         to={menuItems[language][0].slug}
-        smooth={true}
+        smooth={!shouldReduceMotion}
         offset={menuItems[language][0].offset}
         duration={700}
         onClick={handleClick}
@@ -197,10 +197,11 @@ const Navigation = () => {
             <StyledScrollLink
               className={activeId === item.slug ? "active" : undefined}
               aria-current={activeId === item.slug ? "location" : undefined}
+              aria-label={isCompact ? item.name : undefined}
               data-testid={`nav-link-${item.slug}`}
               href={`#${item.slug}`}
               to={item.slug}
-              smooth={true}
+              smooth={!shouldReduceMotion}
               offset={getOffset(item)}
               duration={700}
               key={index}
@@ -242,7 +243,7 @@ const Navigation = () => {
               aria-current={activeId === item.slug ? "location" : undefined}
               href={`#${item.slug}`}
               to={item.slug}
-              smooth={true}
+              smooth={!shouldReduceMotion}
               offset={getOffset(item)}
               duration={700}
               key={index}

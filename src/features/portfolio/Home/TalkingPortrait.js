@@ -1,10 +1,11 @@
 import useContent from "common/useContent";
 import { useEffect, useRef, useState } from "react";
-import { FaPlay } from "react-icons/fa";
+import { FaPlay, FaStop } from "react-icons/fa";
 
 import {
   PortraitCaption,
   PortraitPlayButton,
+  PortraitStopButton,
   PortraitVideo,
 } from "./portraitStyles";
 
@@ -121,7 +122,14 @@ const TalkingPortrait = () => {
       >
         {caption}
       </PortraitCaption>
-      {status !== "playing" && (
+      {status === "playing" ? (
+        <PortraitStopButton
+          onClick={stopAndReset}
+          aria-label={home.stopPortraitLabel}
+        >
+          <FaStop aria-hidden />
+        </PortraitStopButton>
+      ) : (
         <PortraitPlayButton
           onClick={handlePlay}
           aria-label={home.hearMeLabel}

@@ -14,6 +14,7 @@ export const pl = {
     cvPdfUrl: `${import.meta.env.BASE_URL}Dariusz_Podczasik_Software_Engineer_CV.pdf`,
     portraitAlt: "Portret Dariusza Podczasika",
     hearMeLabel: "Posłuchaj mnie — odtwórz krótkie wideo powitalne",
+    stopPortraitLabel: "Zatrzymaj wideo powitalne",
     captionsLabel: "Napisy angielskie",
     skillsetHeader: "Mój stack technologiczny",
     learnNextHeader: "Aktualnie rozwijam",

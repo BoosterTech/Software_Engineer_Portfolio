@@ -15,6 +15,7 @@ A Software Engineer focused on building modern web applications and AI-powered S
     cvPdfUrl: `${import.meta.env.BASE_URL}Dariusz_Podczasik_Software_Engineer_CV.pdf`,
     portraitAlt: "Portrait of Dariusz Podczasik",
     hearMeLabel: "Hear me — play a short video greeting",
+    stopPortraitLabel: "Stop video greeting",
     captionsLabel: "English captions",
     skillsetHeader: "My Technology Stack",
     learnNextHeader: "Currently Exploring",

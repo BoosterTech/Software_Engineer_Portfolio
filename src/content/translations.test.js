@@ -3,16 +3,22 @@ import { icons } from "features/portfolio/Contact/contactIcons";
 import projects from "./projects";
 import { translations } from "./translations";
 
-describe("content language parity", () => {
-  const expected = Object.keys(translations).sort();
+const expected = Object.keys(translations).sort();
 
+const keyPaths = (obj, prefix = "") =>
+  Object.entries(obj).flatMap(([key, value]) => {
+    const path = prefix ? `${prefix}.${key}` : key;
+    return value && typeof value === "object" && !Array.isArray(value)
+      ? keyPaths(value, path)
+      : [path];
+  });
+
+describe("content language parity", () => {
   it("translations has English, Polish, and Spanish", () => {
     expect(expected).toEqual(["English", "Polish", "Spanish"]);
   });
 
-  it("projects use the same languages as translations", () => {
-    const languages = new Set();
-
+  it("every translated project field exists in every language", () => {
     for (const project of projects) {
       for (const field of [
         "title",
@@ -21,19 +27,22 @@ describe("content language parity", () => {
         "GitHubRepoURLTag",
       ]) {
         if (project[field]) {
-          for (const lang of Object.keys(project[field])) {
-            languages.add(lang);
-          }
+          expect(Object.keys(project[field]).sort()).toEqual(expected);
         }
       }
     }
-
-    expect([...languages].sort()).toEqual(expected);
   });
 
-  it("contact icon labels use the same languages as translations", () => {
+  it("contact icon labels exist in every language", () => {
     for (const icon of icons) {
       expect(Object.keys(icon.label).sort()).toEqual(expected);
+    }
+  });
+
+  it("all language trees expose the same key structure", () => {
+    const reference = keyPaths(translations.English).sort();
+    for (const lang of expected.filter((lang) => lang !== "English")) {
+      expect(keyPaths(translations[lang]).sort()).toEqual(reference);
     }
   });
 });

@@ -3,6 +3,7 @@ import { menuItems } from "common/Navigation/menuItems";
 import { useThemeMode } from "common/ThemeModeProvider";
 import useContent from "common/useContent";
 import { useMediaQuery } from "common/useMediaQuery";
+import { useReducedMotion } from "framer-motion";
 import { FaArrowRight, FaFileAlt, FaStar } from "react-icons/fa";
 import { themes } from "themes";
 
@@ -35,6 +36,7 @@ const Home = ({ id }) => {
   const { isDark } = useThemeMode();
 
   const projectsItem = menuItems[language][2];
+  const shouldReduceMotion = useReducedMotion();
   const isMobile = useMediaQuery(`(max-width: ${themes.breakpoint.md})`);
   const isCoarsePointer = useMediaQuery("(pointer: coarse)");
   // Touch devices can't render the embedded <object> PDF on cv.html — send
@@ -69,7 +71,7 @@ const Home = ({ id }) => {
             <ViewMyWorkButton
               to={projectsItem.slug}
               href={`#${projectsItem.slug}`}
-              smooth={true}
+              smooth={!shouldReduceMotion}
               offset={projectsOffset}
               duration={700}
             >

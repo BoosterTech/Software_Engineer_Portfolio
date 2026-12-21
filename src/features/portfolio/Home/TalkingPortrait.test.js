@@ -51,6 +51,27 @@ describe("TalkingPortrait", () => {
     ).toBeInTheDocument();
   });
 
+  it("exposes a keyboard-reachable stop control while playing", () => {
+    renderWithProviders(<Home id="home" />, {
+      initialLanguage: "English",
+      initialIsDark: true,
+    });
+
+    fireEvent.click(screen.getByRole("button", { name: /hear me/i }));
+    fireEvent(
+      screen.getByTestId("talking-portrait-video"),
+      new Event("playing")
+    );
+
+    const stop = screen.getByRole("button", { name: /stop video greeting/i });
+    fireEvent.click(stop);
+
+    expect(pauseSpy).toHaveBeenCalled();
+    expect(
+      screen.getByRole("button", { name: /hear me/i })
+    ).toBeInTheDocument();
+  });
+
   it("returns to idle when the video reports an error", () => {
     renderWithProviders(<Home id="home" />, {
       initialLanguage: "English",

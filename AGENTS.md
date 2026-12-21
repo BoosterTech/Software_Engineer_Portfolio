@@ -61,7 +61,10 @@ backend, no API layer, no auth, no database, no state library. Keep it that way.
 - Horizontal overflow rails use the mask-fade pattern (`overflow-x: auto` +
   `mask-image: linear-gradient(...)` edge fades) — copy an existing rail (marquee,
   explore track, badge row) rather than inventing a fourth variant
-- Respect `prefers-reduced-motion` for animation
+- Respect `prefers-reduced-motion` for animation — including react-scroll:
+  every `Link`/`Button` from react-scroll gets `smooth={!shouldReduceMotion}`
+  (`useReducedMotion` from framer-motion), so reduced-motion users jump
+  instantly instead of riding the 700 ms animation
 - Framer Motion: app is wrapped in `LazyMotion` with the static `domMax`
   feature set and `strict` (`src/index.js`) — `strict` makes using `motion.*`
   a dev-time error, so `m.*` is enforced, not just convention. Don't add an
@@ -117,6 +120,10 @@ backend, no API layer, no auth, no database, no state library. Keep it that way.
   `src/common/ThemeModeProvider`. The provider owns `data-theme` on `<html>` and
   `localStorage.theme` — components must never read or write the DOM attr
   directly (the old `MutationObserver` in Home was removed for exactly this).
+  All `localStorage` access goes through `common/storage.js`
+  (`readStorage`/`writeStorage`): blocked storage (private mode, storage
+  policy) throws, and an unguarded call crashes the app above
+  ErrorBoundary — the wrappers degrade to no-persistence instead.
   The root `index.html` carries an inline bootstrap that applies `data-theme`
   before first paint — keep it in sync with the provider's init logic.
 - Talking-portrait captions: `profile-dark-en.vtt` is loaded as a
@@ -127,7 +134,10 @@ backend, no API layer, no auth, no database, no state library. Keep it that way.
   to duration); its caption is kept visible ~3.5 s after `ended` via a timer
   as a scroll nudge. No `poster` attr on the video — it eagerly downloads a
   ~14 KB still that never paints (the element is opacity-0 until `playing`,
-  and `ProfileImage` underneath is already the idle face)
+  and `ProfileImage` underneath is already the idle face). While playing, a
+  `PortraitStopButton` replaces the play button in the same corner — WCAG
+  2.2.2 requires a visible, keyboard-reachable stop; keep it (clicking the
+  video itself is only the mouse convenience path)
 - Tree-wide state changes go through `startTransition`: `toggleTheme`
   (~0.7 s) and `setLanguage` (~1.5 s) re-render/re-style the whole document —
   measured under 4× CPU throttle. Wrap any future provider setter with the
@@ -149,7 +159,8 @@ backend, no API layer, no auth, no database, no state library. Keep it that way.
 ## i18n
 
 - Every UI string goes through `content/translations/` — English, Polish, Spanish
-  required for every key (`translations.test.js` enforces parity). This includes
+  required for every key (`translations.test.js` enforces parity per project
+  field and across the full key tree). This includes
   headings, aria-labels, and alt text — nothing user-facing is hardcoded
 - Scroll targets always use `menuItems` `slug`, never the translated `name`
   (names differ per language; slugs are fixed)

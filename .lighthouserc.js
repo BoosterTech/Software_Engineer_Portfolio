@@ -8,6 +8,10 @@ module.exports = {
       numberOfRuns: 3,
     },
     assert: {
+      // LHCI defaults to "optimistic" (best run for max limits, worst for
+      // min limits) — a regression in 2 of 3 runs would still pass. Median
+      // is what the collect comment promises, so set it explicitly.
+      aggregationMethod: "median",
       assertions: {
         // Calibrated 2026-03 from measured medians (LCP ~2.8s, TBT ~1.3s,
         // CLS 0, weight ~235 KiB, perf ~0.68): ~20-50% headroom so real

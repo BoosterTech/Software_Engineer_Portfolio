@@ -160,3 +160,16 @@ export const PortraitPlayButton = styled.button`
     }
   }
 `;
+
+// Same corner control as PortraitPlayButton, minus the attention pulse and
+// the play-glyph's optical margin — WCAG 2.2.2 needs a visible, keyboard-
+// reachable stop while the greeting plays.
+export const PortraitStopButton = styled(PortraitPlayButton)`
+  &::after {
+    content: none;
+  }
+
+  svg {
+    margin-left: 0;
+  }
+`;

@@ -25,8 +25,10 @@ function main() {
   const files = getFiles(BUILD_DIR);
 
   if (files.length === 0) {
-    console.log("No JS/CSS bundles found in build/. Skipping check.");
-    return;
+    console.error(
+      "No JS/CSS bundles found in build/ — run npm run build first."
+    );
+    process.exit(1);
   }
 
   let failed = false;
