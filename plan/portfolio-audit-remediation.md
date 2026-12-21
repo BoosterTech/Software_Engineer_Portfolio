@@ -92,8 +92,62 @@ perf 0.85 (a11y/bp/seo 1.00, LCP 2.8s, TBT 400ms, CLS 0, 291 KiB).
 
 ## Known residual risks
 
-- Unit suite can flake under heavy parallel load (App.test 30s timeout
-  hit once while e2e ran concurrently; green in isolation). CI is
-  sequential — not reproduced there.
+- Unit suite can flake under heavy parallel load — mitigated: the
+  full-app smoke test now carries a 60 s budget (`3831d63`).
 - `Projects/index.js` unit coverage ~66% stmts / ~56% branch — e2e covers
   the user-facing paths; more unit tests optional.
+
+## External audit remediation — 2026-12-21 (branch `fix/external-audit`)
+
+An independent re-audit of merged commit `82a3bdb`
+(`Portfolio_Audyt_2026-12-20.md` + evidence pack, ~500 lines) returned
+CONDITIONAL PASS with 15 findings (0 critical/high). 13 were remediated
+on this branch in 16 commits; REV-011 was already fixed on `main` by
+`e92947b`/`c49354f` (the axe determinism work); REV-009 is a
+repo-settings action, not code.
+
+### Findings → commits
+
+- `2c314fb` fix(a11y): active nav state uses solid `--color-primary` +
+  `--color-on-primary` — the gradient's accent end failed AA in both
+  themes, desktop pill and mobile row alike (REV-001)
+- `d8d496c` fix(a11y): `aria-label` on icon-only nav links in the
+  769–1099 px compact band (REV-002)
+- `abc07c2` + `8721eea`: slide root is `tabIndex={-1}` so opening the
+  modal via thumbnail restores focus to the labeled group, not `<body>`;
+  e2e regression added (REV-003)
+- `eb29d22` fix: `common/storage.js` `readStorage`/`writeStorage`
+  wrappers in both providers + try/catch in the `index.html` bootstrap —
+  blocked storage no longer white-screens the app (REV-005)
+- `71915b5` test(content): language parity asserted per project field +
+  deep key-tree parity across EN/PL/ES (REV-006)
+- `2212f76` fix(a11y): `PortraitStopButton` occupies the play button's
+  corner during playback — visible, keyboard-reachable stop (REV-004)
+- `930b585` fix(scripts): `check-public-refs` prefix-matches only refs
+  without a file extension — `x.bak` can no longer mask a missing `x`
+  (REV-007)
+- `29a49f1` fix(scripts): `bundle-size` exits 1 on missing `build/`
+  (REV-008)
+- `a58e88d` build: `engines.node >=22.19` — matches the strictest
+  toolchain floor (lighthouse 13.9) (REV-010)
+- `5ea8abc` fix(a11y): `smooth={!shouldReduceMotion}` on all four
+  react-scroll sites (REV-012)
+- `9a158e8` docs(types): `TranslationSet` completed, `Translations`
+  declared, `useContent` return type corrected (REV-013)
+- `586317b` ci: lighthouse reports uploaded as artifacts, `if: always()`
+  (REV-014)
+- `240545c` fix(ci): explicit `aggregationMethod: "median"` in
+  `.lighthouserc.js` — LHCI's default `optimistic` would pass a
+  2-of-3-runs regression (REV-015)
+- `3831d63` test: 60 s budget for the full-app render smoke test
+- `f3fb545` + this file: conventions + records updated
+
+### Still open
+
+- **REV-009** — enable branch protection on `main` in GitHub settings so
+  a deploy can't land ahead of a failing CI (repo-settings action).
+- **REV-011** — fixed on `main` before this audit's report was written
+  (`c49354f`/`e92947b`); auditor's data matched our two-mechanism
+  diagnosis. Keep watching CI for residual axe flakes.
+- **INFO-01/02** — optional: measure the ~493 KiB modal-image prefetch
+  hit, CSP `unsafe-inline` hardening.

@@ -120,6 +120,10 @@ backend, no API layer, no auth, no database, no state library. Keep it that way.
   `src/common/ThemeModeProvider`. The provider owns `data-theme` on `<html>` and
   `localStorage.theme` — components must never read or write the DOM attr
   directly (the old `MutationObserver` in Home was removed for exactly this).
+  All `localStorage` access goes through `common/storage.js`
+  (`readStorage`/`writeStorage`): blocked storage (private mode, storage
+  policy) throws, and an unguarded call crashes the app above
+  ErrorBoundary — the wrappers degrade to no-persistence instead.
   The root `index.html` carries an inline bootstrap that applies `data-theme`
   before first paint — keep it in sync with the provider's init logic.
 - Talking-portrait captions: `profile-dark-en.vtt` is loaded as a
@@ -155,7 +159,8 @@ backend, no API layer, no auth, no database, no state library. Keep it that way.
 ## i18n
 
 - Every UI string goes through `content/translations/` — English, Polish, Spanish
-  required for every key (`translations.test.js` enforces parity). This includes
+  required for every key (`translations.test.js` enforces parity per project
+  field and across the full key tree). This includes
   headings, aria-labels, and alt text — nothing user-facing is hardcoded
 - Scroll targets always use `menuItems` `slug`, never the translated `name`
   (names differ per language; slugs are fixed)

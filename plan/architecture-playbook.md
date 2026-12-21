@@ -353,3 +353,8 @@ When adding or changing anything, prefer the following order:
 - Added `AGENTS.md` conventions contract (breakpoints, token rules, rail patterns, testing hooks, verification commands).
 - Localized all ToolsShowcase copy into `home.toolsShowcase` translations (EN/PL/ES), reusing `skillsetHeader`/`learnNextHeader`; icons remain index-mapped in the component.
 - README refreshed: real project list with live URLs, current exploring items, corrected architecture notes.
+
+### 2026-12-21 — External audit remediation
+
+- Independent audit of `82a3bdb` (CONDITIONAL PASS, 15 findings, 0 critical/high) remediated on `fix/external-audit`: a11y fixes (active-nav `--color-on-primary`, compact-band link names, thumbnail focus restore, portrait stop control, reduced-motion scroll), resilience (`common/storage.js` wrappers + bootstrap try/catch), and gate integrity (per-field i18n parity, median lighthouse aggregation, exact-match asset refs, non-empty bundle check, lighthouse CI artifacts, `engines >=22.19`).
+- Notable gate fixes worth remembering: `.lighthouserc.js` must set `aggregationMethod` explicitly — LHCI's default `optimistic` passes a regression present in 2 of 3 runs. `check-public-refs.js` prefix-matches only refs without a file extension (template-tail captures); complete filenames require exact hits.
