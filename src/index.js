@@ -1,4 +1,9 @@
-import { domMax, LazyMotion, MotionGlobalConfig } from "framer-motion";
+import {
+  domMax,
+  LazyMotion,
+  MotionConfig,
+  MotionGlobalConfig,
+} from "framer-motion";
 import React from "react";
 import ReactDOM from "react-dom/client";
 import { ThemeProvider } from "styled-components";
@@ -29,9 +34,14 @@ root.render(
               INEFFECTIVE_DYNAMIC_IMPORT). `strict` turns the m.*-only
               convention into a dev-time error instead of a silent regression. */}
           <LazyMotion features={domMax} strict>
-            <ErrorBoundary>
-              <App />
-            </ErrorBoundary>
+            {/* reducedMotion="user" honors the OS preference app-wide —
+                transform/layout animations go instant for reduced-motion
+                users (covers every m.* consumer, not per-component). */}
+            <MotionConfig reducedMotion="user">
+              <ErrorBoundary>
+                <App />
+              </ErrorBoundary>
+            </MotionConfig>
           </LazyMotion>
         </ThemeProvider>
       </ThemeModeProvider>
