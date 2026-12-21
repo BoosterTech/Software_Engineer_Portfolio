@@ -5,7 +5,7 @@
   "homepage": "https://boostertech.github.io/Software_Engineer_Portfolio/",
   "private": true,
   "engines": {
-    "node": ">=22.0.0"
+    "node": ">=22.19.0"
   },
   "dependencies": {
     "framer-motion": "12.43.0",
