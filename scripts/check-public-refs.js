@@ -58,9 +58,16 @@ function normalizeRef(ref) {
   return p;
 }
 
+const HAS_FILE_EXTENSION = /\.[a-z0-9]{1,5}$/i;
+
+// Prefix matching exists solely for BASE_URL captures truncated mid-token
+// at `${` (e.g. `profile_dark_${language}.mp4` → `profile_dark_`) — those
+// never carry a final extension. Any ref that DOES end in an extension is
+// a complete filename and must match exactly, or `cv.pdf.bak` would pass
+// for `cv.pdf` (external audit REV-007).
 function existsOrHasExtension(publicSet, ref) {
   if (publicSet.has(ref)) return true;
-  // Dynamic template tails: the captured ref is a prefix of the real filename.
+  if (HAS_FILE_EXTENSION.test(ref)) return false;
   return [...publicSet].some((p) => p.startsWith(ref));
 }
 
