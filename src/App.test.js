@@ -36,8 +36,14 @@ const renderWithProviders = (component) => {
   );
 };
 
-test("renders the welcome label without crashing", () => {
-  renderWithProviders(<App />);
-  const welcomeLabel = screen.getByText(/welcome to my portfolio/i);
-  expect(welcomeLabel).toBeInTheDocument();
-});
+// Rendering the whole tree takes ~15-20 s in jsdom on its own — under
+// parallel-suite CPU contention it can exceed the default 30 s timeout.
+test(
+  "renders the welcome label without crashing",
+  { timeout: 60_000 },
+  () => {
+    renderWithProviders(<App />);
+    const welcomeLabel = screen.getByText(/welcome to my portfolio/i);
+    expect(welcomeLabel).toBeInTheDocument();
+  }
+);
