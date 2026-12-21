@@ -1,4 +1,4 @@
-import{a as e}from"./rolldown-runtime-Dd404Og2.js";import{a as t,i as n,n as r,o as i,r as a,s as o,t as s}from"./index-Xvqr0d6n.js";import{A as ee,G as c,I as l,K as u,P as d,R as f,U as p,V as m,a as h,g,i as _,v,z as y}from"./vendor-C8cdcXTL.js";var b=e(u()),x=f(),S=d(m.div)`
+import{a as e}from"./rolldown-runtime-Dd404Og2.js";import{a as t,i as n,n as r,o as i,r as a,s as o,t as s}from"./index-BnbdIS_0.js";import{B as ee,F as c,H as l,K as u,L as d,W as f,a as p,g as m,i as h,j as g,q as _,v,z as y}from"./vendor-D_wh-GOq.js";var b=e(_()),x=y(),S=c(l.div)`
   position: fixed;
   top: 0;
   left: 0;
@@ -15,7 +15,7 @@ import{a as e}from"./rolldown-runtime-Dd404Og2.js";import{a as t,i as n,n as r,o
   @media (max-width: ${({theme:e})=>e.breakpoint.lg}) {
     padding: 0;
   }
-`,C=d(m.div)`
+`,C=c(l.div)`
   position: relative;
   width: 100%;
   max-width: 800px;
@@ -33,7 +33,7 @@ import{a as e}from"./rolldown-runtime-Dd404Og2.js";import{a as t,i as n,n as r,o
     border-radius: 0;
     border: none;
   }
-`,w=d.div`
+`,w=c.div`
   overflow-y: auto;
   overflow-x: hidden;
   overscroll-behavior: contain;
@@ -56,7 +56,7 @@ import{a as e}from"./rolldown-runtime-Dd404Og2.js";import{a as t,i as n,n as r,o
   @media (max-width: ${({theme:e})=>e.breakpoint.lg}) {
     max-height: none;
   }
-`,T=l`
+`,T=d`
   position: absolute;
   z-index: var(--z-sticky);
   display: flex;
@@ -85,11 +85,11 @@ import{a as e}from"./rolldown-runtime-Dd404Og2.js";import{a as t,i as n,n as r,o
     width: 18px;
     height: 18px;
   }
-`,E=d.button`
+`,E=c.button`
   ${T}
   top: max(var(--spacing-md), env(safe-area-inset-top, 0px));
   right: max(var(--spacing-md), env(safe-area-inset-right, 0px));
-`,D=d.button`
+`,D=c.button`
   ${T}
   top: 50%;
   transform: translateY(-50%);
@@ -98,12 +98,12 @@ import{a as e}from"./rolldown-runtime-Dd404Og2.js";import{a as t,i as n,n as r,o
   @media (max-width: ${({theme:e})=>e.breakpoint.lg}) {
     display: none;
   }
-`,O=d(m.div)`
+`,O=c(l.div)`
   position: relative;
   overflow: clip;
-`,k=d(m.div)`
+`,k=c(l.div)`
   background: var(--color-surface);
-`,A=d.div`
+`,A=c.div`
   position: relative;
   border-bottom: 1px solid var(--color-border);
 
@@ -137,7 +137,7 @@ import{a as e}from"./rolldown-runtime-Dd404Og2.js";import{a as t,i as n,n as r,o
       );
     }
   }
-`,j=d.img`
+`,j=c.img`
   width: 100%;
   height: auto;
   max-height: 450px;
@@ -160,7 +160,7 @@ import{a as e}from"./rolldown-runtime-Dd404Og2.js";import{a as t,i as n,n as r,o
   @media (max-height: 500px) {
     max-height: 200px;
   }
-`,M=d.div`
+`,M=c.div`
   padding: var(--spacing-xl) var(--spacing-xl) var(--spacing-2xl);
 
   @media (max-width: ${({theme:e})=>e.breakpoint.sm}) {
@@ -170,13 +170,13 @@ import{a as e}from"./rolldown-runtime-Dd404Og2.js";import{a as t,i as n,n as r,o
   @media (max-height: 500px) {
     padding: var(--spacing-md);
   }
-`,N=d.h2`
+`,N=c.h2`
   font-size: clamp(1.5rem, 3vw, 2rem);
   font-weight: 800;
   color: var(--color-text-primary);
   margin: 0 0 var(--spacing-md) 0;
   line-height: 1.3;
-`,P=d.div`
+`,P=c.div`
   font-size: 1rem;
   line-height: 1.8;
   color: var(--color-text-secondary);
@@ -201,12 +201,12 @@ import{a as e}from"./rolldown-runtime-Dd404Og2.js";import{a as t,i as n,n as r,o
   li:last-child {
     margin-bottom: 0;
   }
-`,F=d.div`
+`,F=c.div`
   display: flex;
   flex-wrap: wrap;
   gap: var(--spacing-xs);
   margin: var(--spacing-lg) 0;
-`,I=d.span`
+`,I=c.span`
   display: inline-flex;
   align-items: center;
   padding: var(--spacing-xxs) var(--spacing-sm);
@@ -216,12 +216,12 @@ import{a as e}from"./rolldown-runtime-Dd404Og2.js";import{a as t,i as n,n as r,o
   background: rgba(var(--color-text-primary-rgb), 0.08);
   border: 1px solid rgba(var(--color-text-primary-rgb), 0.18);
   border-radius: var(--radius-md);
-`,L=d.div`
+`,L=c.div`
   display: flex;
   flex-wrap: wrap;
   gap: var(--spacing-sm);
   margin-top: var(--spacing-lg);
-`,R=d(a)`
+`,R=c(a)`
   min-height: 36px;
   padding: var(--spacing-xs) var(--spacing-md);
   font-size: 0.9rem;
@@ -230,7 +230,7 @@ import{a as e}from"./rolldown-runtime-Dd404Og2.js";import{a as t,i as n,n as r,o
     border-color 0.3s ease,
     color 0.3s ease;
 
-  ${({$secondary:e})=>e?l`
+  ${({$secondary:e})=>e?d`
           color: var(--color-text-primary);
           background: transparent;
           border: 1px solid rgba(var(--color-text-primary-rgb), 0.35);
@@ -239,7 +239,7 @@ import{a as e}from"./rolldown-runtime-Dd404Og2.js";import{a as t,i as n,n as r,o
             background: rgba(var(--color-text-primary-rgb), 0.1);
             border-color: var(--color-text-primary);
           }
-        `:l`
+        `:d`
           color: var(--color-on-primary);
           background: var(--color-primary);
           border: 1px solid var(--color-primary);
@@ -255,4 +255,4 @@ import{a as e}from"./rolldown-runtime-Dd404Og2.js";import{a as t,i as n,n as r,o
     width: 16px;
     height: 16px;
   }
-`,z=c(),B=({project:e,onClose:a,onPrev:c,onNext:l,hasPrev:u,hasNext:d,returnFocusRef:f})=>{let{language:m}=o(),{projects:T}=i(),B=y(),V=t(`(max-width: ${n.breakpoint.lg})`),H=b.useRef(null),U=b.useRef(null),W=b.useRef(null),[G,K]=b.useState(0),[q,J]=b.useState(null),Y=b.useCallback(()=>{K(-1),c()},[c]),X=b.useCallback(()=>{K(1),l()},[l]);if(b.useEffect(()=>{if(!e)return;let t=f?.current??document.activeElement,n=window.scrollY;return document.body.style.position=`fixed`,document.body.style.top=`-${n}px`,document.body.style.left=`0`,document.body.style.right=`0`,W.current?.focus(),()=>{document.body.style.position=``,document.body.style.top=``,document.body.style.left=``,document.body.style.right=``,window.scrollTo(0,n),t instanceof HTMLElement&&t.focus({preventScroll:!0})}},[!!e]),b.useEffect(()=>{if(!e)return;let t=e=>{if(e.key===`Escape`)a();else if(e.key===`ArrowLeft`&&u&&Y(),e.key===`ArrowRight`&&d&&X(),e.key===`Tab`&&H.current){let t=H.current.querySelectorAll(`button, a[href], [tabindex]:not([tabindex="-1"])`);if(!t.length)return;let n=t[0],r=t[t.length-1];H.current.contains(document.activeElement)?e.shiftKey&&document.activeElement===n?(r.focus(),e.preventDefault()):!e.shiftKey&&document.activeElement===r&&(n.focus(),e.preventDefault()):(n.focus(),e.preventDefault())}};return window.addEventListener(`keydown`,t),()=>window.removeEventListener(`keydown`,t)},[e,a,Y,X,u,d]),b.useEffect(()=>{U.current?.scrollTo({top:0})},[e]),!e)return null;let Z=e.modalImageURL||e.imageURL,Q=B?{duration:.15}:{type:`spring`,stiffness:420,damping:34},te=B?{opacity:0}:{scale:.95,opacity:0,y:16},ne=B?{opacity:0}:{scale:.97,opacity:0,y:8,transition:{duration:.16,ease:`easeIn`}},$=B?0:55,re=B?{duration:.15}:{type:`spring`,stiffness:260,damping:28};return x.createPortal(z.jsx(S,{initial:{opacity:0},animate:{opacity:1},exit:{opacity:0},transition:{duration:B?.1:.18},onClick:a,"data-testid":`project-modal-backdrop`,children:z.jsxs(C,{ref:H,role:`dialog`,"aria-modal":`true`,"aria-label":e.title[m],"aria-describedby":`project-modal-description`,initial:te,animate:{scale:1,opacity:1,y:0},exit:ne,transition:Q,onClick:e=>e.stopPropagation(),drag:V?`x`:!1,dragConstraints:{left:0,right:0},dragElastic:0,dragMomentum:!1,dragDirectionLock:!0,onDragEnd:(e,t)=>{let{offset:n,velocity:r}=t;(n.x<-60||r.x<-400)&&d?X():(n.x>60||r.x>400)&&u&&Y()},style:{touchAction:V?`pan-y`:`auto`},children:[z.jsx(E,{ref:W,onClick:a,"aria-label":T.closeLabel,children:z.jsx(ee,{})}),u&&z.jsx(D,{$left:!0,onClick:Y,"aria-label":T.previousLabel,children:z.jsx(_,{})}),d&&z.jsx(D,{onClick:X,"aria-label":T.nextLabel,children:z.jsx(h,{})}),z.jsx(w,{ref:U,children:z.jsx(O,{layout:!0,children:z.jsx(p,{mode:`popLayout`,initial:!1,children:z.jsxs(k,{initial:{opacity:0,x:`${$*G}%`},animate:{opacity:1,x:0,scale:1},exit:{opacity:0,scale:B?1:.95,x:`${-$*G}%`},transition:re,children:[z.jsx(A,{children:z.jsx(j,{$loaded:q===Z,src:Z,width:e.modalImageURL?e.modalImageWidth:r,height:e.modalImageURL?e.modalImageHeight:675,alt:T.screenshotAlt.replace(`{title}`,e.title[m]),onLoad:()=>J(Z)})}),z.jsxs(M,{children:[z.jsx(N,{children:e.title[m]}),z.jsx(P,{id:`project-modal-description`,dangerouslySetInnerHTML:{__html:e.description[m]}}),e.technologies?.length>0&&z.jsx(F,{children:e.technologies.map(e=>z.jsx(I,{children:e},e))}),z.jsxs(L,{children:[e.variant===`comingSoon`&&z.jsx(s,{$inline:!0,children:T.comingSoonLabel}),e.GitHubPagesURL&&z.jsxs(R,{href:e.GitHubPagesURL,target:`_blank`,rel:`noopener noreferrer`,children:[z.jsx(g,{}),e.GitHubPagesURLTag?.[m]||`Live Demo`]}),e.GitHubRepoURL&&z.jsxs(R,{$secondary:!0,href:e.GitHubRepoURL,target:`_blank`,rel:`noopener noreferrer`,children:[z.jsx(v,{}),e.GitHubRepoURLTag?.[m]||`GitHub`]})]})]})]},e.title.English)})})})]})}),document.body)};export{B as default};
+`,z=u(),B=({project:e,onClose:a,onPrev:c,onNext:l,hasPrev:u,hasNext:d,returnFocusRef:_})=>{let{language:y}=o(),{projects:T}=i(),B=ee(),V=t(`(max-width: ${n.breakpoint.lg})`),H=b.useRef(null),U=b.useRef(null),W=b.useRef(null),[G,K]=b.useState(0),[q,J]=b.useState(null),Y=b.useCallback(()=>{K(-1),c()},[c]),X=b.useCallback(()=>{K(1),l()},[l]);if(b.useEffect(()=>{if(!e)return;let t=_?.current??document.activeElement,n=window.scrollY;return document.body.style.position=`fixed`,document.body.style.top=`-${n}px`,document.body.style.left=`0`,document.body.style.right=`0`,W.current?.focus(),()=>{document.body.style.position=``,document.body.style.top=``,document.body.style.left=``,document.body.style.right=``,window.scrollTo(0,n),t instanceof HTMLElement&&t.focus({preventScroll:!0})}},[!!e]),b.useEffect(()=>{if(!e)return;let t=e=>{if(e.key===`Escape`)a();else if(e.key===`ArrowLeft`&&u&&Y(),e.key===`ArrowRight`&&d&&X(),e.key===`Tab`&&H.current){let t=H.current.querySelectorAll(`button, a[href], [tabindex]:not([tabindex="-1"])`);if(!t.length)return;let n=t[0],r=t[t.length-1];H.current.contains(document.activeElement)?e.shiftKey&&document.activeElement===n?(r.focus(),e.preventDefault()):!e.shiftKey&&document.activeElement===r&&(n.focus(),e.preventDefault()):(n.focus(),e.preventDefault())}};return window.addEventListener(`keydown`,t),()=>window.removeEventListener(`keydown`,t)},[e,a,Y,X,u,d]),b.useEffect(()=>{U.current?.scrollTo({top:0})},[e]),!e)return null;let Z=e.modalImageURL||e.imageURL,Q=B?{duration:.15}:{type:`spring`,stiffness:420,damping:34},te=B?{opacity:0}:{scale:.95,opacity:0,y:16},ne=B?{opacity:0}:{scale:.97,opacity:0,y:8,transition:{duration:.16,ease:`easeIn`}},$=B?0:55,re=B?{duration:.15}:{type:`spring`,stiffness:260,damping:28};return x.createPortal(z.jsx(S,{initial:{opacity:0},animate:{opacity:1},exit:{opacity:0},transition:{duration:B?.1:.18},onClick:a,"data-testid":`project-modal-backdrop`,children:z.jsxs(C,{ref:H,role:`dialog`,"aria-modal":`true`,"aria-label":e.title[y],"aria-describedby":`project-modal-description`,initial:te,animate:{scale:1,opacity:1,y:0},exit:ne,transition:Q,onClick:e=>e.stopPropagation(),drag:V?`x`:!1,dragConstraints:{left:0,right:0},dragElastic:0,dragMomentum:!1,dragDirectionLock:!0,onDragEnd:(e,t)=>{let{offset:n,velocity:r}=t;(n.x<-60||r.x<-400)&&d?X():(n.x>60||r.x>400)&&u&&Y()},style:{touchAction:V?`pan-y`:`auto`},children:[z.jsx(E,{ref:W,onClick:a,"aria-label":T.closeLabel,children:z.jsx(g,{})}),u&&z.jsx(D,{$left:!0,onClick:Y,"aria-label":T.previousLabel,children:z.jsx(h,{})}),d&&z.jsx(D,{onClick:X,"aria-label":T.nextLabel,children:z.jsx(p,{})}),z.jsx(w,{ref:U,children:z.jsx(O,{layout:!0,children:z.jsx(f,{mode:`popLayout`,initial:!1,children:z.jsxs(k,{initial:{opacity:0,x:`${$*G}%`},animate:{opacity:1,x:0,scale:1},exit:{opacity:0,scale:B?1:.95,x:`${-$*G}%`},transition:re,children:[z.jsx(A,{children:z.jsx(j,{$loaded:q===Z,src:Z,width:e.modalImageURL?e.modalImageWidth:r,height:e.modalImageURL?e.modalImageHeight:675,alt:T.screenshotAlt.replace(`{title}`,e.title[y]),onLoad:()=>J(Z)})}),z.jsxs(M,{children:[z.jsx(N,{children:e.title[y]}),z.jsx(P,{id:`project-modal-description`,dangerouslySetInnerHTML:{__html:e.description[y]}}),e.technologies?.length>0&&z.jsx(F,{children:e.technologies.map(e=>z.jsx(I,{children:e},e))}),z.jsxs(L,{children:[e.variant===`comingSoon`&&z.jsx(s,{$inline:!0,children:T.comingSoonLabel}),e.GitHubPagesURL&&z.jsxs(R,{href:e.GitHubPagesURL,target:`_blank`,rel:`noopener noreferrer`,children:[z.jsx(m,{}),e.GitHubPagesURLTag?.[y]||`Live Demo`]}),e.GitHubRepoURL&&z.jsxs(R,{$secondary:!0,href:e.GitHubRepoURL,target:`_blank`,rel:`noopener noreferrer`,children:[z.jsx(v,{}),e.GitHubRepoURLTag?.[y]||`GitHub`]})]})]})]},e.title.English)})})})]})}),document.body)};export{B as default};
