@@ -181,7 +181,7 @@ const Navigation = () => {
       <Link
         href="#home"
         to={menuItems[language][0].slug}
-        smooth={true}
+        smooth={!shouldReduceMotion}
         offset={menuItems[language][0].offset}
         duration={700}
         onClick={handleClick}
@@ -201,7 +201,7 @@ const Navigation = () => {
               data-testid={`nav-link-${item.slug}`}
               href={`#${item.slug}`}
               to={item.slug}
-              smooth={true}
+              smooth={!shouldReduceMotion}
               offset={getOffset(item)}
               duration={700}
               key={index}
@@ -243,7 +243,7 @@ const Navigation = () => {
               aria-current={activeId === item.slug ? "location" : undefined}
               href={`#${item.slug}`}
               to={item.slug}
-              smooth={true}
+              smooth={!shouldReduceMotion}
               offset={getOffset(item)}
               duration={700}
               key={index}
