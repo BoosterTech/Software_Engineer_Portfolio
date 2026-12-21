@@ -1,5 +1,5 @@
-const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/ProjectModal-C4KbfV9r.js","assets/rolldown-runtime-Dd404Og2.js","assets/vendor-D_wh-GOq.js"])))=>i.map(i=>d[i]);
-import{a as e}from"./rolldown-runtime-Dd404Og2.js";import{A as t,B as n,C as r,D as i,E as a,F as o,G as s,H as c,I as l,K as u,L as d,M as f,N as p,O as m,P as h,R as g,S as _,T as v,U as y,V as b,W as x,_ as ee,a as te,b as S,c as C,d as w,f as T,g as ne,h as re,i as ie,k as E,l as ae,m as oe,n as se,o as ce,p as le,q as ue,r as de,s as et,t as tt,u as nt,v as rt,w as it,x as at,y as ot}from"./vendor-D_wh-GOq.js";(function(){let e=document.createElement(`link`).relList;if(e&&e.supports&&e.supports(`modulepreload`))return;for(let e of document.querySelectorAll(`link[rel="modulepreload"]`))t(e);new MutationObserver(e=>{for(let n of e)if(n.type===`childList`)for(let e of n.addedNodes)e.tagName===`LINK`&&e.rel===`modulepreload`&&t(e)}).observe(document,{childList:!0,subtree:!0});function t(e){var t;if(e.ep)return;e.ep=!0;let n=(t={},e.integrity&&(t.integrity=e.integrity),e.referrerPolicy&&(t.referrerPolicy=e.referrerPolicy),t.credentials=e.crossOrigin===`use-credentials`?`include`:e.crossOrigin===`anonymous`?`omit`:`same-origin`,t);fetch(e.href,n)}})();var D=e(ue()),st=e(g()),ct=e=>{try{return localStorage.getItem(e)}catch{return null}},O=(e,t)=>{try{localStorage.setItem(e,t)}catch{}},k=u(),lt={English:`en`,Polish:`pl`,Spanish:`es`},ut=D.createContext({language:`English`,setLanguage:()=>{}}),dt=({children:e,initialLanguage:t=`English`})=>{let[n,r]=D.useState(()=>{let e=ct(`language`);return lt[e]?e:t}),i=D.useCallback(e=>D.startTransition(()=>r(e)),[]);return D.useEffect(()=>{document.documentElement.lang=lt[n]||`en`,O(`language`,n)},[n]),k.jsx(ut.Provider,{value:{language:n,setLanguage:i},children:e})},A=()=>D.useContext(ut),en={English:{home:{contentHeaderPlain:`Software`,contentHeaderAccent:`Engineer`,contentHeaderTechStack:`< AI-Directed Engineering | Next.js • React • TypeScript • Production SaaS />`,welcomeLabel:`WELCOME TO MY PORTFOLIO`,headerParagraph:`
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/ProjectModal-BhY9sjTW.js","assets/rolldown-runtime-Dd404Og2.js","assets/vendor-CANKmXjc.js"])))=>i.map(i=>d[i]);
+import{a as e}from"./rolldown-runtime-Dd404Og2.js";import{A as t,B as n,C as r,D as i,E as a,F as o,G as s,H as c,I as l,J as u,K as d,L as f,M as p,N as m,O as h,P as g,R as _,S as v,T as y,U as b,V as x,W as ee,_ as te,a as S,b as C,c as w,d as T,f as E,g as ne,h as re,i as ie,k as D,l as ae,m as oe,n as se,o as ce,p as le,q as ue,r as de,s as et,t as tt,u as nt,v as rt,w as it,x as at,y as ot}from"./vendor-CANKmXjc.js";(function(){let e=document.createElement(`link`).relList;if(e&&e.supports&&e.supports(`modulepreload`))return;for(let e of document.querySelectorAll(`link[rel="modulepreload"]`))t(e);new MutationObserver(e=>{for(let n of e)if(n.type===`childList`)for(let e of n.addedNodes)e.tagName===`LINK`&&e.rel===`modulepreload`&&t(e)}).observe(document,{childList:!0,subtree:!0});function t(e){var t;if(e.ep)return;e.ep=!0;let n=(t={},e.integrity&&(t.integrity=e.integrity),e.referrerPolicy&&(t.referrerPolicy=e.referrerPolicy),t.credentials=e.crossOrigin===`use-credentials`?`include`:e.crossOrigin===`anonymous`?`omit`:`same-origin`,t);fetch(e.href,n)}})();var O=e(u()),st=e(_()),ct=e=>{try{return localStorage.getItem(e)}catch{return null}},k=(e,t)=>{try{localStorage.setItem(e,t)}catch{}},A=ue(),lt={English:`en`,Polish:`pl`,Spanish:`es`},ut=O.createContext({language:`English`,setLanguage:()=>{}}),dt=({children:e,initialLanguage:t=`English`})=>{let[n,r]=O.useState(()=>{let e=ct(`language`);return lt[e]?e:t}),i=O.useCallback(e=>O.startTransition(()=>r(e)),[]);return O.useEffect(()=>{document.documentElement.lang=lt[n]||`en`,k(`language`,n)},[n]),A.jsx(ut.Provider,{value:{language:n,setLanguage:i},children:e})},j=()=>O.useContext(ut),en={English:{home:{contentHeaderPlain:`Software`,contentHeaderAccent:`Engineer`,contentHeaderTechStack:`< AI-Directed Engineering | Next.js • React • TypeScript • Production SaaS />`,welcomeLabel:`WELCOME TO MY PORTFOLIO`,headerParagraph:`
 Hi, I'm Dariusz Podczasik.
 A Software Engineer focused on building modern web applications and AI-powered SaaS products.`,viewMyWork:`View My Work`,viewCV:`View CV`,cvUrl:`/Software_Engineer_Portfolio/cv.html`,cvPdfUrl:`/Software_Engineer_Portfolio/Dariusz_Podczasik_Software_Engineer_CV.pdf`,portraitAlt:`Portrait of Dariusz Podczasik`,hearMeLabel:`Hear me — play a short video greeting`,stopPortraitLabel:`Stop video greeting`,captionsLabel:`English captions`,skillsetHeader:`My Technology Stack`,learnNextHeader:`Currently Exploring`,toolsShowcase:{titlePlain:`Built with the`,titleAccent:`Best Tools`,description:`I craft fast, scalable, and modern web applications using a powerful ecosystem of cutting-edge technologies.`,features:[{title:`Performance Optimized`,subtitle:`Fast loads`},{title:`Scalable Architecture`,subtitle:`Grows cleanly`},{title:`Developer Experience`,subtitle:`Clean APIs`},{title:`Modern UI/UX`,subtitle:`Polished interfaces`}],exploreParagraph:`Leveling up my skills and building the future, one line at a time.`,exploreAriaLabel:`Technologies I'm currently exploring`,exploreItems:[{name:`Artificial Intelligence`,description:`Building AI-powered features`},{name:`Stripe`,description:`Payment infrastructure`},{name:`AI-Directed Engineering`,description:`AI-assisted development`},{name:`Framer Motion`,description:`Production-ready animations`},{name:`SaaS Architecture`,description:`Scalable SaaS patterns`}],moreTitle:`And More`,moreSubtitle:`Always learning.`}},about:{journeyLabel:`MY JOURNEY`,journeyHeaderPlain:`From Embedded`,journeyHeaderAccent:`to Full-Stack`,journeyParagraph:`
 <p>My journey began with electronics, embedded systems, C++, and OpenGL before evolving into modern web development. Today I build production-ready applications using React, Next.js, TypeScript, and Supabase. I combine solid software engineering principles with AI-assisted workflows to create scalable, impactful solutions.</p>
@@ -7,7 +7,7 @@ A Software Engineer focused on building modern web applications and AI-powered S
 <p>Moja droga zaczęła się od elektroniki, systemów wbudowanych, C++ i OpenGL, zanim przerodziła się w nowoczesny rozwój webowy. Dziś buduję aplikacje produkcyjne z React, Next.js, TypeScript i Supabase. Łączę solidne fundamenty inżynierii oprogramowania ze wsparciem AI, tworząc skalowalne, wartościowe rozwiązania.</p>
       `,journeyFeatures:[{title:`Systemy full-stack`,description:`Projektuję kompletne systemy informatyczne — od uwierzytelniania i baz danych po API, wdrożenia i bezpieczeństwo. Rozumienie całości jest kluczowe.`},{title:`Inżynieria wspomagana przez AI`,description:`Wykorzystuję AI jako partnera inżynierskiego, aby przyspieszać implementację przy zachowaniu jakości, skalowalności i łatwości utrzymania.`},{title:`Rozwiązywanie problemów`,description:`Tworzę oprogramowanie, które rozwiązuje realne problemy i dostarcza wyjątkowych doświadczeń użytkownikom.`},{title:`Ciągły rozwój`,description:`Stale rozwijam wiedzę w zakresie architektury oprogramowania, projektowania systemów, AI i chmury — to fundament mojego rozwoju jako inżyniera.`}]},contact:{headerPlain:`Napisz`,headerAccent:`do mnie`,contactParagraph:`Stwórzmy razem coś wyjątkowego.`},error:{title:`Coś poszło nie tak`,message:`Wystąpił nieoczekiwany błąd. Odśwież stronę.`,reloadLabel:`Odśwież stronę`},footer:{tagline:`Doskonałość inżynieryjna w kodzie i designie.`,rightsReserved:`Wszelkie prawa zastrzeżone.`},nav:{mainAriaLabel:`Nawigacja główna`,skipLinkLabel:`Przejdź do treści`,menuToggleLabel:`Przełącz menu nawigacji`,themeToggleLabel:`Przełącz tryb ciemny`,languageGroupLabel:`Selektor języka`,languageSelectLabel:`Wybierz język`,shareLabel:`Udostępnij to portfolio`,shareTitle:`Dariusz Podczasik — Software Engineer`,shareText:`Zobacz portfolio Dariusza — projektowanie wspomagane AI i nowoczesne aplikacje webowe.`,shareCopied:`Link skopiowany`,shareError:`Nie udało się skopiować linku`},projects:{header:`Proȷekty`,regionLabel:`Karuzela projektów`,previousLabel:`Poprzedni projekt`,nextLabel:`Następny projekt`,goToLabel:`Przejdź do projektu`,githubProfileLabel:`Odwiedź mój profil GitHub`,closeLabel:`Zamknij`,comingSoonLabel:`Wkrótce`,expandLabel:`Rozwiń {title}`,liveDemoLabel:`Demo na żywo`,repoLabel:`GitHub`,screenshotAlt:`{title} — zrzut ekranu projektu`}},Spanish:{home:{contentHeaderPlain:`Ingeniero de`,contentHeaderAccent:`Software`,contentHeaderTechStack:`< AI-Directed Engineering | Next.js • React • TypeScript • SaaS de producción />`,welcomeLabel:`BIENVENIDO A MI PORTAFOLIO`,headerParagraph:`Hola, soy Dariusz Podczasik. Ingeniero de software especializado en aplicaciones web modernas y productos SaaS impulsados por IA.`,viewMyWork:`Ver proyectos`,viewCV:`Ver CV`,cvUrl:`/Software_Engineer_Portfolio/cv.html`,cvPdfUrl:`/Software_Engineer_Portfolio/Dariusz_Podczasik_Software_Engineer_CV.pdf`,portraitAlt:`Retrato de Dariusz Podczasik`,hearMeLabel:`Escúchame — reproducir un breve saludo en video`,stopPortraitLabel:`Detener el saludo en video`,captionsLabel:`Subtítulos en inglés`,skillsetHeader:`Mi stack tecnológico`,learnNextHeader:`Actualmente aprendiendo`,toolsShowcase:{titlePlain:`Construyo con`,titleAccent:`las mejores herramientas`,description:`Creo aplicaciones web rápidas, escalables y modernas usando un potente ecosistema de tecnologías de vanguardia.`,features:[{title:`Rendimiento optimizado`,subtitle:`Cargas rápidas`},{title:`Arquitectura escalable`,subtitle:`Crece sin problemas`},{title:`Experiencia de desarrollador`,subtitle:`APIs limpias`},{title:`UI/UX moderno`,subtitle:`Interfaces pulidas`}],exploreParagraph:`Subiendo de nivel y construyendo el futuro, una línea a la vez.`,exploreAriaLabel:`Tecnologías que estoy explorando`,exploreItems:[{name:`Inteligencia artificial`,description:`Funciones impulsadas por IA`},{name:`Stripe`,description:`Infraestructura de pagos`},{name:`AI-Directed Engineering`,description:`Desarrollo asistido por IA`},{name:`Framer Motion`,description:`Animaciones listas para producción`},{name:`Arquitectura SaaS`,description:`Patrones SaaS escalables`}],moreTitle:`Y más`,moreSubtitle:`Siempre aprendiendo.`}},about:{journeyLabel:`MI VIAJE`,journeyHeaderPlain:`De embedded`,journeyHeaderAccent:`a full-stack`,journeyParagraph:`
 <p>Mi viaje comenzó con electrónica, sistemas embebidos, C++ y OpenGL, antes de evolucionar hacia el desarrollo web moderno. Hoy construyo aplicaciones listas para producción con React, Next.js, TypeScript y Supabase. Combino principios sólidos de ingeniería de software con flujos asistidos por IA para crear soluciones escalables e impactantes.</p>
-      `,journeyFeatures:[{title:`Sistemas full-stack`,description:`Diseño sistemas completos: desde autenticación y bases de datos hasta APIs, despliegue y seguridad. Entender cómo encaja cada parte es esencial.`},{title:`Ingeniería asistida por IA`,description:`Uso la IA como aliada de ingeniería para acelerar la implementación manteniendo calidad de código, escalabilidad y mantenibilidad a largo plazo.`},{title:`Resolución de problemas`,description:`Me apasiona crear software que resuelva problemas reales y ofrezca experiencias de usuario sobresalientes.`},{title:`Aprendizaje continuo`,description:`Me mantengo al día en arquitectura de software, diseño de sistemas, IA y tecnologías en la nube — esencial para mi crecimiento como ingeniero.`}]},contact:{headerPlain:`Ponte en`,headerAccent:`contacto`,contactParagraph:`Construyamos algo increíble juntos.`},error:{title:`Algo salió mal`,message:`Se produjo un error inesperado. Recarga la página.`,reloadLabel:`Recargar página`},footer:{tagline:`Excelencia en ingeniería a través del código y el diseño.`,rightsReserved:`Todos los derechos reservados.`},nav:{mainAriaLabel:`Navegación principal`,skipLinkLabel:`Saltar al contenido`,menuToggleLabel:`Alternar menú de navegación`,themeToggleLabel:`Cambiar modo oscuro`,languageGroupLabel:`Selector de idioma`,languageSelectLabel:`Seleccionar idioma`,shareLabel:`Compartir este portafolio`,shareTitle:`Dariusz Podczasik — Software Engineer`,shareText:`Mira el portafolio de Dariusz — ingeniería dirigida por IA y aplicaciones web modernas.`,shareCopied:`Enlace copiado`,shareError:`No se pudo copiar el enlace`},projects:{header:`Proyectos`,regionLabel:`Carrusel de proyectos`,previousLabel:`Proyecto anterior`,nextLabel:`Proyecto siguiente`,goToLabel:`Ir al proyecto`,githubProfileLabel:`Visita mi perfil de GitHub`,closeLabel:`Cerrar`,comingSoonLabel:`Próximamente`,expandLabel:`Expandir {title}`,liveDemoLabel:`Demo en vivo`,repoLabel:`GitHub`,screenshotAlt:`{title} — captura de pantalla del proyecto`}}},j=()=>{let{language:e}=A();return en[e]||en.English},tn=o.main`
+      `,journeyFeatures:[{title:`Sistemas full-stack`,description:`Diseño sistemas completos: desde autenticación y bases de datos hasta APIs, despliegue y seguridad. Entender cómo encaja cada parte es esencial.`},{title:`Ingeniería asistida por IA`,description:`Uso la IA como aliada de ingeniería para acelerar la implementación manteniendo calidad de código, escalabilidad y mantenibilidad a largo plazo.`},{title:`Resolución de problemas`,description:`Me apasiona crear software que resuelva problemas reales y ofrezca experiencias de usuario sobresalientes.`},{title:`Aprendizaje continuo`,description:`Me mantengo al día en arquitectura de software, diseño de sistemas, IA y tecnologías en la nube — esencial para mi crecimiento como ingeniero.`}]},contact:{headerPlain:`Ponte en`,headerAccent:`contacto`,contactParagraph:`Construyamos algo increíble juntos.`},error:{title:`Algo salió mal`,message:`Se produjo un error inesperado. Recarga la página.`,reloadLabel:`Recargar página`},footer:{tagline:`Excelencia en ingeniería a través del código y el diseño.`,rightsReserved:`Todos los derechos reservados.`},nav:{mainAriaLabel:`Navegación principal`,skipLinkLabel:`Saltar al contenido`,menuToggleLabel:`Alternar menú de navegación`,themeToggleLabel:`Cambiar modo oscuro`,languageGroupLabel:`Selector de idioma`,languageSelectLabel:`Seleccionar idioma`,shareLabel:`Compartir este portafolio`,shareTitle:`Dariusz Podczasik — Software Engineer`,shareText:`Mira el portafolio de Dariusz — ingeniería dirigida por IA y aplicaciones web modernas.`,shareCopied:`Enlace copiado`,shareError:`No se pudo copiar el enlace`},projects:{header:`Proyectos`,regionLabel:`Carrusel de proyectos`,previousLabel:`Proyecto anterior`,nextLabel:`Proyecto siguiente`,goToLabel:`Ir al proyecto`,githubProfileLabel:`Visita mi perfil de GitHub`,closeLabel:`Cerrar`,comingSoonLabel:`Próximamente`,expandLabel:`Expandir {title}`,liveDemoLabel:`Demo en vivo`,repoLabel:`GitHub`,screenshotAlt:`{title} — captura de pantalla del proyecto`}}},M=()=>{let{language:e}=j();return en[e]||en.English},tn=o.main`
   position: relative;
   z-index: var(--z-content);
   max-width: var(--container-max-width);
@@ -19,14 +19,14 @@ A Software Engineer focused on building modern web applications and AI-powered S
     width: 100%;
     padding: 0 var(--spacing-md);
   }
-`,M={light:`#ffffff`,dark:`#0a0f1c`},nn=d`
+`,N={light:`#ffffff`,dark:`#0a0f1c`},nn=f`
   :root {
     /* Light theme colors */
     --color-primary: #2563eb;
     --color-primary-hover: #1d4ed8;
     --color-secondary: #64748b;
     --color-accent: #06b6d4;
-    --color-background: ${M.light};
+    --color-background: ${N.light};
     --color-surface: #f8fafc;
     --color-surface-rgb: 248, 250, 252;
     --color-text-primary: #0f172a;
@@ -41,7 +41,7 @@ A Software Engineer focused on building modern web applications and AI-powered S
     --color-dark-primary-hover: #1e6fd6;
     --color-dark-secondary: #94a3b8;
     --color-dark-accent: #22d3ee;
-    --color-dark-background: ${M.dark};
+    --color-dark-background: ${N.dark};
     --color-dark-surface: rgba(17, 24, 39, 0.8);
     --color-dark-text-primary: #ffffff;
     --color-dark-text-secondary: #94a3b8;
@@ -190,7 +190,7 @@ A Software Engineer focused on building modern web applications and AI-powered S
     --color-code-boolean: #56b6c2;
     --color-code-variable: #61afef;
   }
-`,rn=D.createContext({isDark:!1,toggleTheme:()=>{}}),an=({children:e,initialIsDark:t})=>{let[n,r]=D.useState(()=>{if(typeof t==`boolean`)return t;let e=ct(`theme`);return e?e===`dark`:window.matchMedia(`(prefers-color-scheme: dark)`).matches});D.useEffect(()=>{n?(document.documentElement.setAttribute(`data-theme`,`dark`),O(`theme`,`dark`)):(document.documentElement.removeAttribute(`data-theme`),O(`theme`,`light`));let e=M[n?`dark`:`light`];document.querySelectorAll(`meta[name="theme-color"]`).forEach(t=>t.setAttribute(`content`,e))},[n]);let i=D.useCallback(()=>D.startTransition(()=>r(e=>!e)),[]);return k.jsx(rn.Provider,{value:{isDark:n,toggleTheme:i},children:e})},on=()=>D.useContext(rn),sn=o.button`
+`,rn=O.createContext({isDark:!1,toggleTheme:()=>{}}),an=({children:e,initialIsDark:t})=>{let[n,r]=O.useState(()=>{if(typeof t==`boolean`)return t;let e=ct(`theme`);return e?e===`dark`:window.matchMedia(`(prefers-color-scheme: dark)`).matches});O.useEffect(()=>{n?(document.documentElement.setAttribute(`data-theme`,`dark`),k(`theme`,`dark`)):(document.documentElement.removeAttribute(`data-theme`),k(`theme`,`light`));let e=N[n?`dark`:`light`];document.querySelectorAll(`meta[name="theme-color"]`).forEach(t=>t.setAttribute(`content`,e))},[n]);let i=O.useCallback(()=>O.startTransition(()=>r(e=>!e)),[]);return A.jsx(rn.Provider,{value:{isDark:n,toggleTheme:i},children:e})},on=()=>O.useContext(rn),sn=o.button`
   display: flex;
   align-items: center;
   justify-content: center;
@@ -257,7 +257,7 @@ A Software Engineer focused on building modern web applications and AI-powered S
     opacity 0.3s ease;
 
   ${({$isDark:e})=>e&&`transform: scale(1); opacity: 1;`}
-`,dn=({$isDark:e})=>k.jsxs(cn,{children:[k.jsx(ln,{$isDark:e}),k.jsx(un,{$isDark:e})]}),er=()=>{let{isDark:e,toggleTheme:t}=on(),{nav:n}=j();return k.jsx(sn,{onClick:t,onMouseDown:e=>e.stopPropagation(),"data-testid":`dark-mode-toggle`,role:`switch`,"aria-checked":e,"aria-label":n.themeToggleLabel,tabIndex:0,onKeyDown:e=>{(e.key===`Enter`||e.key===` `)&&(e.preventDefault(),t())},children:k.jsx(dn,{$isDark:e})})},tr=o.div`
+`,dn=({$isDark:e})=>A.jsxs(cn,{children:[A.jsx(ln,{$isDark:e}),A.jsx(un,{$isDark:e})]}),er=()=>{let{isDark:e,toggleTheme:t}=on(),{nav:n}=M();return A.jsx(sn,{onClick:t,onMouseDown:e=>e.stopPropagation(),"data-testid":`dark-mode-toggle`,role:`switch`,"aria-checked":e,"aria-label":n.themeToggleLabel,tabIndex:0,onKeyDown:e=>{(e.key===`Enter`||e.key===` `)&&(e.preventDefault(),t())},children:A.jsx(dn,{$isDark:e})})},tr=o.div`
   display: flex;
   position: relative;
 `,nr=o.button`
@@ -338,7 +338,7 @@ A Software Engineer focused on building modern web applications and AI-powered S
     color: var(--color-primary);
   }
 
-  ${e=>e.$isActive&&d`
+  ${e=>e.$isActive&&f`
       background: rgba(var(--color-primary-rgb, 99, 102, 241), 0.1);
       color: var(--color-primary);
       font-weight: 600;
@@ -351,7 +351,7 @@ A Software Engineer focused on building modern web applications and AI-powered S
     border: 1px solid var(--color-border);
     flex-shrink: 0;
   }
-`,N=[{name:`English`,flag:`data:image/webp;base64,UklGRvIEAABXRUJQVlA4IOYEAADwFQCdASowADAAPlEei0UjoaEcbt4AOAUEtgBOmXs7D9a8yKjf0f8G5J3z5Tj/xX6J/mwepPzE/sp+sHvoeiPzmeoU9ADpS/77/xLU2aO52/g98JEL7W8JO8H3VZJf73vBIAPy/+k/7/jK0lmM30Ic+D057A/6xf8Lr+ftz7KX7eE4ClfGRVjhmAhiMnD8t0ooLNFXyiEaZxVTcDlqlj332v53h4ko3xyuzo7xcXgg43e8Hd6tMFtwAP7+q3M1P0FmZboY4nQ+f0exKGyqc0OtERMrdhegMGE5xNRNaV+paU3cZ3/xLA/4MlOQKSkBHkxX02fi71zJ4EznB3RVmk6VSqmahlDP/rOWl6r9PzWIak+e9COyQf4lHNKNb88vs9kfZVFBU179SXHZs2WNGK4/R4nlzM6ofQPjJsAC+HFgUz+zEEzjovACtxcod/n+9Aae8HG+wlPeagYj+qqkI1Wu1wGdiSs3NwfRasFrFdzrWDUiVxMxHERp7NMjMZrgcPRn7xs2Uy/92CS4hce0UIFnPsnxmnOJdNaLNWgYRQYrn4cdiba7HlbZ6jjy9OwN+y2v4TeSaU2/GzUh6gUiog07s97fZ+GnyoH2EeO6f/RiROjFBeeT/jcLkJwBJk6H7ijvdwUAwR5jxBVX0xN8JiDOalAFUM31Tj++7R10NO+4Bdh43a3zZX8WnHhihQ+gNDETsB4vcOOflpJt+zFNGvx0DInPshfBs8lZqPU/qMatxA6n14FHchREwxcXfx/LbzvLjbe4Rxa6/qWQO9keq3nHEuyb5X7nmF/dK/85/cVnvvmYBsr41aUbfHbmltGwLHDh+D2F/kx3oXlH8y4rmAtn/P0C0ITluT/9SEkPvF5/4wjbMWxLpNPqId63Isxxd3HVH9Q6OXP507mMjBYZc9dwdsIyBoatRe5WZco4f8mOdjFaL/NIRL6qE157csLu2ZfoqLLO+A3DDt5qqUflg9Pw3dVNb2U1D/3g75MJu7dlBQ6cPO7HecK6eoA+Tl6Sm92JCFYPGO9bCpRKIwWT4KY7WSmPEJKHWWQvfe+B5XB9qzrP2c/Hu4+gb40bC0tfSWJSAF7o1Gn4BHS7H36Z6w2N3hmfkeREGM4NBKgMt8rwyPH02n9/5d+4rmf8WmMwMWRSwgT/Yv1Iuo685pfqr9AC0WDe36nIe20D4sknyBebWRpfn8VcXlBLQEM4e0bjonkBVu26hvt98lEWQBbtvmVBkeOoVQJD728dtJFAbTm9P9eBoU15HGLWignBP+V3CuhVxQumAkqYFk3LLnWzsZQH9v6SGACS/PywE2GjGpv2uRu0SRVSC0+i1QqRgqscFmSbUa+OE9lLZ1iYlYPhLlhs2iPnsR4JESPP/THXL/kU/f9nDZZLh7bb+qbGTzvDfJmwOeDAyiBxZAUgC0ZUF2n7rRF2BLBXx+0EU1lt1vzz88b+vfHO59Nm/tRDARISF5LgSijw7WOQ/Q/2f/WpJF6uRNvtV4eQOfWAsOE2HssYsCEPYS3ZFvKX8KZO+XOuw/n+hbIpcH0jgYXJf0DXIPBagynMgj7lrdnJXGXklCc7Q62Dv/XMLYwZQ+lYMwlDArzjfdVP5qiLrnl2ubVmLPZCQDJNqaeAiJDtVTLAlvDi5rX50HPG35WSc/3yLKuVJ+dEnowAAAA=`,code:`EN`},{name:`Polish`,flag:`data:image/webp;base64,UklGRigDAABXRUJQVlA4WAoAAAAQAAAALwAALwAAQUxQSPwBAAABkFzbtmlb8+x1njJ437Z/JjaLthmBHYptl/1//dnYa8/5ebEjiIgJQMXBgGLa+gu3P3eNjHR9vnNxw/QCsIAaF1agdffTQVH/pYae7xuLwoqaWMDES12iPDopkR5dVPflSQhWA0PjkW7RnaqY7lTP8SZYVSXmvFKKSTVkTHozH2UVJZb1KFI1ZlTfapQVldguuuro1B6UFRh2yJPqmly7Uf7HsEKJqjOT1sD+ETC/S0l1T+pZhACgQOMzuTJ0vWxCARiOKirLqJMwBExpF/OgOqchGC4oKtOoKzCMaxNzoTonAnvlytZ1EHislE/Sc0wfEPOhhmatkytj18ZzijlFXbolz8l1/5NSTtS3TjGvvkGPeY+OpMxjj6iMqb6vSnl9vyvPyfXgomJOUVc2yHNybZ41JOZDDc/GM6V8kl4CB+T5uA4DEzvEXKiuyTBcUcwl6josYHqXmAfVPRMBhlOKeUSdhQEFml7Jc3C9a0EBIGBxr1L9kvqWIuBvw3o568WkTTD8u8Q+eapPch1Eif8b9olej0QdgKHSEmv75awVXQMbUKLyEos+KEXWgjHp42KUqNbQfKZPdGdldKf6zrbAUL0FTLneI9KjkxLp0Un13pyGYKhlYQUmHH49LOq/1PCbIxNQWIEaBwPCrK3XHv0ckAZ+Prq+bXYALKBiVlA4IAYBAABQBgCdASowADAAPlkijkUjoiEarqwAOAWEszVsT3Kq5A+6rwAHSQfsp+zPuAf1kIzlEHgQImfNCJBVAAD+/QhYYcDw1CQ/XJ3kofvl6LWx//YJoxqbeyOKZLuMzIM1/2XEw9pm7JgspHK8ZCyImBGft87//uP5RN//4E7/qasb0r9uSJtqWqeMtbumrBeiWTQa9JpFmi5Ft9Fn9dnibSTp/GbcK/jsrWLyH/+vf/zbZ2yeJ8XnLfhWPp190LFuyeN4676xbJlSU9r/ViyWELwuuZHddO2ZjE6v1AWCXn5optT8jmfMwRNQdLp8Mto9JgM3k9aDQd2o5P/UfpzEfDogz+Pb4AAA`,code:`PL`},{name:`Spanish`,flag:`data:image/webp;base64,UklGRkgDAABXRUJQVlA4WAoAAAAQAAAALwAALwAAQUxQSK4BAAABkFxtm1snn2Z0jlxDztkGqnG2O8heXujBsRu4OzJU4NBBHJmomf9bKI3+CiKCgdu2cez0vtstyRvQSGOBZGb3sn+Xh5Df9S93ZhPAGkQysQmGjr/8pbBG4b8vJ8PlhqJgDcavniniCy/Chg24q3EYG4EUWc9RvBc2sbqP/F2GNCIs/2AohBGUIvDnSqukWHthNReX4ct6i6TYp3h2oBfuN0qKA/rATgy+USw26IUdKZ4bqK5j8Maxku+YpXsDAyDBwFd6KtDza4YEsHjLgios2IOFwcwjRQfCx2kYi8sy1UouYDF6X6ZaycMocFgfozPkAPjIoIfAj5j7U5b1in/mtsqyZnHrlIUmCp5+0I7e3zBoIvA6p2hC6Cp51aw+nHpBv4v+RPrfif53qP+d6/9HOFD/T0cfNPXA/SgsLpT1jMG0sh6DRU9XTyJB9kVniOeXDElVzz/r6Pnnqp4HLNZ17Mg6bJNZU7NTDbLX3Q7utRrO1byjnV1Dqm7HNf0E18tg4/yQsYsoP+T5agzGRvs5g0efW/ycv5+Ph9r8nBg/aueif+tCcLf9i52Zdj8KVlA4IHQBAABwCgCdASowADAAPlkij0UjoiGY7M78OAWEtjUbqPHccOvlv43fjByIncb8QOgypbCRc//0gH6gcAB0kf7T/tV7PAEcXohyNtQfNrDfmiqiLTQquKOXwNryzx4NgAD+9ol+JC7oe0KUuj6zJdn8wbaTIcu5HrCmQvtxOX+Z4N8HgVQiQWQ+4kmaI9rXFgzP6UwG0Z2xpano5ccw1FrD13gzb5cx7s1XLVs2uAFP0rLXl81BdvaQ2yktNAQvB2ZwvW4WwcyUm4HMSTZj3LlwYGeEBTqHA3dEsGNHeL9NtFqey7LP98dNuXnV9cHhWaTx/GcJW0mJ3riGAADfUMN9tqlBNOPkn/JhXEN+MdJYeTL5TunEDHabd0fasUEz83eKt7qzWg58cyaFfHse/UvBHVqKjbWKUSmrmoYDEBc10nxE+I0iw0CCED4cI+0rSOyYeP+JsETpi1ZENHuGazMTY56/Wwf+h6qWSuAht6i1JNu4S9HiAAA=`,code:`ES`}],ar=({onOpen:e})=>{let{language:t,setLanguage:n}=A(),{nav:r}=j(),[i,a]=D.useState(!1),o=D.useRef(null),s=D.useRef(null),c=D.useRef([]);D.useEffect(()=>{let e=e=>{o.current&&!o.current.contains(e.target)&&a(!1)},t=()=>{a(!1)};return document.addEventListener(`mousedown`,e),window.addEventListener(`scroll`,t,{passive:!0}),()=>{document.removeEventListener(`mousedown`,e),window.removeEventListener(`scroll`,t)}},[]);let l=()=>{let t=!i;a(t),t&&e&&e()},u=e=>{n(e),a(!1)},d=e=>{e.key===`Escape`&&i&&(e.preventDefault(),a(!1),s.current?.focus())},f=(e,t)=>{e.key===`ArrowDown`?(e.preventDefault(),c.current[(t+1)%N.length]?.focus()):e.key===`ArrowUp`&&(e.preventDefault(),c.current[(t-1+N.length)%N.length]?.focus())};return k.jsxs(tr,{ref:o,role:`group`,"aria-label":r.languageGroupLabel,onKeyDown:d,children:[k.jsx(nr,{ref:s,onClick:l,onKeyDown:t=>{t.key===`ArrowDown`&&!i&&(t.preventDefault(),a(!0),e&&e(),requestAnimationFrame(()=>c.current[0]?.focus()))},"aria-label":r.languageSelectLabel,"aria-expanded":i,"aria-haspopup":`listbox`,children:k.jsx(ot,{})}),k.jsx(rr,{className:i?`open`:``,role:`listbox`,children:N.map((e,n)=>k.jsxs(ir,{ref:e=>{c.current[n]=e},$isActive:t===e.name,onClick:()=>u(e.name),onKeyDown:e=>f(e,n),role:`option`,"aria-selected":t===e.name,children:[k.jsx(`img`,{src:e.flag,alt:``}),e.name]},e.name))})]})},or=o.div`
+`,P=[{name:`English`,flag:`data:image/webp;base64,UklGRvIEAABXRUJQVlA4IOYEAADwFQCdASowADAAPlEei0UjoaEcbt4AOAUEtgBOmXs7D9a8yKjf0f8G5J3z5Tj/xX6J/mwepPzE/sp+sHvoeiPzmeoU9ADpS/77/xLU2aO52/g98JEL7W8JO8H3VZJf73vBIAPy/+k/7/jK0lmM30Ic+D057A/6xf8Lr+ftz7KX7eE4ClfGRVjhmAhiMnD8t0ooLNFXyiEaZxVTcDlqlj332v53h4ko3xyuzo7xcXgg43e8Hd6tMFtwAP7+q3M1P0FmZboY4nQ+f0exKGyqc0OtERMrdhegMGE5xNRNaV+paU3cZ3/xLA/4MlOQKSkBHkxX02fi71zJ4EznB3RVmk6VSqmahlDP/rOWl6r9PzWIak+e9COyQf4lHNKNb88vs9kfZVFBU179SXHZs2WNGK4/R4nlzM6ofQPjJsAC+HFgUz+zEEzjovACtxcod/n+9Aae8HG+wlPeagYj+qqkI1Wu1wGdiSs3NwfRasFrFdzrWDUiVxMxHERp7NMjMZrgcPRn7xs2Uy/92CS4hce0UIFnPsnxmnOJdNaLNWgYRQYrn4cdiba7HlbZ6jjy9OwN+y2v4TeSaU2/GzUh6gUiog07s97fZ+GnyoH2EeO6f/RiROjFBeeT/jcLkJwBJk6H7ijvdwUAwR5jxBVX0xN8JiDOalAFUM31Tj++7R10NO+4Bdh43a3zZX8WnHhihQ+gNDETsB4vcOOflpJt+zFNGvx0DInPshfBs8lZqPU/qMatxA6n14FHchREwxcXfx/LbzvLjbe4Rxa6/qWQO9keq3nHEuyb5X7nmF/dK/85/cVnvvmYBsr41aUbfHbmltGwLHDh+D2F/kx3oXlH8y4rmAtn/P0C0ITluT/9SEkPvF5/4wjbMWxLpNPqId63Isxxd3HVH9Q6OXP507mMjBYZc9dwdsIyBoatRe5WZco4f8mOdjFaL/NIRL6qE157csLu2ZfoqLLO+A3DDt5qqUflg9Pw3dVNb2U1D/3g75MJu7dlBQ6cPO7HecK6eoA+Tl6Sm92JCFYPGO9bCpRKIwWT4KY7WSmPEJKHWWQvfe+B5XB9qzrP2c/Hu4+gb40bC0tfSWJSAF7o1Gn4BHS7H36Z6w2N3hmfkeREGM4NBKgMt8rwyPH02n9/5d+4rmf8WmMwMWRSwgT/Yv1Iuo685pfqr9AC0WDe36nIe20D4sknyBebWRpfn8VcXlBLQEM4e0bjonkBVu26hvt98lEWQBbtvmVBkeOoVQJD728dtJFAbTm9P9eBoU15HGLWignBP+V3CuhVxQumAkqYFk3LLnWzsZQH9v6SGACS/PywE2GjGpv2uRu0SRVSC0+i1QqRgqscFmSbUa+OE9lLZ1iYlYPhLlhs2iPnsR4JESPP/THXL/kU/f9nDZZLh7bb+qbGTzvDfJmwOeDAyiBxZAUgC0ZUF2n7rRF2BLBXx+0EU1lt1vzz88b+vfHO59Nm/tRDARISF5LgSijw7WOQ/Q/2f/WpJF6uRNvtV4eQOfWAsOE2HssYsCEPYS3ZFvKX8KZO+XOuw/n+hbIpcH0jgYXJf0DXIPBagynMgj7lrdnJXGXklCc7Q62Dv/XMLYwZQ+lYMwlDArzjfdVP5qiLrnl2ubVmLPZCQDJNqaeAiJDtVTLAlvDi5rX50HPG35WSc/3yLKuVJ+dEnowAAAA=`,code:`EN`},{name:`Polish`,flag:`data:image/webp;base64,UklGRigDAABXRUJQVlA4WAoAAAAQAAAALwAALwAAQUxQSPwBAAABkFzbtmlb8+x1njJ437Z/JjaLthmBHYptl/1//dnYa8/5ebEjiIgJQMXBgGLa+gu3P3eNjHR9vnNxw/QCsIAaF1agdffTQVH/pYae7xuLwoqaWMDES12iPDopkR5dVPflSQhWA0PjkW7RnaqY7lTP8SZYVSXmvFKKSTVkTHozH2UVJZb1KFI1ZlTfapQVldguuuro1B6UFRh2yJPqmly7Uf7HsEKJqjOT1sD+ETC/S0l1T+pZhACgQOMzuTJ0vWxCARiOKirLqJMwBExpF/OgOqchGC4oKtOoKzCMaxNzoTonAnvlytZ1EHislE/Sc0wfEPOhhmatkytj18ZzijlFXbolz8l1/5NSTtS3TjGvvkGPeY+OpMxjj6iMqb6vSnl9vyvPyfXgomJOUVc2yHNybZ41JOZDDc/GM6V8kl4CB+T5uA4DEzvEXKiuyTBcUcwl6josYHqXmAfVPRMBhlOKeUSdhQEFml7Jc3C9a0EBIGBxr1L9kvqWIuBvw3o568WkTTD8u8Q+eapPch1Eif8b9olej0QdgKHSEmv75awVXQMbUKLyEos+KEXWgjHp42KUqNbQfKZPdGdldKf6zrbAUL0FTLneI9KjkxLp0Un13pyGYKhlYQUmHH49LOq/1PCbIxNQWIEaBwPCrK3XHv0ckAZ+Prq+bXYALKBiVlA4IAYBAABQBgCdASowADAAPlkijkUjoiEarqwAOAWEszVsT3Kq5A+6rwAHSQfsp+zPuAf1kIzlEHgQImfNCJBVAAD+/QhYYcDw1CQ/XJ3kofvl6LWx//YJoxqbeyOKZLuMzIM1/2XEw9pm7JgspHK8ZCyImBGft87//uP5RN//4E7/qasb0r9uSJtqWqeMtbumrBeiWTQa9JpFmi5Ft9Fn9dnibSTp/GbcK/jsrWLyH/+vf/zbZ2yeJ8XnLfhWPp190LFuyeN4676xbJlSU9r/ViyWELwuuZHddO2ZjE6v1AWCXn5optT8jmfMwRNQdLp8Mto9JgM3k9aDQd2o5P/UfpzEfDogz+Pb4AAA`,code:`PL`},{name:`Spanish`,flag:`data:image/webp;base64,UklGRkgDAABXRUJQVlA4WAoAAAAQAAAALwAALwAAQUxQSK4BAAABkFxtm1snn2Z0jlxDztkGqnG2O8heXujBsRu4OzJU4NBBHJmomf9bKI3+CiKCgdu2cez0vtstyRvQSGOBZGb3sn+Xh5Df9S93ZhPAGkQysQmGjr/8pbBG4b8vJ8PlhqJgDcavniniCy/Chg24q3EYG4EUWc9RvBc2sbqP/F2GNCIs/2AohBGUIvDnSqukWHthNReX4ct6i6TYp3h2oBfuN0qKA/rATgy+USw26IUdKZ4bqK5j8Maxku+YpXsDAyDBwFd6KtDza4YEsHjLgios2IOFwcwjRQfCx2kYi8sy1UouYDF6X6ZaycMocFgfozPkAPjIoIfAj5j7U5b1in/mtsqyZnHrlIUmCp5+0I7e3zBoIvA6p2hC6Cp51aw+nHpBv4v+RPrfif53qP+d6/9HOFD/T0cfNPXA/SgsLpT1jMG0sh6DRU9XTyJB9kVniOeXDElVzz/r6Pnnqp4HLNZ17Mg6bJNZU7NTDbLX3Q7utRrO1byjnV1Dqm7HNf0E18tg4/yQsYsoP+T5agzGRvs5g0efW/ycv5+Ph9r8nBg/aueif+tCcLf9i52Zdj8KVlA4IHQBAABwCgCdASowADAAPlkij0UjoiGY7M78OAWEtjUbqPHccOvlv43fjByIncb8QOgypbCRc//0gH6gcAB0kf7T/tV7PAEcXohyNtQfNrDfmiqiLTQquKOXwNryzx4NgAD+9ol+JC7oe0KUuj6zJdn8wbaTIcu5HrCmQvtxOX+Z4N8HgVQiQWQ+4kmaI9rXFgzP6UwG0Z2xpano5ccw1FrD13gzb5cx7s1XLVs2uAFP0rLXl81BdvaQ2yktNAQvB2ZwvW4WwcyUm4HMSTZj3LlwYGeEBTqHA3dEsGNHeL9NtFqey7LP98dNuXnV9cHhWaTx/GcJW0mJ3riGAADfUMN9tqlBNOPkn/JhXEN+MdJYeTL5TunEDHabd0fasUEz83eKt7qzWg58cyaFfHse/UvBHVqKjbWKUSmrmoYDEBc10nxE+I0iw0CCED4cI+0rSOyYeP+JsETpi1ZENHuGazMTY56/Wwf+h6qWSuAht6i1JNu4S9HiAAA=`,code:`ES`}],ar=({onOpen:e})=>{let{language:t,setLanguage:n}=j(),{nav:r}=M(),[i,a]=O.useState(!1),o=O.useRef(null),s=O.useRef(null),c=O.useRef([]);O.useEffect(()=>{let e=e=>{o.current&&!o.current.contains(e.target)&&a(!1)},t=()=>{a(!1)};return document.addEventListener(`mousedown`,e),window.addEventListener(`scroll`,t,{passive:!0}),()=>{document.removeEventListener(`mousedown`,e),window.removeEventListener(`scroll`,t)}},[]);let l=()=>{let t=!i;a(t),t&&e&&e()},u=e=>{n(e),a(!1)},d=e=>{e.key===`Escape`&&i&&(e.preventDefault(),a(!1),s.current?.focus())},f=(e,t)=>{e.key===`ArrowDown`?(e.preventDefault(),c.current[(t+1)%P.length]?.focus()):e.key===`ArrowUp`&&(e.preventDefault(),c.current[(t-1+P.length)%P.length]?.focus())};return A.jsxs(tr,{ref:o,role:`group`,"aria-label":r.languageGroupLabel,onKeyDown:d,children:[A.jsx(nr,{ref:s,onClick:l,onKeyDown:t=>{t.key===`ArrowDown`&&!i&&(t.preventDefault(),a(!0),e&&e(),requestAnimationFrame(()=>c.current[0]?.focus()))},"aria-label":r.languageSelectLabel,"aria-expanded":i,"aria-haspopup":`listbox`,children:A.jsx(ot,{})}),A.jsx(rr,{className:i?`open`:``,role:`listbox`,children:P.map((e,n)=>A.jsxs(ir,{ref:e=>{c.current[n]=e},$isActive:t===e.name,onClick:()=>u(e.name),onKeyDown:e=>f(e,n),role:`option`,"aria-selected":t===e.name,children:[A.jsx(`img`,{src:e.flag,alt:``}),e.name]},e.name))})]})},or=o.div`
   position: relative;
   display: flex;
 `,sr=o.button`
@@ -447,11 +447,11 @@ A Software Engineer focused on building modern web applications and AI-powered S
         color: var(--color-accent);
       }
     `}
-`,P=`${window.location.origin}/Software_Engineer_Portfolio/`,ur=2e3,dr=()=>{let{nav:e}=j(),[t,n]=D.useState(null),r=D.useRef(null);D.useEffect(()=>()=>clearTimeout(r.current),[]);let i=e=>{n(e),clearTimeout(r.current),r.current=setTimeout(()=>n(null),ur)},a=()=>{let e=document.createElement(`textarea`);e.value=P,e.style.position=`fixed`,e.style.opacity=`0`,document.body.appendChild(e),e.select();let t=document.execCommand(`copy`);return e.remove(),t},o=async()=>{try{navigator.clipboard?.writeText?(await navigator.clipboard.writeText(P),i(`copied`)):i(a()?`copied`:`error`)}catch{i(`error`)}};return{feedback:t,share:async()=>{if(navigator.share)try{let t={title:e.shareTitle,text:e.shareText,url:P};if(navigator.userAgentData?.mobile??window.matchMedia(`(pointer: coarse)`).matches)try{let e=await fetch(`/Software_Engineer_Portfolio/social_preview.jpg`),n=new File([await e.blob()],`preview.jpg`,{type:`image/jpeg`});navigator.canShare?.({files:[n]})&&(t.files=[n])}catch{}await navigator.share(t)}catch(e){e?.name!==`AbortError`&&i(`error`)}else o()},nav:e}},ei=()=>{let{feedback:e,share:t,nav:n}=dr();return k.jsxs(or,{children:[k.jsx(sr,{onClick:t,"aria-label":n.shareLabel,"data-testid":`share-button`,children:e===`copied`?k.jsx(T,{"aria-hidden":!0}):k.jsx(et,{"aria-hidden":!0})}),k.jsx(cr,{className:e?`visible`:``,"aria-live":`polite`,"data-testid":`share-tooltip`,children:e===`copied`?n.shareCopied:e===`error`?n.shareError:``})]})},ti=()=>{let{feedback:e,share:t,nav:n}=dr(),r=e===`copied`?n.shareCopied:e===`error`?n.shareError:n.shareLabel;return k.jsxs(lr,{onClick:t,$feedback:e,"data-testid":`mobile-share-item`,"aria-live":`polite`,children:[e===`copied`?k.jsx(T,{"aria-hidden":!0}):k.jsx(et,{"aria-hidden":!0}),r]})},F=e=>D.useSyncExternalStore(t=>{let n=window.matchMedia(e);return n.addEventListener(`change`,t),()=>n.removeEventListener(`change`,t)},()=>window.matchMedia(e).matches,()=>!1),ni=e=>{let[t,n]=D.useState(e[0]);return D.useEffect(()=>{if(typeof IntersectionObserver>`u`)return;let t=new IntersectionObserver(e=>{e.forEach(e=>{e.isIntersecting&&n(e.target.id)})},{rootMargin:`-40% 0px -55% 0px`,threshold:0});e.forEach(e=>{let n=document.getElementById(e);n&&t.observe(n)});let r=()=>{document.body.style.position!==`fixed`&&window.innerHeight+window.scrollY>=document.documentElement.scrollHeight-2&&n(e[e.length-1])};return window.addEventListener(`scroll`,r,{passive:!0}),r(),()=>{t.disconnect(),window.removeEventListener(`scroll`,r)}},[e]),t},I=ce(),L={breakpoint:{xxs:`280px`,xs:`320px`,sm:`375px`,md:`600px`,lg:`768px`,xl:`1024px`,xl2:`1100px`}},ri=o.div`
+`,F=`${window.location.origin}/Software_Engineer_Portfolio/`,ur=2e3,dr=()=>{let{nav:e}=M(),[t,n]=O.useState(null),r=O.useRef(null);O.useEffect(()=>()=>clearTimeout(r.current),[]);let i=e=>{n(e),clearTimeout(r.current),r.current=setTimeout(()=>n(null),ur)},a=()=>{let e=document.createElement(`textarea`);e.value=F,e.style.position=`fixed`,e.style.opacity=`0`,document.body.appendChild(e),e.select();let t=document.execCommand(`copy`);return e.remove(),t},o=async()=>{try{navigator.clipboard?.writeText?(await navigator.clipboard.writeText(F),i(`copied`)):i(a()?`copied`:`error`)}catch{i(`error`)}};return{feedback:t,share:async()=>{if(navigator.share)try{let t={title:e.shareTitle,text:e.shareText,url:F};if(navigator.userAgentData?.mobile??window.matchMedia(`(pointer: coarse)`).matches)try{let e=await fetch(`/Software_Engineer_Portfolio/social_preview.jpg`),n=new File([await e.blob()],`preview.jpg`,{type:`image/jpeg`});navigator.canShare?.({files:[n]})&&(t.files=[n])}catch{}await navigator.share(t)}catch(e){e?.name!==`AbortError`&&i(`error`)}else o()},nav:e}},ei=()=>{let{feedback:e,share:t,nav:n}=dr();return A.jsxs(or,{children:[A.jsx(sr,{onClick:t,"aria-label":n.shareLabel,"data-testid":`share-button`,children:e===`copied`?A.jsx(E,{"aria-hidden":!0}):A.jsx(et,{"aria-hidden":!0})}),A.jsx(cr,{className:e?`visible`:``,"aria-live":`polite`,"data-testid":`share-tooltip`,children:e===`copied`?n.shareCopied:e===`error`?n.shareError:``})]})},ti=()=>{let{feedback:e,share:t,nav:n}=dr(),r=e===`copied`?n.shareCopied:e===`error`?n.shareError:n.shareLabel;return A.jsxs(lr,{onClick:t,$feedback:e,"data-testid":`mobile-share-item`,"aria-live":`polite`,children:[e===`copied`?A.jsx(E,{"aria-hidden":!0}):A.jsx(et,{"aria-hidden":!0}),r]})},I=e=>O.useSyncExternalStore(t=>{let n=window.matchMedia(e);return n.addEventListener(`change`,t),()=>n.removeEventListener(`change`,t)},()=>window.matchMedia(e).matches,()=>!1),ni=e=>{let[t,n]=O.useState(e[0]);return O.useEffect(()=>{if(typeof IntersectionObserver>`u`)return;let t=new IntersectionObserver(e=>{e.forEach(e=>{e.isIntersecting&&n(e.target.id)})},{rootMargin:`-40% 0px -55% 0px`,threshold:0});e.forEach(e=>{let n=document.getElementById(e);n&&t.observe(n)});let r=()=>{document.body.style.position!==`fixed`&&window.innerHeight+window.scrollY>=document.documentElement.scrollHeight-2&&n(e[e.length-1])};return window.addEventListener(`scroll`,r,{passive:!0}),r(),()=>{t.disconnect(),window.removeEventListener(`scroll`,r)}},[e]),t},L=ce(),R={breakpoint:{xxs:`280px`,xs:`320px`,sm:`375px`,md:`600px`,lg:`768px`,xl:`1024px`,xl2:`1100px`}},ri=o.div`
   width: 20px;
   height: 16px;
   position: relative;
-`,R=o.span`
+`,z=o.span`
   position: absolute;
   left: 0;
   top: 50%;
@@ -478,21 +478,21 @@ A Software Engineer focused on building modern web applications and AI-powered S
     transform: translateY(7px);
     ${({$open:e})=>e&&`transform: translateY(0) rotate(-45deg);`}
   }
-`,ii=({$open:e})=>k.jsxs(ri,{children:[k.jsx(R,{$open:e}),k.jsx(R,{$open:e}),k.jsx(R,{$open:e})]}),z=-120,B=-180,V={English:[{name:`Home`,slug:`home`,offset:z},{name:`About me`,slug:`about`,offset:-25},{name:`Projects`,slug:`projects`,offset:-40,offsetMobile:B},{name:`Contact`,slug:`contact`,offset:-90}],Polish:[{name:`Strona główna`,slug:`home`,offset:z},{name:`O mnie`,slug:`about`,offset:-25},{name:`Projekty`,slug:`projects`,offset:-40,offsetMobile:B},{name:`Kontakt`,slug:`contact`,offset:-90}],Spanish:[{name:`Inicio`,slug:`home`,offset:z},{name:`Acerca de`,slug:`about`,offset:-25},{name:`Proyectos`,slug:`projects`,offset:-40,offsetMobile:B},{name:`Contacto`,slug:`contact`,offset:-90}]},H=d`
+`,ii=({$open:e})=>A.jsxs(ri,{children:[A.jsx(z,{$open:e}),A.jsx(z,{$open:e}),A.jsx(z,{$open:e})]}),B=-120,V=-180,H={English:[{name:`Home`,slug:`home`,offset:B},{name:`About me`,slug:`about`,offset:-25},{name:`Projects`,slug:`projects`,offset:-40,offsetMobile:V},{name:`Contact`,slug:`contact`,offset:-90}],Polish:[{name:`Strona główna`,slug:`home`,offset:B},{name:`O mnie`,slug:`about`,offset:-25},{name:`Projekty`,slug:`projects`,offset:-40,offsetMobile:V},{name:`Kontakt`,slug:`contact`,offset:-90}],Spanish:[{name:`Inicio`,slug:`home`,offset:B},{name:`Acerca de`,slug:`about`,offset:-25},{name:`Proyectos`,slug:`projects`,offset:-40,offsetMobile:V},{name:`Contacto`,slug:`contact`,offset:-90}]},U=f`
   @media (forced-colors: active) {
     forced-color-adjust: none;
     background: none;
     color: CanvasText;
     -webkit-text-fill-color: CanvasText;
   }
-`,ai=h`
+`,ai=g`
   0%, 100% {
     opacity: 0;
   }
   50% {
     opacity: 1;
   }
-`,U=d`
+`,W=f`
   background-position: 0% 50%;
 
   &::before {
@@ -516,7 +516,7 @@ A Software Engineer focused on building modern web applications and AI-powered S
       content: none;
     }
   }
-`,oi=h`
+`,oi=g`
   0% { transform: rotate(0deg) scale(1.1); }
   10% { transform: rotate(20deg) scale(1.1); }
   20% { transform: rotate(-10deg) scale(1.1); }
@@ -528,7 +528,7 @@ A Software Engineer focused on building modern web applications and AI-powered S
   80% { transform: rotate(-10deg) scale(1.1); }
   90% { transform: rotate(10deg) scale(1.1); }
   100% { transform: rotate(0deg) scale(1.1); }
-`,W=h`
+`,G=g`
   from {
     opacity: 0;
     transform: translateY(30px);
@@ -537,7 +537,7 @@ A Software Engineer focused on building modern web applications and AI-powered S
     opacity: 1;
     transform: translateY(0);
   }
-`,si=h`
+`,si=g`
   from {
     opacity: 0;
     transform: translateX(-50px);
@@ -546,7 +546,7 @@ A Software Engineer focused on building modern web applications and AI-powered S
     opacity: 1;
     transform: translateX(0);
   }
-`,ci=h`
+`,ci=g`
   from {
     opacity: 0;
     transform: translateX(50px);
@@ -555,21 +555,21 @@ A Software Engineer focused on building modern web applications and AI-powered S
     opacity: 1;
     transform: translateX(0);
   }
-`,li=h`
+`,li=g`
   from {
     transform: rotate(0deg);
   }
   to {
     transform: rotate(360deg);
   }
-`,ui=h`
+`,ui=g`
   0%, 100% {
     transform: translateY(0px);
   }
   50% {
     transform: translateY(-5px);
   }
-`,di=h`
+`,di=g`
   from {
     opacity: 0;
   }
@@ -644,7 +644,7 @@ A Software Engineer focused on building modern web applications and AI-powered S
   @media (max-width: ${({theme:e})=>e.breakpoint.lg}) {
     padding: var(--spacing-sm) var(--spacing-md);
   }
-`,ra=o(I.Link)`
+`,ra=o(L.Link)`
   text-decoration: none;
   white-space: nowrap;
 
@@ -688,8 +688,8 @@ A Software Engineer focused on building modern web applications and AI-powered S
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-size: 200% 200%;
+  ${W}
   ${U}
-  ${H}
   z-index: var(--z-sticky);
   display: flex;
   flex-wrap: nowrap;
@@ -802,7 +802,7 @@ A Software Engineer focused on building modern web applications and AI-powered S
   @media (max-width: ${({theme:e})=>e.breakpoint.lg}) {
     display: flex;
   }
-`,da=o(I.Link)`
+`,da=o(L.Link)`
   text-decoration: none;
   display: flex;
   align-items: center;
@@ -834,7 +834,7 @@ A Software Engineer focused on building modern web applications and AI-powered S
       color: var(--color-on-primary);
     }
   }
-`,eo=parseInt(L.breakpoint.xl2,10)-1,G=parseInt(L.breakpoint.lg,10),to=V.English.map(e=>e.slug),no=()=>{let{language:e}=A(),{nav:t}=j(),r=ni(to),i=n(),o=F(`(max-width: ${eo}px)`),s=F(`(max-width: ${L.breakpoint.md})`),c=F(`(min-width: ${G}px)`),[l,u]=D.useState(!1),d=D.useRef(null),p=D.useRef(null),[m,h]=D.useState(!1);D.useEffect(()=>{let e=window.scrollY,t=!1,n=()=>{if(document.body.style.position===`fixed`){t=!1;return}if(window.innerWidth>=G){h(!1),t=!1;return}let n=window.scrollY,r=n-e;n<10?h(!1):r>4?h(!0):r<-4&&h(!1),e=n,t=!1},r=()=>{t||=(window.requestAnimationFrame(n),!0)};return window.addEventListener(`scroll`,r,{passive:!0}),()=>window.removeEventListener(`scroll`,r)},[]),D.useEffect(()=>{let e=d.current;if(!e)return;let t=()=>{let t=e.offsetHeight;document.documentElement.style.setProperty(`--nav-height-actual`,`${t}px`)};t();let n=new ResizeObserver(t);return n.observe(e),window.addEventListener(`resize`,t),()=>{n.disconnect(),window.removeEventListener(`resize`,t)}},[]),D.useEffect(()=>{let e=window.matchMedia(`(min-width: ${G}px)`),t=()=>u(!1);return e.addEventListener(`change`,t),()=>e.removeEventListener(`change`,t)},[]),D.useEffect(()=>(l?(document.documentElement.style.overflow=`hidden`,document.body.style.overflow=`hidden`):(document.documentElement.style.overflow=``,document.body.style.overflow=``),()=>{document.documentElement.style.overflow=``,document.body.style.overflow=``}),[l]),D.useEffect(()=>{if(!l)return;let e=e=>{e.key===`Escape`&&(u(!1),p.current?.focus())};return window.addEventListener(`keydown`,e),()=>window.removeEventListener(`keydown`,e)},[l]);let g=()=>{u(!1)},_=e=>s&&e.offsetMobile!=null?e.offsetMobile:e.offset,v=e=>{switch(e){case`home`:return k.jsx(S,{});case`about`:return k.jsx(f,{});case`projects`:return k.jsx(a,{});case`contact`:return k.jsx(oe,{});default:return null}};return k.jsxs(ea,{ref:d,className:m?`nav-hidden`:``,"aria-label":t.mainAriaLabel,children:[k.jsxs(ta,{children:[k.jsx(ar,{onOpen:()=>u(!1)}),c&&k.jsx(ei,{}),k.jsx(er,{})]}),k.jsx(I.Link,{href:`#home`,to:V[e][0].slug,smooth:!i,offset:V[e][0].offset,duration:700,onClick:g,children:k.jsx(oa,{"data-text":`Derek.dev`,children:k.jsx(`span`,{children:`Derek.dev`})})}),k.jsx(sa,{"data-testid":`desktop-menu`,children:V[e].map((e,t)=>k.jsx(ra,{className:r===e.slug?`active`:void 0,"aria-current":r===e.slug?`location`:void 0,"aria-label":o?e.name:void 0,"data-testid":`nav-link-${e.slug}`,href:`#${e.slug}`,to:e.slug,smooth:!i,offset:_(e),duration:700,children:k.jsxs(na,{children:[r===e.slug&&k.jsx(ia,{layoutId:i?void 0:`nav-pill`}),k.jsx(aa,{children:o?v(e.slug):e.name})]})},t))}),k.jsx(ca,{ref:p,onClick:()=>u(!l),"aria-label":t.menuToggleLabel,"aria-expanded":l,children:k.jsx(ii,{$open:l})}),k.jsx(la,{className:l?`open`:``,onClick:()=>u(!1)}),k.jsxs(ua,{className:l?`open`:``,"data-testid":`mobile-menu`,children:[V[e].map((e,t)=>k.jsxs(da,{className:r===e.slug?`active`:void 0,"aria-current":r===e.slug?`location`:void 0,href:`#${e.slug}`,to:e.slug,smooth:!i,offset:_(e),duration:700,onClick:()=>u(!1),children:[v(e.slug),e.name]},t)),k.jsx(ti,{})]})]})},ro=h`
+`,eo=parseInt(R.breakpoint.xl2,10)-1,K=parseInt(R.breakpoint.lg,10),to=H.English.map(e=>e.slug),no=()=>{let{language:e}=j(),{nav:t}=M(),r=ni(to),i=n(),o=I(`(max-width: ${eo}px)`),s=I(`(max-width: ${R.breakpoint.md})`),c=I(`(min-width: ${K}px)`),[l,u]=O.useState(!1),d=O.useRef(null),f=O.useRef(null),[m,h]=O.useState(!1);O.useEffect(()=>{let e=window.scrollY,t=!1,n=()=>{if(document.body.style.position===`fixed`){t=!1;return}if(window.innerWidth>=K){h(!1),t=!1;return}let n=window.scrollY,r=n-e;n<10?h(!1):r>4?h(!0):r<-4&&h(!1),e=n,t=!1},r=()=>{t||=(window.requestAnimationFrame(n),!0)};return window.addEventListener(`scroll`,r,{passive:!0}),()=>window.removeEventListener(`scroll`,r)},[]),O.useEffect(()=>{let e=d.current;if(!e)return;let t=()=>{let t=e.offsetHeight;document.documentElement.style.setProperty(`--nav-height-actual`,`${t}px`)};t();let n=new ResizeObserver(t);return n.observe(e),window.addEventListener(`resize`,t),()=>{n.disconnect(),window.removeEventListener(`resize`,t)}},[]),O.useEffect(()=>{let e=window.matchMedia(`(min-width: ${K}px)`),t=()=>u(!1);return e.addEventListener(`change`,t),()=>e.removeEventListener(`change`,t)},[]),O.useEffect(()=>(l?(document.documentElement.style.overflow=`hidden`,document.body.style.overflow=`hidden`):(document.documentElement.style.overflow=``,document.body.style.overflow=``),()=>{document.documentElement.style.overflow=``,document.body.style.overflow=``}),[l]),O.useEffect(()=>{if(!l)return;let e=e=>{e.key===`Escape`&&(u(!1),f.current?.focus())};return window.addEventListener(`keydown`,e),()=>window.removeEventListener(`keydown`,e)},[l]);let g=()=>{u(!1)},_=e=>s&&e.offsetMobile!=null?e.offsetMobile:e.offset,v=e=>{switch(e){case`home`:return A.jsx(C,{});case`about`:return A.jsx(p,{});case`projects`:return A.jsx(a,{});case`contact`:return A.jsx(oe,{});default:return null}};return A.jsxs(ea,{ref:d,className:m?`nav-hidden`:``,"aria-label":t.mainAriaLabel,children:[A.jsxs(ta,{children:[A.jsx(ar,{onOpen:()=>u(!1)}),c&&A.jsx(ei,{}),A.jsx(er,{})]}),A.jsx(L.Link,{href:`#home`,to:H[e][0].slug,smooth:!i,offset:H[e][0].offset,duration:700,onClick:g,children:A.jsx(oa,{"data-text":`Derek.dev`,children:A.jsx(`span`,{children:`Derek.dev`})})}),A.jsx(sa,{"data-testid":`desktop-menu`,children:H[e].map((e,t)=>A.jsx(ra,{className:r===e.slug?`active`:void 0,"aria-current":r===e.slug?`location`:void 0,"aria-label":o?e.name:void 0,"data-testid":`nav-link-${e.slug}`,href:`#${e.slug}`,to:e.slug,smooth:!i,offset:_(e),duration:700,children:A.jsxs(na,{children:[r===e.slug&&A.jsx(ia,{layoutId:i?void 0:`nav-pill`}),A.jsx(aa,{children:o?v(e.slug):e.name})]})},t))}),A.jsx(ca,{ref:f,onClick:()=>u(!l),"aria-label":t.menuToggleLabel,"aria-expanded":l,children:A.jsx(ii,{$open:l})}),A.jsx(la,{className:l?`open`:``,onClick:()=>u(!1)}),A.jsxs(ua,{className:l?`open`:``,"data-testid":`mobile-menu`,children:[H[e].map((e,t)=>A.jsxs(da,{className:r===e.slug?`active`:void 0,"aria-current":r===e.slug?`location`:void 0,href:`#${e.slug}`,to:e.slug,smooth:!i,offset:_(e),duration:700,onClick:()=>u(!1),children:[v(e.slug),e.name]},t)),A.jsx(ti,{})]})]})},ro=g`
   0%, 100% { opacity: 0.3; transform: scale(1); }
   50% { opacity: 1; transform: scale(1.4); }
 `,io=o.div`
@@ -867,24 +867,24 @@ A Software Engineer focused on building modern web applications and AI-powered S
       animation: none;
     }
   }
-`,K=(e=>{let t=e;return()=>(t=(t*9301+49297)%233280)/233280})(12345),ao=Array.from({length:60}).map(()=>({left:`${K()*100}%`,top:`${K()*100}%`,delay:`${K()*3}s`,size:K()>.7?`3px`:`2px`})),oo=()=>k.jsx(io,{children:ao.map((e,t)=>k.jsx(`span`,{style:{left:e.left,top:e.top,animationDelay:e.delay,width:e.size,height:e.size}},t))}),q=o.div`
+`,q=(e=>{let t=e;return()=>(t=(t*9301+49297)%233280)/233280})(12345),ao=Array.from({length:60}).map(()=>({left:`${q()*100}%`,top:`${q()*100}%`,delay:`${q()*3}s`,size:q()>.7?`3px`:`2px`})),oo=()=>A.jsx(io,{children:ao.map((e,t)=>A.jsx(`span`,{style:{left:e.left,top:e.top,animationDelay:e.delay,width:e.size,height:e.size}},t))}),J=o.div`
   border-radius: var(--radius-lg);
   padding: var(--spacing-md);
   display: flex;
   flex-direction: column;
   gap: var(--spacing-sm);
 
-  ${({$glass:e})=>e&&d`
+  ${({$glass:e})=>e&&f`
       background: rgba(var(--color-white-rgb), 0.03);
       border: 1px solid var(--color-border);
       backdrop-filter: blur(8px);
     `}
 
-  ${({$bordered:e})=>e&&d`
+  ${({$bordered:e})=>e&&f`
       border: 1px solid var(--color-border);
     `}
 
-  ${({$hoverable:e})=>e&&d`
+  ${({$hoverable:e})=>e&&f`
       transition:
         border-color var(--transition-normal),
         background var(--transition-normal);
@@ -894,7 +894,7 @@ A Software Engineer focused on building modern web applications and AI-powered S
         border-color: var(--color-primary);
       }
     `}
-`,so=({html:e,className:t})=>k.jsx(`div`,{className:t,"data-testid":`rich-text`,dangerouslySetInnerHTML:{__html:e}}),co=o.article`
+`,so=({html:e,className:t})=>A.jsx(`div`,{className:t,"data-testid":`rich-text`,dangerouslySetInnerHTML:{__html:e}}),co=o.article`
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: var(--spacing-3xl);
@@ -956,8 +956,8 @@ A Software Engineer focused on building modern web applications and AI-powered S
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-size: 200% 200%;
+  ${W}
   ${U}
-  ${H}
 
   @media (max-width: ${({theme:e})=>e.breakpoint.lg}) {
     display: block;
@@ -984,7 +984,7 @@ A Software Engineer focused on building modern web applications and AI-powered S
     grid-template-columns: 1fr;
     gap: 0;
   }
-`,as=o(q).attrs({$glass:!0,$hoverable:!0,as:c.div})`
+`,as=o(J).attrs({$glass:!0,$hoverable:!0,as:c.div})`
   min-width: 0;
 
   svg {
@@ -1042,7 +1042,7 @@ A Software Engineer focused on building modern web applications and AI-powered S
 `,ds=o.div`
   display: flex;
   gap: 8px;
-`,J=o.span`
+`,Y=o.span`
   width: 12px;
   height: 12px;
   border-radius: 50%;
@@ -1128,7 +1128,7 @@ A Software Engineer focused on building modern web applications and AI-powered S
     <span class="variable">aiPartner</span>: <span class="boolean">true</span>,
     <span class="variable">qualityFocused</span>: <span class="boolean">true</span>
   };
-}`,rc=()=>k.jsxs(ls,{"aria-hidden":`true`,children:[k.jsxs(us,{children:[k.jsxs(ds,{children:[k.jsx(J,{}),k.jsx(J,{}),k.jsx(J,{})]}),k.jsxs(ec,{children:[k.jsx(`span`,{children:` >`}),`Code Terminal`]})]}),k.jsx(tc,{dangerouslySetInnerHTML:{__html:nc}})]}),ic=o.h1`
+}`,rc=()=>A.jsxs(ls,{"aria-hidden":`true`,children:[A.jsxs(us,{children:[A.jsxs(ds,{children:[A.jsx(Y,{}),A.jsx(Y,{}),A.jsx(Y,{})]}),A.jsxs(ec,{children:[A.jsx(`span`,{children:` >`}),`Code Terminal`]})]}),A.jsx(tc,{dangerouslySetInnerHTML:{__html:nc}})]}),ic=o.h1`
   font-size: clamp(2rem, 4vw, 3.2rem);
   font-weight: 800;
   margin: 0;
@@ -1139,7 +1139,7 @@ A Software Engineer focused on building modern web applications and AI-powered S
   &:hover img {
     animation: ${oi} 4s infinite;
   }
-`,ac=[_,i,r,nt],oc=({id:e})=>{let{about:t}=j();return k.jsxs(co,{id:e,children:[k.jsx(lo,{initial:{opacity:0,y:16},whileInView:{opacity:1,y:0},viewport:{once:!0},transition:{duration:.5},children:k.jsx(rc,{})}),k.jsxs(uo,{initial:{opacity:0,y:16},whileInView:{opacity:1,y:0},viewport:{once:!0},transition:{duration:.5,delay:.1},children:[k.jsxs(es,{children:[k.jsx(E,{}),t.journeyLabel]}),k.jsxs(ic,{as:`h2`,children:[k.jsx(ts,{children:t.journeyHeaderPlain}),` `,k.jsx(ns,{"data-text":t.journeyHeaderAccent,children:t.journeyHeaderAccent})]}),k.jsx(rs,{html:t.journeyParagraph}),k.jsx(is,{children:t.journeyFeatures.map((e,t)=>{let n=ac[t]??r;return k.jsxs(as,{initial:{opacity:0,y:10},whileInView:{opacity:1,y:0},viewport:{once:!0},transition:{delay:.2+t*.08},children:[k.jsx(n,{}),k.jsxs(os,{children:[k.jsx(ss,{children:e.title}),k.jsx(cs,{children:e.description})]})]},e.title)})})]})]})},sc=`data:image/webp;base64,UklGRiADAABXRUJQVlA4IBQDAACwEQCdASpIAEgAPmEwlEekIqIhIUoAgAwJaQAV4114f1+yIfcL7Z8qvODtU/4rexsnfRBzk6QLHR/oPTQzi/Qv/Z/wHwFfyL+u9af0Vf2SWwwH6V3uR4tAmjoEXq1/Gdlzs6OBL5BP4vqrLT0FlsIoKXrPmp3alsAPKKbGRnN3iOq6R479RU/QVvhufzhAA1wX8ZZqU4AA/v3AlDnDPt/7/Q3/S04Df8nYKr/g9IJrUJhp/As1NlviW64nlK/nYLhzagD+B48gLCe/2AGQW3LS6B8iehn/8INgsb71fyTJf8y+siRTprxg0uIrhUB8qngIEEPXwADEinlT8mJvmJUXnYe4K2YngiLtQDMCwmvTLC6JdUoBeVvp7K1OenhyC8D8KGodTP/KAqTXK7veQplTJWOmIiCQX6EEzSiuPifjv8Ss0eXZTB2F0iBfvs+7NThm1fkuEDy6sRvhhKO6Ok4lgNrqfOo6CrF6FBkHzgMeooBd0FR0jS9kN1q70SL52pUU/DsWr++3n7qGtcP+PKa2N/nqNHOO7qw2MYlbUeVrAhu2y5VWtRwfhOQAYLVtCxOtfZARmI/8/4MS+AQIHL1QMIeCZEXkkmLxPYu/ZMX/bDTaj6by3FZKG1jwUFk2kELa96OG2rWsHvRGitZluARypSRMS900JgAL8y9QfW//6y65bWUv/yFB9Shfr6Y6cr5sq40h3TIKZ+getT25DWLU3drDxhqbyaUzRH4OC5FDneaSsBQNZP9J5jExeGcvuLTqLwNTkB6BVcBIjahSJkgV83kcfdkWN57gl/Emp/j/jWgW4tPSacX1LNjtNHcj//8xR7gW+Ww4k+g0ndbbcr6tjTFYxzXffp+zXjDNKooyNF6E5bU/QQ1NOlPkOLaLTjpIZ/7sdxwX50jeSoXL+RZU+MeurMmrXdtmtnX7Lc27+l1f20ER6LmIuyuvPfT3B9MSpCIJPvjBRTvgZxIGi2H/oxYvIAU8U9iLo8N+ZGQHr6xiJg/mcLzk5toe/a6AxCZYxPdhkWLN+mSHlejgZL6gAAAAAA==`,cc=[{iconURL:`data:image/webp;base64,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`,iconWidth:72,iconHeight:72,id:`whatsApp`,link:`https://wa.me/353862013944`,name:`WhatsApp`,label:{English:`Chat with me instantly`,Polish:`Napisz do mnie od razu`,Spanish:`Escríbeme al instante`},accent:`#25D366`},{iconURL:sc,iconWidth:72,iconHeight:72,id:`gitHub`,link:`https://github.com/BoosterTech`,name:`GitHub`,label:{English:`Check out my code`,Polish:`Zobacz mój kod`,Spanish:`Echa un vistazo a mi código`},accent:`#64748b`},{iconURL:`data:image/webp;base64,UklGRlQHAABXRUJQVlA4WAoAAAAQAAAARwAARwAAQUxQSJ8CAAABkB3Jtmo369wrZszADAFY79cMKTAz40tCGMmTZFQGZvpjZhb5nL2X4eE9O4CIYCBJSpxdCd6aG3gCqqOrSwB0rTowNHn/zbTI9Jv740P7ct0AkjqHzOhSAAuOFt4pK/H9xNEFAFKXVc6hfevUHJXqfRBVUlWC90Ll3NTWdrhMMmmCnvwLqnovFQ8q3qvyRb4HSZrBqOZT76khKKtj8Y7en2qudVCSYPUjihfWRPHCR6uRJLV0Q8sYWZyrNUOOtKD6XnVYfpc+MBMGzztLUVe1bPhKr8yI6vltM+qqlN2igRkyqOxBXVVykEGYKSXwIOqqkD0MyoypgZWzKTaJ/JPMk8imCuskWPmFwggUflmJcs+vQ+stBkZh4K1WuHJ1o/zNSPzNUaRlZH1pa5zG9SXJofluXNxthivWZ+gZkZ5nipRD/xtqTCjf9MP91/n/Oq66iBQOHU8ocSF80gGXYhsDIzNwG1KHaxZwFQ6L56ixoZxbDByjZ3R6HgMKDPERWEDPW0p8CN/2DFA1PlQ5cMBCC+l5YMgKhiYYLCBw4h7FAoT3XlMtQPl62gp+BRphsAM7BTtd7Ew0buX5Hx+08j4O7rOCfTkrXXI9b6kW5G0P/nU00dPQ/8XO/87K/9eSPWDDPnncAYcUF03YS3bsNzP2pB371pC9XZKG41V5DpcROLTcjPXwBt5ogSvrH62I5x+tQFLBX9sSy1/bgtSM/2jGnzXjX5vw979uqiFwsCzz+IOZeIiZ+Ezt8aIPtceLPtQeLwKQJujJv6Cq91KxScV7Vb7I9yAp6VZjpUP71qk5KtX7IKqkqgTvlcq5qa3tcEW1mWQALDhSeFe517uJowuAklEZZeoSAJ0DB4Ym7r2eDmH69b3xwX25LgBJXZU5AABWUDggjgQAABAZAJ0BKkgASAA+WSSQRSOiIho7Bjg4BYS2AF325b8A1kvsH478v1uv8A/T3N9ng6aPKvpE/0nsg8wD9Nf8x/IOst5hv18/bf3gP53/mfYB+vfsAebT6gHoAfsz6WvsTfth+6vtG//+9H/y1eFvgygjEveA6gQ1LlPfTvsEfq10IHsjfpAHAo1s4CB6ziKzGXgIZu8gIbRl5ULSO3p6qO93yhM7gO7HOzo6GtWVgN6UpgdReuoCIY1ulonOFng7pGeOLDSjMebkCOHfVWPJx/8QAP7+9l3RFcD+jAmUeXSY2wNUluAvtx9UaR4w4ldsXHxo02DF6F2MqLnnRvXlKakBHxg+x5l6ErrXEzpC0dPivi6fdpKb/VY/DYCmHp9Y1f7xzrhHWSD785GP+gV2XPjEd6iwakYcMl5TBECggbmSgueM84jxWa+Kvq+aX7RdfVbp1gxQHpROUU0sKc7nz7vZ+Cx1+YvcFqIk+DeTOQiNn3f/mPB//8Hts9G+eB7NjGQkcVDX+6f+aEywpeylUefWfMHE6Z+S38ynP2rYvi0bJ335qaRqKVZpjsv6Zm1gCkN8RdRnbqP9pgSgF7hE36s3+dP1nodktlrfZsixztSd7q0HWQlGt0HHfi+uoVLfxMZt3Xhx4zhhUaTtdb8tVmynwoXwEuj78fb25Zr4MmOZw+HeEpt0TiLQa3xs1Dc233znFbUtlAx/ivTqRLTvZibeOthEJrYe1pYIMsYj97Q58sSFdlqdPsehc/EuPUas8AHGmS9CWvEi7UrOhF6TdqMqcxfJKl4C7M8ZOwblJyTvS04yTmSrhFSqmpDNN5cJd7hLRMTpv2Lq8qGp7IzxGcuvPnvRiMygPiPhNqkIg0zcz7fyzmTCnOVKP1hMf6GbFOMXZ+mSKgkjpme0sUCTPVmLEOf534gL7X5Z8d/vl9sXjUID7/2kPs+3NL52RU1keTyeNfyTre+OGH3siN/mIAwpZZUgs3yAUF7aV7QcT9emExxYsBKDwphV544qmIR5B66JLIly8+jqVNpWF/2A2x5dkLbYWewGTnRPeY1Id3fn89ZOl6gZmu6tE+o2vwQC6xOx5CTM9DnxV++hU5xH/GCnkRgompiHlWxlvFgyrIop1lHjjg3WpCTEK/rGbEGONKLMrOXSPePv10EhrMEWjHN/MROJQXGXMZVZJJOnjfqPH6nXZR3Rbl5jrrAptcgbvvR5xxYcPuKU1FbK/HbgiIRpSUj5hwRo/BMkGRFb+pwPfDFtf2TGTM+jVOIHoGuCZrfcbiiW5z7s86+h7DDKNIohCAuC1x06dHnNTeKUj/m6dA67Rfmd5pf1arYPlSj9OGGjTPcHyu93/7A///xotIbj2ZAaJKfcNnA89Ub/jqo6akZC6T2OzVlY2oY3DnLR+LhAPE3kVIBU8yFDV0ywo4FaI9+8fP85F6h9aLnu+/uPr2IuANgJTdxBxqOf1lzWakqZ6z73yTS0/WzccZAgcqMtAUILokHGtUm+OM7nTSiZBYYy1rSVIP4geo25OvmAGq2F9qaLqcub/6qCAAAA`,iconWidth:72,iconHeight:72,id:`linkedIn`,link:`https://www.linkedin.com/in/Dariusz-Podczasik`,name:`LinkedIn`,label:{English:`Let's connect professionally`,Polish:`Nawiążmy kontakt zawodowy`,Spanish:`Conectemos profesionalmente`},accent:`#0A66C2`},{iconURL:`data:image/webp;base64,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`,iconWidth:72,iconHeight:72,id:`email`,link:`mailto:boostertech@mail.com`,name:`Email`,label:{English:`Drop me a message`,Polish:`Wyślij mi wiadomość`,Spanish:`Envíame un mensaje`},accent:`#f59e0b`}],lc=o.section`
+`,ac=[v,i,r,nt],oc=({id:e})=>{let{about:t}=M();return A.jsxs(co,{id:e,children:[A.jsx(lo,{initial:{opacity:0,y:16},whileInView:{opacity:1,y:0},viewport:{once:!0},transition:{duration:.5},children:A.jsx(rc,{})}),A.jsxs(uo,{initial:{opacity:0,y:16},whileInView:{opacity:1,y:0},viewport:{once:!0},transition:{duration:.5,delay:.1},children:[A.jsxs(es,{children:[A.jsx(D,{}),t.journeyLabel]}),A.jsxs(ic,{as:`h2`,children:[A.jsx(ts,{children:t.journeyHeaderPlain}),` `,A.jsx(ns,{"data-text":t.journeyHeaderAccent,children:t.journeyHeaderAccent})]}),A.jsx(rs,{html:t.journeyParagraph}),A.jsx(is,{children:t.journeyFeatures.map((e,t)=>{let n=ac[t]??r;return A.jsxs(as,{initial:{opacity:0,y:10},whileInView:{opacity:1,y:0},viewport:{once:!0},transition:{delay:.2+t*.08},children:[A.jsx(n,{}),A.jsxs(os,{children:[A.jsx(ss,{children:e.title}),A.jsx(cs,{children:e.description})]})]},e.title)})})]})]})},sc=`data:image/webp;base64,UklGRiADAABXRUJQVlA4IBQDAACwEQCdASpIAEgAPmEwlEekIqIhIUoAgAwJaQAV4114f1+yIfcL7Z8qvODtU/4rexsnfRBzk6QLHR/oPTQzi/Qv/Z/wHwFfyL+u9af0Vf2SWwwH6V3uR4tAmjoEXq1/Gdlzs6OBL5BP4vqrLT0FlsIoKXrPmp3alsAPKKbGRnN3iOq6R479RU/QVvhufzhAA1wX8ZZqU4AA/v3AlDnDPt/7/Q3/S04Df8nYKr/g9IJrUJhp/As1NlviW64nlK/nYLhzagD+B48gLCe/2AGQW3LS6B8iehn/8INgsb71fyTJf8y+siRTprxg0uIrhUB8qngIEEPXwADEinlT8mJvmJUXnYe4K2YngiLtQDMCwmvTLC6JdUoBeVvp7K1OenhyC8D8KGodTP/KAqTXK7veQplTJWOmIiCQX6EEzSiuPifjv8Ss0eXZTB2F0iBfvs+7NThm1fkuEDy6sRvhhKO6Ok4lgNrqfOo6CrF6FBkHzgMeooBd0FR0jS9kN1q70SL52pUU/DsWr++3n7qGtcP+PKa2N/nqNHOO7qw2MYlbUeVrAhu2y5VWtRwfhOQAYLVtCxOtfZARmI/8/4MS+AQIHL1QMIeCZEXkkmLxPYu/ZMX/bDTaj6by3FZKG1jwUFk2kELa96OG2rWsHvRGitZluARypSRMS900JgAL8y9QfW//6y65bWUv/yFB9Shfr6Y6cr5sq40h3TIKZ+getT25DWLU3drDxhqbyaUzRH4OC5FDneaSsBQNZP9J5jExeGcvuLTqLwNTkB6BVcBIjahSJkgV83kcfdkWN57gl/Emp/j/jWgW4tPSacX1LNjtNHcj//8xR7gW+Ww4k+g0ndbbcr6tjTFYxzXffp+zXjDNKooyNF6E5bU/QQ1NOlPkOLaLTjpIZ/7sdxwX50jeSoXL+RZU+MeurMmrXdtmtnX7Lc27+l1f20ER6LmIuyuvPfT3B9MSpCIJPvjBRTvgZxIGi2H/oxYvIAU8U9iLo8N+ZGQHr6xiJg/mcLzk5toe/a6AxCZYxPdhkWLN+mSHlejgZL6gAAAAAA==`,cc=[{iconURL:`data:image/webp;base64,UklGRvwHAABXRUJQVlA4WAoAAAAQAAAARwAARwAAQUxQSJUCAAABkJztf9pIP8nDzFMBQwU7c1veIpiZebeIyZRCJ2pgcei4vElm6TYk6f87hK1/ARHhwG3bSLInuGdm703yBFRHU2cB9EzfyCxtZHdD2M1uLGVuzPQAsHUGqdEkAIbuzu+wIvOL94YBJCYty6Dj3OoBheKcDyKkSPDOBQoP1s53wqRiJBa9r79TpFBbSRdKRfjjTR9sksJZzY92KN4Lq2PxI9p53FzrSdbi6DaDC6yJwQVuH4e1tZShJUMWW7UawrkWVF9Vh7EPdJ6p0Dt+HEdd1XLqP50wJYrj/9Ooq1IuBfFMkV7CZdRVJTfoA1Nl8LyBuirkMr0wZYpnZTPBmRBSF1JCOFPhPhaT/xgYgYH/plDu82vQ8paeUej5tgWmXCxDx0h0nENSRk6VZuMkTyEpja3HxXpJKMHT4li80NMiZTCYpcSEMDsAU9BvCjqueo0EBp1fGOIi8HMnTILz9IxMz3NIDJY1YBkGY4eU2BAejAH3i6tjF98HFgp+fHcBvXlKfAhzvTMF0XBM36DTAMcbGS2YXaLXAM/FDQYNCFzPainJ7mrBrlAJgx7ocfSUrKu5kJ7Pv57vo57fBz2/V3p+P9X8nqv5f7kHjB0o+b/T8v+rqx/o/KyjP0GC1zr6JRgMqOjfNPWTMGj5FLe//dQCo6PfPolER/+fQaJvHoHF5N9o89EkrJp5TdH8WPG4Hmme1TFfX0Kdmnlfxf7hw3jVAiRoTm0fwqJ9SI37ma2U9jPHYG3t+6K8gn0RgMSi99V3ijgXKqYkOCfCH6/7YEvKagwadJxdOaBQnPNBhBQJ3rlA4cHa+U6YomgqBoChO/P5ytn8wr1hAMVWSkadBdB95Mbs4np2N4Td7Pri7I3pbgC2rkoLAFZQOCBABQAAkBgAnQEqSABIAD5hKpFFpCKhkzs3MEAGBLYAWnMYre8kPqvIMcP+H+TnPr1l8mfwA/wHsA8wD9C/MA9QH8o/0fqA/Xv/Y+0B/FP9V7J/QA/p/+56wD9o/YA/a70qf2V+Cf9mP26///vNf/+MAuk+wGUDwH0q0zrx6PojsWr/gLjuqMBCjipYQAWagY6oPfms97lxa/4W1iBcWHlX83x6ZkDFOZGSurWalWgswAoai/Y0IG6GIOul/NffxUonuXT2GmD7naKAuXJqpLDqwAD+/1bBoGWZPtJ29B0xFTP9oWBml6T+U80lC1T2Q5s/0J1ZctkL07/vH2ZYq74AjPi/4a5WttWvAMJF5OaBSqT1a5s+2TcVYR96+gFp8FWphEjIBSL4naa8jxPh1G4OQeYp1oNamjyFrW6V1lL4OLNXA0DYMn1Ozb8AEPWLdaSJOMk5TyXMbbIEwMfjhyi3RZjApyYZQmK1qin+Dw/EeIMf2xotcjcb//vH7//+aMKfX0Ji3525NTaCbZhBn/paF6fC5zhK3bShnDBk0mgf0QG72f5zv4Q3GksJYShVvjibxPYscuNagDVZNdVv24yBJuBnQH+FPN7shUmNw8+0B2rZKK9icYNwCqTqVTd03bbwdXsOa1xIYR03NnBkm56p4+7spSB2yOY+2dxdG9bSJ1dKv+DEJRB3tzZy6OM+svekfGKfodAoN6+LSGRbmPuBQKHrduEtuCc+z0BCt4X5lBBELB2Hi3rO6jQValS17gELwQn/+C9hFmO2jd/Sc5kLxFiiyZJRGWzxxp0uUm4r42+ECau7wnsPAtjAg6b1uoZyf4U3ZYQOB3v/m395668fGnnVJ+++e2EaGOBKaaFPXT73Xu+NJJKpTUmrZK0S9HwDixjELGdFCh1GaEUxweJz72cxhFFlk/X4swmFDAejzvP1c82EWiHke0iloQAtk/4x4J5CxT/Y6P1b5DqmhygG1cN+uLzfZ+mKSDBNln/SoNfrs/+xz0vyNmKnKYmFgVhrPOZXZS6llebcKE5+QcgZQlZcxpQ8vMEgfejpZLICxM86lLFxaljzcVoP/A12SqF/S0FZoSqSmtBJCHrfhhLQUdW1DE82SWEoLoJqNPt9cfISLpnS/XuszIITAHR3TZdm11Rcc7QhNmAForRZ1lT2WAYu69z5rsEGXn87ML8sOn8mKG+sFwQNA6QlJ61i7wULqHYnm7bFeT7vm8FccRb8Hsw3I8mgw4dw9ld+tlLr/RM0GeS9g7/B5AGJmwkoB4sXkLKS7pKq/osfWX9GXNi/ohnIk8PFNcjgGj4hEmLcchoA7qb/eZBI531UD3bxVb+XuaHtMIFtZG7cOTGHicxv9mQQ8v2nyVkJf+0c5r359j15Whn08wwHhWmQT1JpYP1wCwOXP0ndxtI4XETL2MG12aprBvK8BBHtOMtuSrD52TFwbN1sKRmeVZlvsF5EBeCvgp28uUquHJWRGJEVdLPV/DGBwYt2PMaWmddxRKAYb1GGRFP3TUkT7EbzBjPQFmRftklgLxSzB3F7Vz8lJxI2gKkCHs4pQXx3OW8jKLjTEv4v521pnapPqQS7SdHv/mt///NtBY7MXsu9nqY/myFa2f2fN3Vgkh8JbRewSVgDj15yW+TnRtpgON/uwLASwvEfkux8eWvWX6mnW/h6wUHv1P6M01SlFo8KhqcMPiIQaYFyfQM/uXlz9L6SKYUaGYWhzBCmeeyaRtyChFxAkxH/goa0YhClU2xO0dAZHVfVjWuaY2eFg6jUtaeZn/9uFAwuAAAA`,iconWidth:72,iconHeight:72,id:`whatsApp`,link:`https://wa.me/353862013944`,name:`WhatsApp`,label:{English:`Chat with me instantly`,Polish:`Napisz do mnie od razu`,Spanish:`Escríbeme al instante`},accent:`#25D366`},{iconURL:sc,iconWidth:72,iconHeight:72,id:`gitHub`,link:`https://github.com/BoosterTech`,name:`GitHub`,label:{English:`Check out my code`,Polish:`Zobacz mój kod`,Spanish:`Echa un vistazo a mi código`},accent:`#64748b`},{iconURL:`data:image/webp;base64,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`,iconWidth:72,iconHeight:72,id:`linkedIn`,link:`https://www.linkedin.com/in/Dariusz-Podczasik`,name:`LinkedIn`,label:{English:`Let's connect professionally`,Polish:`Nawiążmy kontakt zawodowy`,Spanish:`Conectemos profesionalmente`},accent:`#0A66C2`},{iconURL:`data:image/webp;base64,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`,iconWidth:72,iconHeight:72,id:`email`,link:`mailto:boostertech@mail.com`,name:`Email`,label:{English:`Drop me a message`,Polish:`Wyślij mi wiadomość`,Spanish:`Envíame un mensaje`},accent:`#f59e0b`}],lc=o.section`
   max-width: var(--container-max-width);
   margin: var(--spacing-3xl) auto;
   padding: var(--spacing-3xl) var(--spacing-2xl);
@@ -1159,7 +1159,7 @@ A Software Engineer focused on building modern web applications and AI-powered S
   position: relative;
   overflow: hidden;
   z-index: var(--z-content);
-  animation: ${W} 0.8s ease-out;
+  animation: ${G} 0.8s ease-out;
 
   &::before {
     content: "";
@@ -1261,8 +1261,8 @@ A Software Engineer focused on building modern web applications and AI-powered S
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-size: 200% 200%;
+    ${W}
     ${U}
-    ${H}
   }
 
   @media (max-width: ${({theme:e})=>e.breakpoint.md}) {
@@ -1294,7 +1294,7 @@ A Software Engineer focused on building modern web applications and AI-powered S
   @media (max-width: ${({theme:e})=>e.breakpoint.sm}) {
     grid-template-columns: 1fr;
   }
-`,Y=o(q).attrs({as:`a`})`
+`,X=o(J).attrs({as:`a`})`
   position: relative;
   padding: var(--spacing-lg);
   border-radius: 14px;
@@ -1342,8 +1342,8 @@ A Software Engineer focused on building modern web applications and AI-powered S
     height: 18px;
   }
 
-  ${Y}:hover &,
-  ${Y}:focus-visible & {
+  ${X}:hover &,
+  ${X}:focus-visible & {
     color: ${({$accent:e})=>e};
   }
 `,rl=o.div`
@@ -1395,7 +1395,7 @@ A Software Engineer focused on building modern web applications and AI-powered S
   font-size: 0.85rem;
   color: var(--color-slate);
   margin: 0;
-`,ol=({id:e})=>{let{contact:t}=j(),{language:n}=A();return k.jsxs(lc,{id:e,children:[k.jsx(uc,{"aria-hidden":`true`}),k.jsxs(dc,{children:[t.headerPlain,` `,k.jsx(`span`,{"data-text":t.headerAccent,children:t.headerAccent})]}),k.jsx(el,{children:t.contactParagraph}),k.jsx(tl,{children:cc.map(e=>{let t=!e.link.startsWith(`mailto:`);return k.jsxs(Y,{href:e.link,target:t?`_blank`:void 0,rel:t?`noopener noreferrer`:void 0,$accent:e.accent,children:[k.jsx(nl,{$accent:e.accent,"aria-hidden":`true`,children:k.jsx(de,{})}),k.jsx(rl,{$id:e.id,$accent:e.accent,children:k.jsx(`img`,{src:e.iconURL,alt:``,width:e.iconWidth,height:e.iconHeight,loading:`lazy`})}),k.jsx(il,{children:e.name}),k.jsx(al,{children:e.label[n]})]},e.id)})})]})},sl=o.footer`
+`,ol=({id:e})=>{let{contact:t}=M(),{language:n}=j();return A.jsxs(lc,{id:e,children:[A.jsx(uc,{"aria-hidden":`true`}),A.jsxs(dc,{children:[t.headerPlain,` `,A.jsx(`span`,{"data-text":t.headerAccent,children:t.headerAccent})]}),A.jsx(el,{children:t.contactParagraph}),A.jsx(tl,{children:cc.map(e=>{let t=!e.link.startsWith(`mailto:`);return A.jsxs(X,{href:e.link,target:t?`_blank`:void 0,rel:t?`noopener noreferrer`:void 0,$accent:e.accent,children:[A.jsx(nl,{$accent:e.accent,"aria-hidden":`true`,children:A.jsx(de,{})}),A.jsx(rl,{$id:e.id,$accent:e.accent,children:A.jsx(`img`,{src:e.iconURL,alt:``,width:e.iconWidth,height:e.iconHeight,loading:`lazy`})}),A.jsx(il,{children:e.name}),A.jsx(al,{children:e.label[n]})]},e.id)})})]})},sl=o.footer`
   position: relative;
   overflow: hidden;
   background: linear-gradient(
@@ -1544,7 +1544,7 @@ A Software Engineer focused on building modern web applications and AI-powered S
     rgba(var(--color-black-rgb), 0.4) 0%,
     transparent 100%
   );
-`,ru=()=>{let{footer:e}=j(),t=new Date().getFullYear();return k.jsxs(sl,{id:`footer`,children:[k.jsx(tu,{"aria-hidden":`true`}),k.jsx(nu,{"aria-hidden":`true`}),k.jsxs(cl,{children:[k.jsxs(ll,{children:[k.jsx(ul,{children:`Derek.dev`}),k.jsx(dl,{children:e.tagline})]}),k.jsxs(eu,{children:[`© `,t,` Derek.dev · `,e.rightsReserved]})]})]})},iu=d`
+`,ru=()=>{let{footer:e}=M(),t=new Date().getFullYear();return A.jsxs(sl,{id:`footer`,children:[A.jsx(tu,{"aria-hidden":`true`}),A.jsx(nu,{"aria-hidden":`true`}),A.jsxs(cl,{children:[A.jsxs(ll,{children:[A.jsx(ul,{children:`Derek.dev`}),A.jsx(dl,{children:e.tagline})]}),A.jsxs(eu,{children:[`© `,t,` Derek.dev · `,e.rightsReserved]})]})]})},iu=f`
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -1569,7 +1569,7 @@ A Software Engineer focused on building modern web applications and AI-powered S
     outline: 2px solid var(--color-primary);
     outline-offset: 2px;
   }
-`,au=d`
+`,au=f`
   color: var(--color-white);
   background: linear-gradient(
     135deg,
@@ -1584,7 +1584,7 @@ A Software Engineer focused on building modern web applications and AI-powered S
     color: var(--color-white);
     border-color: var(--color-white);
   }
-`,ou=d`
+`,ou=f`
   color: var(--color-text-primary);
   background: transparent;
   border: 1px solid var(--color-border);
@@ -1594,7 +1594,7 @@ A Software Engineer focused on building modern web applications and AI-powered S
     color: var(--color-primary);
     background: rgba(var(--color-primary-rgb, var(--color-primary)), 0.08);
   }
-`,su=d`
+`,su=f`
   color: var(--color-white);
   background: linear-gradient(
     135deg,
@@ -1610,14 +1610,14 @@ A Software Engineer focused on building modern web applications and AI-powered S
     background: transparent;
     box-shadow: none;
   }
-`,cu=d`
+`,cu=f`
   ${iu}
   padding: var(--spacing-sm) var(--spacing-lg);
   font-size: 0.95rem;
 
   ${({$variant:e})=>e===`primary`?au:e===`outline`?ou:su}
 
-  ${({$size:e})=>e===`sm`&&d`
+  ${({$size:e})=>e===`sm`&&f`
       min-height: 36px;
       padding: var(--spacing-xs) var(--spacing-md);
       font-size: 0.85rem;
@@ -1634,9 +1634,9 @@ A Software Engineer focused on building modern web applications and AI-powered S
     justify-content: center;
     width: 100%;
   }
-`,X=o.a`
+`,Z=o.a`
   ${cu}
-`,lu=o(I.Link)`
+`,lu=o(L.Link)`
   ${cu}
 `,uu=o.span`
   display: inline-flex;
@@ -1659,7 +1659,7 @@ A Software Engineer focused on building modern web applications and AI-powered S
   border: 1px solid var(--color-border);
   border-radius: 50px;
   margin-bottom: var(--spacing-md);
-  ${H}
+  ${U}
 
   svg {
     color: var(--color-primary);
@@ -1688,8 +1688,8 @@ A Software Engineer focused on building modern web applications and AI-powered S
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-size: 200% 200%;
+  ${W}
   ${U}
-  ${H}
 `,td=o.p`
   font-size: 1.1rem;
   font-weight: 500;
@@ -1720,7 +1720,7 @@ A Software Engineer focused on building modern web applications and AI-powered S
     flex-direction: column;
     align-items: stretch;
   }
-`,Z=h`
+`,id=g`
    0%{
   border-radius: 65% 35% 67% 33% / 65% 36% 64% 35%  ;
 }
@@ -1730,7 +1730,7 @@ A Software Engineer focused on building modern web applications and AI-powered S
 100%{
     border-radius: 65% 35% 67% 33% / 65% 36% 64% 35%  ;
 }
-`,id=o.section`
+`,ad=o.section`
   padding: var(--nav-height-actual, var(--nav-height)) 0 var(--spacing-3xl) 0;
 
   @media (max-width: ${({theme:e})=>e.breakpoint.lg}) {
@@ -1738,8 +1738,8 @@ A Software Engineer focused on building modern web applications and AI-powered S
       var(--spacing-2xl) 0;
   }
   width: 100%;
-  animation: ${W} 0.8s ease-out;
-`,ad=o.div`
+  animation: ${G} 0.8s ease-out;
+`,od=o.div`
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto;
   gap: var(--spacing-3xl);
@@ -1761,15 +1761,15 @@ A Software Engineer focused on building modern web applications and AI-powered S
   @media (max-height: 500px) {
     min-height: auto;
   }
-`,od=o.div`
+`,sd=o.div`
   min-width: 0;
   animation: ${si} 0.8s ease-out 0.2s both;
 
   @media (max-width: ${({theme:e})=>e.breakpoint.xl2}) {
     order: 2;
-    animation: ${W} 0.8s ease-out 0.4s both;
+    animation: ${G} 0.8s ease-out 0.4s both;
   }
-`,sd=o.div`
+`,cd=o.div`
   width: 300px;
   height: 300px;
   position: relative;
@@ -1778,7 +1778,7 @@ A Software Engineer focused on building modern web applications and AI-powered S
     0 2px 8px rgba(var(--color-black-rgb), 0.08);
   animation:
     ${ci} 0.8s ease-out 0.3s both,
-    ${Z} 12s ease-in-out infinite 1s;
+    ${id} 12s ease-in-out infinite 1s;
 
   &::before {
     content: "";
@@ -1816,8 +1816,8 @@ A Software Engineer focused on building modern web applications and AI-powered S
     order: 1;
     margin: 0 auto var(--spacing-xl) auto;
     animation:
-      ${W} 0.8s ease-out 0.2s both,
-      ${Z} 12s ease-in-out infinite 1s;
+      ${G} 0.8s ease-out 0.2s both,
+      ${id} 12s ease-in-out infinite 1s;
   }
 
   @media (max-width: ${({theme:e})=>e.breakpoint.sm}) {
@@ -1837,7 +1837,7 @@ A Software Engineer focused on building modern web applications and AI-powered S
       animation: none;
     }
   }
-`,cd=o.img`
+`,ld=o.img`
   position: absolute;
   top: 0;
   left: 0;
@@ -1854,7 +1854,7 @@ A Software Engineer focused on building modern web applications and AI-powered S
   transition:
     opacity 0.4s ease,
     transform var(--transition-normal);
-`,ld=h`
+`,ud=g`
   0% {
     transform: scale(1);
     opacity: 0.7;
@@ -1864,7 +1864,7 @@ A Software Engineer focused on building modern web applications and AI-powered S
     transform: scale(1.6);
     opacity: 0;
   }
-`,ud=o.video`
+`,dd=o.video`
   position: absolute;
   inset: 0;
   z-index: var(--z-media);
@@ -1890,7 +1890,7 @@ A Software Engineer focused on building modern web applications and AI-powered S
   @media (prefers-reduced-motion: reduce) {
     transition: none;
   }
-`,dd=o.p`
+`,ef=o.p`
   position: absolute;
   top: calc(100% + var(--spacing-md));
   left: 50%;
@@ -1934,7 +1934,7 @@ A Software Engineer focused on building modern web applications and AI-powered S
   @media (prefers-reduced-motion: reduce) {
     transition: none;
   }
-`,ef=o.button`
+`,tf=o.button`
   position: absolute;
   right: var(--spacing-sm);
   bottom: var(--spacing-sm);
@@ -1962,7 +1962,7 @@ A Software Engineer focused on building modern web applications and AI-powered S
     inset: -4px;
     border-radius: 50%;
     border: 2px solid rgba(var(--color-primary-rgb), 0.6);
-    animation: ${ld} 6s ease-out infinite;
+    animation: ${ud} 6s ease-out infinite;
     pointer-events: none;
   }
 
@@ -2006,7 +2006,7 @@ A Software Engineer focused on building modern web applications and AI-powered S
       animation-duration: 1.6s;
     }
   }
-`,tf=o(ef)`
+`,nf=o(tf)`
   &::after {
     content: none;
   }
@@ -2014,7 +2014,7 @@ A Software Engineer focused on building modern web applications and AI-powered S
   svg {
     margin-left: 0;
   }
-`,nf=`/Software_Engineer_Portfolio/talking_portrait/profile_dark_en.mp4`,rf=`/Software_Engineer_Portfolio/talking_portrait/profile_dark_en.vtt`,af=3500,of=500,sf=()=>{let{home:e}=j(),n=D.useRef(null),r=D.useRef(null),[i,a]=D.useState(`idle`),[o,s]=D.useState(``),[c,l]=D.useState(!1),u=i===`loading`;D.useEffect(()=>()=>clearTimeout(r.current),[]),D.useEffect(()=>(document.documentElement.classList.toggle(`portrait-playing`,i===`playing`),()=>document.documentElement.classList.remove(`portrait-playing`)),[i]),D.useEffect(()=>{if(i!==`playing`)return;let e=n.current?.textTracks?.[0];if(!e)return;e.mode=`hidden`;let t=()=>s(e.activeCues?.[0]?.text??``);return t(),e.addEventListener(`cuechange`,t),()=>e.removeEventListener(`cuechange`,t)},[i]);let d=()=>{clearTimeout(r.current),s(``),l(!1),a(`loading`);try{n.current?.play()?.catch(()=>a(`idle`))}catch{a(`idle`)}},f=()=>{let e=n.current;e&&(e.pause(),e.currentTime=0),r.current=setTimeout(()=>{l(!0),r.current=setTimeout(()=>{s(``),l(!1)},of)},af),a(`idle`)};return k.jsxs(k.Fragment,{children:[k.jsx(ud,{ref:n,"data-testid":`talking-portrait-video`,src:nf,playsInline:!0,preload:`metadata`,$active:i===`playing`,"aria-label":e.hearMeLabel,"aria-hidden":i!==`playing`,onPlaying:()=>a(`playing`),onEnded:f,onError:()=>a(`idle`),onClick:f,children:k.jsx(`track`,{kind:`captions`,srcLang:`en`,label:e.captionsLabel,src:rf})}),k.jsx(dd,{"aria-live":`polite`,"aria-atomic":`true`,hidden:!o,$fading:c,children:o}),i===`playing`?k.jsx(tf,{onClick:f,"aria-label":e.stopPortraitLabel,children:k.jsx(t,{"aria-hidden":!0})}):k.jsx(ef,{onClick:d,"aria-label":e.hearMeLabel,"aria-busy":u,disabled:u,children:u?k.jsx(`span`,{className:`spinner`}):k.jsx(v,{"aria-hidden":!0})})]})},cf=`data:image/webp;base64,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`,lf=o(c.div).attrs(({$variants:e})=>({variants:e}))`
+`,rf=`/Software_Engineer_Portfolio/talking_portrait/profile_dark_en.mp4`,af=`/Software_Engineer_Portfolio/talking_portrait/profile_dark_en.vtt`,of=3500,sf=500,cf=()=>{let{home:e}=M(),n=O.useRef(null),r=O.useRef(null),[i,a]=O.useState(`idle`),[o,s]=O.useState(``),[c,l]=O.useState(!1),u=i===`loading`;O.useEffect(()=>()=>clearTimeout(r.current),[]),O.useEffect(()=>(document.documentElement.classList.toggle(`portrait-playing`,i===`playing`),()=>document.documentElement.classList.remove(`portrait-playing`)),[i]),O.useEffect(()=>{if(i!==`playing`)return;let e=n.current?.textTracks?.[0];if(!e)return;e.mode=`hidden`;let t=()=>s(e.activeCues?.[0]?.text??``);return t(),e.addEventListener(`cuechange`,t),()=>e.removeEventListener(`cuechange`,t)},[i]);let d=()=>{clearTimeout(r.current),s(``),l(!1),a(`loading`);try{n.current?.play()?.catch(()=>a(`idle`))}catch{a(`idle`)}},f=()=>{let e=n.current;e&&(e.pause(),e.currentTime=0),r.current=setTimeout(()=>{l(!0),r.current=setTimeout(()=>{s(``),l(!1)},sf)},of),a(`idle`)};return A.jsxs(A.Fragment,{children:[A.jsx(dd,{ref:n,"data-testid":`talking-portrait-video`,src:rf,playsInline:!0,preload:`metadata`,$active:i===`playing`,"aria-label":e.hearMeLabel,"aria-hidden":i!==`playing`,onPlaying:()=>a(`playing`),onEnded:f,onError:()=>a(`idle`),onClick:f,children:A.jsx(`track`,{kind:`captions`,srcLang:`en`,label:e.captionsLabel,src:af})}),A.jsx(ef,{"aria-live":`polite`,"aria-atomic":`true`,hidden:!o,$fading:c,children:o}),i===`playing`?A.jsx(nf,{onClick:f,"aria-label":e.stopPortraitLabel,children:A.jsx(t,{"aria-hidden":!0})}):A.jsx(tf,{onClick:d,"aria-label":e.hearMeLabel,"aria-busy":u,disabled:u,children:u?A.jsx(`span`,{className:`spinner`}):A.jsx(y,{"aria-hidden":!0})})]})},lf=`data:image/webp;base64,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`,uf=o(c.div).attrs(({$variants:e})=>({variants:e}))`
   margin-top: var(--spacing-3xl);
   width: 100%;
   max-width: var(--container-max-width);
@@ -2033,11 +2033,11 @@ A Software Engineer focused on building modern web applications and AI-powered S
     grid-template-columns: 1fr;
     padding: var(--spacing-lg);
   }
-`,uf=o.div`
+`,df=o.div`
   display: flex;
   flex-direction: column;
   gap: var(--spacing-sm);
-`,df=o.span`
+`,ep=o.span`
   display: flex;
   align-items: center;
   gap: var(--spacing-xs);
@@ -2050,12 +2050,12 @@ A Software Engineer focused on building modern web applications and AI-powered S
   svg {
     transform: translateY(3px);
   }
-`,ep=o.p`
+`,tp=o.p`
   font-size: 0.95rem;
   color: var(--color-text-secondary);
   line-height: 1.5;
   margin: 0;
-`,tp=o(c.div)`
+`,np=o(c.div)`
   display: flex;
   gap: var(--spacing-md);
   overflow-x: auto;
@@ -2093,7 +2093,7 @@ A Software Engineer focused on building modern web applications and AI-powered S
     -webkit-mask-image: none;
     mask-image: none;
   }
-`,np=o(c.div)`
+`,rp=o(c.div)`
   flex: 0 0 auto;
   scroll-snap-align: start;
   width: clamp(120px, 38vw, 150px);
@@ -2121,7 +2121,7 @@ A Software Engineer focused on building modern web applications and AI-powered S
   @media (min-width: ${({theme:e})=>e.breakpoint.lg}) {
     width: 100%;
   }
-`,rp=o.div`
+`,ip=o.div`
   display: flex;
   align-items: center;
   justify-content: center;
@@ -2135,7 +2135,7 @@ A Software Engineer focused on building modern web applications and AI-powered S
     font-size: 1.4rem;
     flex-shrink: 0;
   }
-`,ip=o.span`
+`,ap=o.span`
   font-size: 0.7rem;
   color: var(--color-text-secondary);
   line-height: 1.4;
@@ -2143,7 +2143,7 @@ A Software Engineer focused on building modern web applications and AI-powered S
   @media (max-width: ${({theme:e})=>e.breakpoint.lg}) {
     display: none;
   }
-`,ap=o(c.div)`
+`,op=o(c.div)`
   flex: 0 0 auto;
   scroll-snap-align: start;
   width: clamp(120px, 38vw, 150px);
@@ -2167,7 +2167,7 @@ A Software Engineer focused on building modern web applications and AI-powered S
   @media (min-width: ${({theme:e})=>e.breakpoint.lg}) {
     width: 100%;
   }
-`,op=o.div`
+`,sp=o.div`
   display: flex;
   align-items: center;
   justify-content: center;
@@ -2181,7 +2181,7 @@ A Software Engineer focused on building modern web applications and AI-powered S
     flex-shrink: 0;
     transform: translateY(3px);
   }
-`,sp=o.span`
+`,cp=o.span`
   font-size: 0.7rem;
   color: var(--color-text-secondary);
   line-height: 1.4;
@@ -2189,16 +2189,16 @@ A Software Engineer focused on building modern web applications and AI-powered S
   @media (max-width: ${({theme:e})=>e.breakpoint.lg}) {
     display: none;
   }
-`,cp=parseInt(L.breakpoint.xl,10),lp=e=>e<cp?{radius:150,cardWidth:88,cardHeight:74,iconSize:28,fontSize:11,centerSize:92}:{radius:190,cardWidth:100,cardHeight:84,iconSize:34,fontSize:12,centerSize:108},up=h`
+`,lp=parseInt(R.breakpoint.xl,10),up=e=>e<lp?{radius:150,cardWidth:88,cardHeight:74,iconSize:28,fontSize:11,centerSize:92}:{radius:190,cardWidth:100,cardHeight:84,iconSize:34,fontSize:12,centerSize:108},dp=g`
   0%, 100% { transform: translateY(0); }
   50% { transform: translateY(-6px); }
-`,dp=h`
+`,em=g`
   from { transform: translateX(0); }
   to { transform: translateX(-50%); }
-`,em=o.div`
+`,tm=o.div`
   position: relative;
   margin: 0 auto;
-`,tm=o.svg`
+`,nm=o.svg`
   position: absolute;
   inset: 0;
   width: 100%;
@@ -2210,7 +2210,7 @@ A Software Engineer focused on building modern web applications and AI-powered S
   line {
     stroke-linecap: round;
   }
-`,nm=o.div`
+`,rm=o.div`
   position: absolute;
   top: 50%;
   left: 50%;
@@ -2219,7 +2219,7 @@ A Software Engineer focused on building modern web applications and AI-powered S
   transform: translate(-50%, -50%);
   z-index: var(--z-raised);
   pointer-events: none;
-`,rm=o(c.div)`
+`,im=o(c.div)`
   position: relative;
   z-index: var(--z-content);
   width: 100%;
@@ -2248,7 +2248,7 @@ A Software Engineer focused on building modern web applications and AI-powered S
     height: ${({$size:e})=>e*.42}px;
     object-fit: contain;
   }
-`,im=o.div`
+`,am=o.div`
   position: absolute;
   top: 50%;
   left: 50%;
@@ -2256,17 +2256,17 @@ A Software Engineer focused on building modern web applications and AI-powered S
   height: ${({$height:e})=>e}px;
   z-index: var(--z-raised);
   pointer-events: none;
-`,am=o.div`
+`,om=o.div`
   width: 100%;
   height: 100%;
   will-change: transform;
-  animation: ${up} 4s ease-in-out infinite;
+  animation: ${dp} 4s ease-in-out infinite;
   animation-delay: ${({$delay:e})=>e}s;
 
   @media (prefers-reduced-motion: reduce) {
     animation: none;
   }
-`,om=o(c.div)`
+`,sm=o(c.div)`
   width: 100%;
   height: 100%;
   border-radius: 18px;
@@ -2285,7 +2285,7 @@ A Software Engineer focused on building modern web applications and AI-powered S
     object-fit: contain;
   }
 
-  ${({$isCircleCard:e,$isPadded:t,$hasLabel:n})=>(e||n)&&d`
+  ${({$isCircleCard:e,$isPadded:t,$hasLabel:n})=>(e||n)&&f`
       border-radius: 50%;
       background: var(--color-white);
       border: 1px solid var(--color-accent);
@@ -2294,7 +2294,7 @@ A Software Engineer focused on building modern web applications and AI-powered S
         0 6px 18px var(--color-shadow);
       padding: ${t?`10px`:`0`};
 
-      ${n&&d`
+      ${n&&f`
           flex-direction: row;
           gap: 4px;
           white-space: nowrap;
@@ -2306,13 +2306,13 @@ A Software Engineer focused on building modern web applications and AI-powered S
           }
         `}
     `}
-`,sm=o.span`
+`,cm=o.span`
   font-size: ${({$fontSize:e})=>e}px;
   font-weight: 700;
   color: ${({$onLight:e})=>e?`var(--color-black)`:`var(--color-text-primary)`};
   text-align: center;
   line-height: 1.2;
-`,cm=o.div`
+`,lm=o.div`
   display: none;
   overflow: hidden;
   width: 100%;
@@ -2342,11 +2342,11 @@ A Software Engineer focused on building modern web applications and AI-powered S
     -webkit-mask-image: none;
     mask-image: none;
   }
-`,lm=o.div`
+`,um=o.div`
   display: flex;
   gap: var(--spacing-md);
   width: max-content;
-  animation: ${dp} 28s linear infinite;
+  animation: ${em} 28s linear infinite;
   animation-play-state: ${({$paused:e})=>e?`paused`:`running`};
 
   @media (hover: hover) {
@@ -2358,7 +2358,7 @@ A Software Engineer focused on building modern web applications and AI-powered S
   @media (prefers-reduced-motion: reduce) {
     animation: none;
   }
-`,um=o(c.div)`
+`,dm=o(c.div)`
   flex: 0 0 auto;
   width: 76px;
   height: 76px;
@@ -2379,7 +2379,7 @@ A Software Engineer focused on building modern web applications and AI-powered S
     object-fit: contain;
   }
 
-  ${({$isCircleCard:e,$isPadded:t,$hasLabel:n})=>(e||n)&&d`
+  ${({$isCircleCard:e,$isPadded:t,$hasLabel:n})=>(e||n)&&f`
       border-radius: 50%;
       background: var(--color-white);
       border: 1px solid var(--color-accent);
@@ -2388,7 +2388,7 @@ A Software Engineer focused on building modern web applications and AI-powered S
         0 6px 18px var(--color-shadow);
       padding: ${t?`8px`:`0`};
 
-      ${n&&d`
+      ${n&&f`
           flex-direction: row;
           gap: 4px;
           white-space: nowrap;
@@ -2400,13 +2400,13 @@ A Software Engineer focused on building modern web applications and AI-powered S
           }
         `}
     `}
-`,dm=()=>{let[e,t]=D.useState(window.innerWidth);return D.useEffect(()=>{let e=null,n=()=>{e&&cancelAnimationFrame(e),e=requestAnimationFrame(()=>t(window.innerWidth))};return window.addEventListener(`resize`,n),()=>{window.removeEventListener(`resize`,n),e&&cancelAnimationFrame(e)}},[]),e},eh=parseInt(L.breakpoint.lg,10),th=({technologies:e,centerIcon:t,centerIconWidth:n,centerIconHeight:r,centerLabel:i=`Next.js`})=>{let a=dm(),o=F(`(hover: hover)`),s=a<=eh,c=[`redux`,`typescript`,`react`,`vercel`,`supabase`,`react-query`,`styled`],l=[`react`,`vercel`,`supabase`,`styled`,`react-query`],u=D.useRef(null),[d,f]=D.useState(2**53-1),[p,m]=D.useState(!1),h=D.useRef(null),g=D.useRef(null),_=()=>{if(clearTimeout(h.current),p)return m(!1);m(!0),h.current=setTimeout(()=>m(!1),4e3)};D.useEffect(()=>()=>clearTimeout(h.current),[]),D.useEffect(()=>{if(!p)return;let e=e=>{g.current?.contains(e.target)||m(!1)};return window.addEventListener(`pointerdown`,e),()=>window.removeEventListener(`pointerdown`,e)},[p]);let{radius:v,cardWidth:y,cardHeight:b,centerSize:x}=D.useMemo(()=>lp(a),[a]),ee=v*2+y+40,te=y+80,S=Math.min(ee,Math.max(d,te)),C=(S-y-40)/2,w=S/2;D.useEffect(()=>{let e=u.current?.parentElement;if(!e)return;let t=()=>{let t=e.getBoundingClientRect();f(Math.min(t.width,t.height))};t();let n=new ResizeObserver(t);return n.observe(e),()=>n.disconnect()},[s]);let T=D.useMemo(()=>{let t=e.length,n=Math.PI*2/t;return e.map((e,t)=>{let r=t*n-Math.PI/2;return{x:Math.cos(r)*C,y:Math.sin(r)*C}})},[e,C]),ne=[{id:`__center`,name:i,icon:t,iconWidth:n,iconHeight:r,isCenter:!0},...e];return k.jsxs(k.Fragment,{children:[!s&&k.jsxs(em,{ref:u,className:`orbit-desktop`,style:{width:S,height:S},children:[k.jsxs(tm,{viewBox:`0 0 ${S} ${S}`,children:[k.jsx(`g`,{id:`line-glow`,children:T.map((e,t)=>{let n=w+e.x,r=w+e.y;return k.jsx(`line`,{x1:w,y1:w,x2:n,y2:r,stroke:`var(--color-cyan)`,strokeWidth:`5`,strokeOpacity:`0.15`,strokeLinecap:`round`},`glow-${t}`)})}),k.jsx(`g`,{id:`line-core`,children:T.map((e,t)=>{let n=w+e.x,r=w+e.y;return k.jsx(`line`,{x1:w,y1:w,x2:n,y2:r,stroke:`var(--color-cyan-light)`,strokeWidth:`1.5`,strokeOpacity:`0.5`,strokeLinecap:`round`},`core-${t}`)})})]}),k.jsx(nm,{$size:x,children:k.jsx(rm,{$size:x,initial:{scale:.7,opacity:0},whileInView:{scale:1,opacity:1},viewport:{once:!0},transition:{duration:.6,ease:`easeOut`},whileHover:{scale:1.05},children:k.jsx(`img`,{src:t,alt:i,width:n,height:r})})}),e.map((e,t)=>{let{x:n,y:r}=T[t];return k.jsx(im,{$width:c.includes(e.id)?Math.min(y,b):y,$height:c.includes(e.id)?Math.min(y,b):b,style:{left:`50%`,top:`50%`,transform:`translate(-50%, -50%) translate(${n}px, ${r}px)`},children:k.jsx(am,{$delay:t*.4,children:k.jsxs(om,{$isCircleCard:c.includes(e.id),$isPadded:l.includes(e.id),$hasLabel:e.showLabel,initial:{opacity:0,scale:0},whileInView:{opacity:1,scale:1},viewport:{once:!0},whileHover:{scale:1.35},transition:{duration:.5,delay:.3+t*.06,type:`spring`,stiffness:200},children:[typeof e.icon==`string`?k.jsx(`img`,{src:e.icon,alt:e.name,width:e.iconWidth,height:e.iconHeight}):e.icon,e.showLabel&&k.jsx(sm,{$fontSize:13,$onLight:!0,children:e.name})]})})},e.id||e.name)})]}),s&&k.jsx(cm,{ref:g,children:k.jsx(lm,{$paused:p,onClick:_,children:[0,1].map(e=>ne.map(t=>k.jsxs(um,{"aria-hidden":e===1||void 0,$isCircleCard:t.isCenter||c.includes(t.id),$isPadded:t.isCenter||l.includes(t.id),$hasLabel:t.showLabel,whileHover:o?{scale:1.15}:void 0,children:[typeof t.icon==`string`?k.jsx(`img`,{src:t.icon,alt:t.isCenter||t.showLabel?``:t.name,width:t.iconWidth,height:t.iconHeight}):t.icon,t.showLabel&&k.jsx(sm,{$fontSize:12,$onLight:!0,children:t.name})]},`${e}-${t.id||t.name}`)))})})]})},nh=o(c.section).attrs(({$variants:e})=>({variants:e}))`
+`,eh=()=>{let[e,t]=O.useState(window.innerWidth);return O.useEffect(()=>{let e=null,n=()=>{e&&cancelAnimationFrame(e),e=requestAnimationFrame(()=>t(window.innerWidth))};return window.addEventListener(`resize`,n),()=>{window.removeEventListener(`resize`,n),e&&cancelAnimationFrame(e)}},[]),e},th=parseInt(R.breakpoint.lg,10),nh=({technologies:e,centerIcon:t,centerIconWidth:n,centerIconHeight:r,centerLabel:i=`Next.js`})=>{let a=eh(),o=I(`(hover: hover)`),s=a<=th,c=[`redux`,`typescript`,`react`,`vercel`,`supabase`,`react-query`,`styled`],l=[`react`,`vercel`,`supabase`,`styled`,`react-query`],u=O.useRef(null),[d,f]=O.useState(2**53-1),[p,m]=O.useState(!1),h=O.useRef(null),g=O.useRef(null),_=()=>{if(clearTimeout(h.current),p)return m(!1);m(!0),h.current=setTimeout(()=>m(!1),4e3)};O.useEffect(()=>()=>clearTimeout(h.current),[]),O.useEffect(()=>{if(!p)return;let e=e=>{g.current?.contains(e.target)||m(!1)};return window.addEventListener(`pointerdown`,e),()=>window.removeEventListener(`pointerdown`,e)},[p]);let{radius:v,cardWidth:y,cardHeight:b,centerSize:x}=O.useMemo(()=>up(a),[a]),ee=v*2+y+40,te=y+80,S=Math.min(ee,Math.max(d,te)),C=(S-y-40)/2,w=S/2;O.useEffect(()=>{let e=u.current?.parentElement;if(!e)return;let t=()=>{let t=e.getBoundingClientRect();f(Math.min(t.width,t.height))};t();let n=new ResizeObserver(t);return n.observe(e),()=>n.disconnect()},[s]);let T=O.useMemo(()=>{let t=e.length,n=Math.PI*2/t;return e.map((e,t)=>{let r=t*n-Math.PI/2;return{x:Math.cos(r)*C,y:Math.sin(r)*C}})},[e,C]),E=[{id:`__center`,name:i,icon:t,iconWidth:n,iconHeight:r,isCenter:!0},...e];return A.jsxs(A.Fragment,{children:[!s&&A.jsxs(tm,{ref:u,className:`orbit-desktop`,style:{width:S,height:S},children:[A.jsxs(nm,{viewBox:`0 0 ${S} ${S}`,children:[A.jsx(`g`,{id:`line-glow`,children:T.map((e,t)=>{let n=w+e.x,r=w+e.y;return A.jsx(`line`,{x1:w,y1:w,x2:n,y2:r,stroke:`var(--color-cyan)`,strokeWidth:`5`,strokeOpacity:`0.15`,strokeLinecap:`round`},`glow-${t}`)})}),A.jsx(`g`,{id:`line-core`,children:T.map((e,t)=>{let n=w+e.x,r=w+e.y;return A.jsx(`line`,{x1:w,y1:w,x2:n,y2:r,stroke:`var(--color-cyan-light)`,strokeWidth:`1.5`,strokeOpacity:`0.5`,strokeLinecap:`round`},`core-${t}`)})})]}),A.jsx(rm,{$size:x,children:A.jsx(im,{$size:x,initial:{scale:.7,opacity:0},whileInView:{scale:1,opacity:1},viewport:{once:!0},transition:{duration:.6,ease:`easeOut`},whileHover:{scale:1.05},children:A.jsx(`img`,{src:t,alt:i,width:n,height:r})})}),e.map((e,t)=>{let{x:n,y:r}=T[t];return A.jsx(am,{$width:c.includes(e.id)?Math.min(y,b):y,$height:c.includes(e.id)?Math.min(y,b):b,style:{left:`50%`,top:`50%`,transform:`translate(-50%, -50%) translate(${n}px, ${r}px)`},children:A.jsx(om,{$delay:t*.4,children:A.jsxs(sm,{$isCircleCard:c.includes(e.id),$isPadded:l.includes(e.id),$hasLabel:e.showLabel,initial:{opacity:0,scale:0},whileInView:{opacity:1,scale:1},viewport:{once:!0},whileHover:{scale:1.35},transition:{duration:.5,delay:.3+t*.06,type:`spring`,stiffness:200},children:[typeof e.icon==`string`?A.jsx(`img`,{src:e.icon,alt:e.name,width:e.iconWidth,height:e.iconHeight}):e.icon,e.showLabel&&A.jsx(cm,{$fontSize:13,$onLight:!0,children:e.name})]})})},e.id||e.name)})]}),s&&A.jsx(lm,{ref:g,children:A.jsx(um,{$paused:p,onClick:_,children:[0,1].map(e=>E.map(t=>A.jsxs(dm,{"aria-hidden":e===1||void 0,$isCircleCard:t.isCenter||c.includes(t.id),$isPadded:t.isCenter||l.includes(t.id),$hasLabel:t.showLabel,whileHover:o?{scale:1.15}:void 0,children:[typeof t.icon==`string`?A.jsx(`img`,{src:t.icon,alt:t.isCenter||t.showLabel?``:t.name,width:t.iconWidth,height:t.iconHeight}):t.icon,t.showLabel&&A.jsx(cm,{$fontSize:12,$onLight:!0,children:t.name})]},`${e}-${t.id||t.name}`)))})})]})},rh=o(c.section).attrs(({$variants:e})=>({variants:e}))`
   width: 100%;
   padding: var(--spacing-3xl) 0;
   background: transparent;
   overflow: hidden;
   position: relative;
-`,rh=o.div`
+`,ih=o.div`
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr);
   gap: var(--spacing-3xl);
@@ -2418,12 +2418,12 @@ A Software Engineer focused on building modern web applications and AI-powered S
     grid-template-columns: minmax(0, 1fr);
     gap: var(--spacing-2xl);
   }
-`,ih=o.div`
+`,ah=o.div`
   display: flex;
   flex-direction: column;
   gap: var(--spacing-lg);
   min-width: 0;
-`,ah=o.span`
+`,oh=o.span`
   display: inline-flex;
   align-items: center;
   gap: var(--spacing-sm);
@@ -2442,15 +2442,15 @@ A Software Engineer focused on building modern web applications and AI-powered S
     height: 0.75rem;
     flex-shrink: 0;
   }
-`,oh=o.h2`
+`,sh=o.h2`
   font-size: clamp(2rem, 4vw, 3.2rem);
   font-weight: 800;
   line-height: 1.1;
   color: var(--color-text-primary);
   margin: 0;
-`,sh=o.span`
-  display: inline-block;
 `,ch=o.span`
+  display: inline-block;
+`,lh=o.span`
   display: inline-block;
   position: relative;
   padding-block-end: 0.15em;
@@ -2464,18 +2464,18 @@ A Software Engineer focused on building modern web applications and AI-powered S
   background-clip: text;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
-  ${U}
+  ${W}
 
   @media (max-width: ${({theme:e})=>e.breakpoint.lg}) {
     display: block;
   }
-`,lh=o.p`
+`,uh=o.p`
   font-size: clamp(1rem, 1.4vw, 1.2rem);
   color: var(--color-text-secondary);
   line-height: 1.6;
   max-width: min(500px, 100%);
   margin: 0;
-`,uh=o.div`
+`,dh=o.div`
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: var(--spacing-md);
@@ -2485,7 +2485,7 @@ A Software Engineer focused on building modern web applications and AI-powered S
     grid-template-columns: 1fr;
     gap: 0;
   }
-`,dh=o(q).attrs(({$variants:e})=>({variants:e,$glass:!0,$hoverable:!0,as:c.div}))`
+`,eg=o(J).attrs(({$variants:e})=>({variants:e,$glass:!0,$hoverable:!0,as:c.div}))`
   align-items: center;
   min-width: 0;
 
@@ -2504,7 +2504,7 @@ A Software Engineer focused on building modern web applications and AI-powered S
       border-bottom: none;
     }
   }
-`,eg=o.div`
+`,tg=o.div`
   width: 24px;
   height: 24px;
   display: flex;
@@ -2518,18 +2518,18 @@ A Software Engineer focused on building modern web applications and AI-powered S
     width: 24px;
     height: 24px;
   }
-`,tg=o.div`
+`,ng=o.div`
   display: flex;
   flex-direction: column;
   gap: 2px;
-`,ng=o.span`
+`,rg=o.span`
   font-size: 0.9rem;
   font-weight: 700;
   color: var(--color-text-primary);
-`,rg=o.span`
+`,ig=o.span`
   font-size: 0.75rem;
   color: var(--color-text-secondary);
-`,ig=o.div`
+`,ag=o.div`
   display: flex;
   align-items: center;
   justify-content: center;
@@ -2540,7 +2540,7 @@ A Software Engineer focused on building modern web applications and AI-powered S
     min-height: auto;
     order: 2;
   }
-`,ag=[{id:`react`,name:`React`,icon:`/Software_Engineer_Portfolio/assets/react_wordmark_light-BoUAt6oJ.svg`,iconWidth:600,iconHeight:180},{id:`typescript`,name:`TypeScript`,icon:`data:image/webp;base64,UklGRsYFAABXRUJQVlA4ILoFAAAwIgCdASqgAKAAPmEwlUekIyIhJJW4SIAMCWVu4XVJ3HkvVdtHhgOyvIP6gOWZ/VX3AfsP6gP2e9Cv9IPcB/hPUA/YXrAP0z9gD+Af3f//+t37FP7jfsh7VX//zR38IPAn+49EB6IPifzfkB/a/BPaw/yO8Ecf/a3jK+pfmh/63jYe9vYA/O/n3Z4/or/rf4v4Df1V/4/YL9Gn9mRQCJCaTvIdMEeRITSd5DpgjyJCXNSwOzt0nX9K963OKMQfxB4hJHXfeR1FR5vNJzoHB/pJBiPbT6BuYHQ3/glfcZzCfXLlhmMICWI796fEI/m1GA1sJQtB63I2aFZuqlkYeMbqR7WkJFQwippRNJ3kOmCPIkJpO8h0wR5EcgAA/v+/QAAxSICv/et6E5C3G/H3CoZ3ZCadNQ3qm+36an+8NHvySJPqf53DTeTryuT1aHK13+qlKeOSfHXmUpd9LQU1V6YlF9nx9HiF1pTPBTUj7FyR0WBs807PixgBj5sB5B14/U5sLzwPOwQST8hKdXLR+Lt35tO1lFCz/EvvGlP2V+MJOQRhB1HhsodIJqTPiRAFjQHud2K3Vsbu6HqnpAXp4dhzWe4p8R5IQiFsfR/eXZ5o2EyuJi5cLcW6D5Oz5ACLw15Y1FKoa1blmPtCPYwI/zrGi8sUoMNKerAxAa1uhao7iPAGT0+HuplegilmEMxM7WrzZYYYZMfGpzdHl3siUc81Odz/maAzbTNOhdyY58Mjjs+hxCjnC7s5AMn1V5Gd8U0Fr6mKOf/DiJ3qe2N8Tw5WP8OrTGOaYk4uTUbdzpKbv/UqrY28tJztlDSh/W1KelfPrLTmbeXhP+Mxylhs+wJRMyfSJ0S3fDdpcN/tHYwBv6+kl25uTRu2O7yjNYQoqS4usWLcqNpypnITIxKZ6PXvMgGy92i18gpjotRqOQJaiq/SsoAHy57A4gsRM7QOcuQDCwHCp0UzdCoNnDujmmM7Vm83FQ5yyjMeO43se1hq016DnWKt2dX8WzDW77iaz3EGYnwCsH+MFZk2BNwfQTuQrqbleLa45zvsohpk1wNMc/reeVZj0K6giAlpSD1Hn7/F4ZzKSYf9YXjhnH1vyDYrheClenfDPNV/OfYdta18rkFw/Fc/hr/8stXC3iXVtGO7kFWlWjyBCsp5tm1o8l2nUzGruz/+O36B6NE/badTQ1Utq4MYsRyJbsZqHhQYU+Uf+u17LbixzPbvCbAP8VEc8sQCnddtpj9GYrd18FKenrDCMwGDbFPwND9PO9C39U4/Zn0m/dsTF9q0uSwDZ1/Psv0PXmVgJ5O9PNAbrH9zBOxsARGqMMZrv9rZz2nOu1AzPc9X57PN0exohQY3Tlr/WOmZN05eAvtkDUuCi/4ZLZe6d5/kMh0BeEyiP7H+kvPqPf0m/3ocwOXsqqO34uimRxihcMKD/yJ+HVx0pIbA/fLgBR/Ei4FufmeA9lv5vDih4+5wu+LZIAJyd/zC3bXrrkp/ogUx12aVsEU7JU+yO9f5Oao8OodV+3wsKDFFlpdKO6/WLRtYoo731ofvFUCk/Do3j/sFm6Q/fa6taYHRq+prY1HfKoYSt7X4S1fN5JBSmEfdV37SwtY3bp6vBbeltqAHGhctSLV/QxGjd/9LSsvYoPkhX5r8gWVx7gUA3s6zL/7kGwETASTku5OrP4AJrLgX8zuXdsFaA4XmEPsJGTfRrs0S2Y5LRmXI0PK2CMfRtggtJ6EZOC6V4wXIHNFjtDbMhGShNikxXwpAuR/wsOPzzCgXUfJIR9/gj/v3aFt1Bz8qIMWPxKSI3r8AxDDjE4A1orHJZq24wQIPWcd6t9HXdL1a5iyZK0Dik40u1ATwHDkq/2EBfJyI0q6pdzW2e/bcTI7cS99s8VoNhXb0MGtZsVc3V0Y2Emzh7JHManKbsrvYWS+rkyQqC+VjsCmtrErG8gAAAAAAAA==`,iconWidth:160,iconHeight:160},{id:`redux`,name:`Redux`,icon:`data:image/svg+xml,%3c?xml%20version='1.0'%20encoding='utf-8'?%3e%3c!--Uploaded%20to:%20SVG%20Repo,%20www.svgrepo.com,%20Generator:%20SVG%20Repo%20Mixer%20Tools--%3e%3csvg%20width='800px'%20height='800px'%20viewBox='0%20-6%20256%20256'%20xmlns='http://www.w3.org/2000/svg'%20preserveAspectRatio='xMidYMid'%3e%3cpath%20d='M177.381%20169.733c9.447-.978%2016.614-9.122%2016.288-18.896-.325-9.773-8.47-17.592-18.243-17.592h-.651c-10.1.326-17.918%208.796-17.592%2018.895.326%204.887%202.28%209.122%205.212%2012.054-11.076%2021.828-28.016%2037.791-53.426%2051.148-17.266%209.122-35.183%2012.38-53.1%2010.1-14.66-1.955-26.062-8.47-33.23-19.222-10.424-15.963-11.401-33.23-2.605-50.496%206.19-12.38%2015.962-21.502%2022.152-26.063-1.303-4.235-3.258-11.402-4.235-16.614-47.237%2034.207-42.35%2080.468-28.016%20102.295%2010.75%2016.29%2032.577%2026.389%2056.684%2026.389%206.515%200%2013.03-.652%2019.546-2.28%2041.699-8.145%2073.299-32.905%2091.216-69.718zm57.336-40.397c-24.759-28.995-61.245-44.958-102.944-44.958h-5.212c-2.932-5.864-9.122-9.774-15.963-9.774h-.652C99.848%2074.93%2092.03%2083.4%2092.355%2093.5c.326%209.773%208.47%2017.592%2018.243%2017.592h.651c7.167-.326%2013.357-4.887%2015.963-11.077h5.864c24.759%200%2048.214%207.167%2069.39%2021.176%2016.288%2010.751%2028.016%2024.76%2034.531%2041.7%205.538%2013.683%205.212%2027.04-.652%2038.443-9.121%2017.266-24.432%2026.714-44.63%2026.714-13.031%200-25.41-3.91-31.926-6.842-3.583%203.258-10.099%208.47-14.66%2011.729%2014.009%206.515%2028.343%2010.099%2042.025%2010.099%2031.274%200%2054.404-17.267%2063.2-34.533%209.447-18.896%208.795-51.474-15.637-79.165zM69.225%20175.27c.326%209.774%208.47%2017.592%2018.243%2017.592h.652c10.099-.325%2017.917-8.796%2017.591-18.895-.325-9.774-8.47-17.592-18.243-17.592h-.651c-.652%200-1.63%200-2.28.325-13.357-22.153-18.895-46.26-16.94-72.323%201.302-19.547%207.818-36.488%2019.22-50.497%209.447-12.054%2027.69-17.918%2040.07-18.243%2034.531-.652%2049.19%2042.351%2050.168%2059.618%204.235.977%2011.402%203.258%2016.289%204.887C189.434%2027.366%20156.857%200%20125.584%200c-29.32%200-56.359%2021.176-67.11%2052.451-14.985%2041.7-5.212%2081.771%2013.031%20113.372-1.628%202.28-2.606%205.864-2.28%209.448z'%20fill='%23764ABC'/%3e%3c/svg%3e`,iconWidth:800,iconHeight:800,showLabel:!0},{id:`styled`,name:`Styled Components`,icon:`/Software_Engineer_Portfolio/assets/styled_components-C4nijiMQ.webp`,iconWidth:128,iconHeight:128},{id:`supabase`,name:`Supabase`,icon:`/Software_Engineer_Portfolio/assets/supabase_wordmark_light-BslC5xdF.svg`,iconWidth:581,iconHeight:113},{id:`react-query`,name:`React Query`,icon:`data:image/webp;base64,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`,iconWidth:160,iconHeight:102},{id:`vercel`,name:`Vercel`,icon:`data:image/webp;base64,UklGRkIFAABXRUJQVlA4IDYFAAAwHQCdASqgAFkAPmEuk0ckIqGhJFQKwIAMCWkAFeUdgf+T8LfA95G9g9Aj59Povyg/Kr4r/wHgDtU/4P8suCvAB9RP91/WuQDvN/1L/g8ZhH36qX8b/2v8/+Wntc+jf+n/iPgF/ln9c/6X909qr1r/sr7Hn7FFB6JD0SHcwZqoWPbFkKFl1iF82dstrJGd7FnIQyoXsABbBADYK+XxpIjl4eKsGdffnGzWy1PRn35FAxsDW+UkKtMFKkmNm/+1hbIYQ04Bt/yv8MLrBJetXoUzib+zq2VkQQMOMP21+nozHqPkmzwMM6WTYiyhr1N3qbvSgAD+/PQACDFOGtQJsKP5t9Lc6PcnvQQRrdeIC0ehgPi7u+0f4UEj/gyr2fK9x/n2egrzUp5JtUW9Ct3nDRMgjvWc5154mJEi53ptNdyyai1piiLElDHhCSOraiHJhfHD/kKyJK10JKdn0QuSV3fdUnpPkR2szJaMw2cJr6QJDhl/Tk9NjObWJvUuzWEHPYJEEt+5eyQeG9TWueUuYR+mnlaS4ZPUIbxPbYsxDJsz6ME0u0zDPMf3FxrXNflHGKCdMvAwahx7coL+EaGn5OrEGevrRcN9wS6pB/kgmUZR6duSWVSV6mv+TNngnFcXHrGyaPc8KkbKYibMay4DAah9rFJUYrCBZmiKL35f34nnXZkvQUUQlsgFd08be3wvkTk1rFIR97tgekUygAds9JWzBmAe6VN9UFujdHUWmmTITRI+J5WsnlxcXD88OL/fEfePN/4Y5FaqMCZo5lnGtr5KGeenEMyrMRshMf3L+icK/WTa3+lmYAyfTTCjDh+tXwTjOyLKKoMaE/6sjSMFvwV7vlbdbGB/YdJadNes6XZxcc/OFQ8cqb9h8waug3rQoeLkeLjHXb7HTjlRPDT/3rNHnCdJSj2s34BOeVf2gLvDMX84ffmQU20xCcxvlf8NUfi56Znvte4NZflCJkX1fTh2qleslZlGb3+NyrqwaB/11kgl+skab+1lWtxRcZ3JUhxFopL+bZyBjsaK9HPdl7Hxqe5nUrk363Qz9mxh18KAUVD+pKP9L0qSMrdZwhFca+q/Ue1nFBiMYIPy+4f78CO4w/hk1XXB7v4WfJLcK5rfS0H0MDnhg+JMPRtFxXT05yQ8C6hvr18sKCCupQf6xEZxOHvgzXrSFkARtDv7iOXIxL0CCzxlS0lTNOska49QLDb+Tge5G2CFJTPtINzQTAGEvLM9Gv4rbMA6AYnFgsTzgIp9ANDZzSOV2darZBq88gXPTkjN9LT8Ba2ILa2WCyX++F4Ob5KZUqiXrjw4CjOvcsPzwJUXI4XgCNRi449X4xhsyAVIDP/J64gOxok8aPIAGO0Hm35asfCYSwlf8yG980U6dfgYx/odbVGtkQMD92tlroedWb/U78qqPxw8S8hiRV2PSX0jA//EfHrT/0uSVJS+O2LITozmiMCKPtGNWY7KiIsPPALNgpq20PMx67J1kWnZWkRqVHacF/oeX5w6LJx2V1PN7CCkDtslKMymS7VpLzCCA6DJvaI2ukTc/1DLbWoCPQK2nMtdKFMr22vrJkL8z+XOtswm67y01GJI+2WGiqLy+E9EoXQZo6tQOFuvfPlk8IUwYgWeivP0TqFNU1zw+IS4UiRxlUTwkaZyw252nn/toBUhxz27qklqOz9eIHRH+T8nCpw+pMhPjLBxEF1iuReoRYA0fvQnJ9PR1jxhCLNKuNkvK31lNPuY7WnvJFL3QF9Q67D/odaSz7jcYwAAAAAAAA==`,iconWidth:160,iconHeight:89}],og=[k.jsx(w,{},`brain`),k.jsx(se,{"aria-hidden":`true`},`stripe`),k.jsx(i,{},`robot`),k.jsx(tt,{"aria-hidden":`true`},`framer`),k.jsx(m,{},`sitemap`)],sg=[k.jsx(ae,{},`bolt`),k.jsx(re,{},`expand`),k.jsx(at,{},`laptop`),k.jsx(it,{},`brush`)],cg={hidden:{opacity:0,y:40},visible:{opacity:1,y:0,transition:{duration:.6,ease:`easeOut`,staggerChildren:.08}}},lg={hidden:{opacity:0,y:20},visible:{opacity:1,y:0,transition:{duration:.5}}},ug=()=>{let{home:e}=j(),t=e.toolsShowcase;return k.jsxs(nh,{initial:`hidden`,whileInView:`visible`,viewport:{once:!0,amount:.2},$variants:cg,children:[k.jsxs(rh,{children:[k.jsx(ig,{children:k.jsx(th,{technologies:ag,centerIcon:cf,centerIconWidth:160,centerIconHeight:97,centerLabel:`Next.js`})}),k.jsxs(ih,{children:[k.jsxs(ah,{children:[k.jsx(E,{}),e.skillsetHeader]}),k.jsxs(oh,{children:[k.jsx(sh,{children:t.titlePlain}),` `,k.jsx(ch,{"data-text":t.titleAccent,children:t.titleAccent})]}),k.jsx(lh,{children:t.description}),k.jsx(uh,{children:t.features.map((e,t)=>k.jsxs(dh,{$variants:lg,transition:{type:`spring`,stiffness:300},children:[k.jsx(eg,{children:sg[t]}),k.jsxs(tg,{children:[k.jsx(ng,{children:e.title}),k.jsx(rg,{children:e.subtitle})]})]},t))})]})]}),k.jsxs(lf,{$variants:lg,children:[k.jsxs(uf,{children:[k.jsxs(df,{children:[k.jsx(le,{}),e.learnNextHeader]}),k.jsx(ep,{children:t.exploreParagraph})]}),k.jsxs(tp,{role:`region`,"aria-label":t.exploreAriaLabel,tabIndex:0,children:[t.exploreItems.map((e,t)=>k.jsxs(np,{initial:{opacity:0,y:10},whileInView:{opacity:1,y:0},viewport:{once:!0},transition:{delay:.1+t*.05},whileHover:{scale:1.02},children:[k.jsxs(rp,{children:[og[t],e.name]}),k.jsx(ip,{children:e.description})]},e.name)),k.jsxs(ap,{initial:{opacity:0,y:10},whileInView:{opacity:1,y:0},viewport:{once:!0},transition:{delay:.1+t.exploreItems.length*.05},children:[k.jsxs(op,{children:[k.jsx(le,{}),t.moreTitle]}),k.jsx(sp,{children:t.moreSubtitle})]})]})]})]})},dg=`/Software_Engineer_Portfolio/profile_image.webp`,e_=`/Software_Engineer_Portfolio/light_theme_profile.webp`,t_=({id:e})=>{let{home:t}=j(),{language:r}=A(),{isDark:i}=on(),a=V[r][2],o=n(),s=F(`(max-width: ${L.breakpoint.md})`),c=F(`(pointer: coarse)`),l=navigator.userAgentData?.mobile??c?t.cvPdfUrl:t.cvUrl,u=s&&a.offsetMobile!=null?a.offsetMobile:a.offset;return k.jsxs(id,{id:e,children:[k.jsxs(ad,{children:[k.jsxs(od,{children:[k.jsxs(uu,{children:[k.jsx(E,{}),t.welcomeLabel]}),k.jsxs(du,{children:[t.contentHeaderPlain,` `,k.jsx(ed,{"data-text":t.contentHeaderAccent,children:t.contentHeaderAccent})]}),k.jsx(td,{children:t.contentHeaderTechStack}),k.jsx(nd,{children:t.headerParagraph}),k.jsxs(rd,{children:[k.jsxs(lu,{to:a.slug,href:`#${a.slug}`,smooth:!o,offset:u,duration:700,children:[t.viewMyWork,k.jsx(C,{})]}),k.jsxs(X,{$variant:`outline`,href:l,target:`_blank`,rel:`noopener noreferrer`,children:[t.viewCV,k.jsx(ee,{})]})]})]}),k.jsxs(sd,{children:[k.jsx(cd,{ref:e=>e?.setAttribute(`fetchpriority`,`high`),src:i?dg:e_,alt:t.portraitAlt,width:640,height:640}),k.jsx(sf,{})]})]}),k.jsx(ug,{})]})},n_=1200,Q=[{title:{English:`🎵 WTM AI Music Generation Website`,Polish:`🎵 WTM AI Music Generation - Strona Generowania Muzyki AI`,Spanish:`🎵 WTM AI Music Generation - Sitio Web de Generación de Música con IA`},description:{English:`<p>WTM is a production-grade SaaS platform for generating and managing AI-generated music, built with Next.js 16, React 19, and TypeScript on managed cloud infrastructure.</p>
+`,og=[{id:`react`,name:`React`,icon:`/Software_Engineer_Portfolio/assets/react_wordmark_light-BoUAt6oJ.svg`,iconWidth:600,iconHeight:180},{id:`typescript`,name:`TypeScript`,icon:`data:image/webp;base64,UklGRsYFAABXRUJQVlA4ILoFAAAwIgCdASqgAKAAPmEwlUekIyIhJJW4SIAMCWVu4XVJ3HkvVdtHhgOyvIP6gOWZ/VX3AfsP6gP2e9Cv9IPcB/hPUA/YXrAP0z9gD+Af3f//+t37FP7jfsh7VX//zR38IPAn+49EB6IPifzfkB/a/BPaw/yO8Ecf/a3jK+pfmh/63jYe9vYA/O/n3Z4/or/rf4v4Df1V/4/YL9Gn9mRQCJCaTvIdMEeRITSd5DpgjyJCXNSwOzt0nX9K963OKMQfxB4hJHXfeR1FR5vNJzoHB/pJBiPbT6BuYHQ3/glfcZzCfXLlhmMICWI796fEI/m1GA1sJQtB63I2aFZuqlkYeMbqR7WkJFQwippRNJ3kOmCPIkJpO8h0wR5EcgAA/v+/QAAxSICv/et6E5C3G/H3CoZ3ZCadNQ3qm+36an+8NHvySJPqf53DTeTryuT1aHK13+qlKeOSfHXmUpd9LQU1V6YlF9nx9HiF1pTPBTUj7FyR0WBs807PixgBj5sB5B14/U5sLzwPOwQST8hKdXLR+Lt35tO1lFCz/EvvGlP2V+MJOQRhB1HhsodIJqTPiRAFjQHud2K3Vsbu6HqnpAXp4dhzWe4p8R5IQiFsfR/eXZ5o2EyuJi5cLcW6D5Oz5ACLw15Y1FKoa1blmPtCPYwI/zrGi8sUoMNKerAxAa1uhao7iPAGT0+HuplegilmEMxM7WrzZYYYZMfGpzdHl3siUc81Odz/maAzbTNOhdyY58Mjjs+hxCjnC7s5AMn1V5Gd8U0Fr6mKOf/DiJ3qe2N8Tw5WP8OrTGOaYk4uTUbdzpKbv/UqrY28tJztlDSh/W1KelfPrLTmbeXhP+Mxylhs+wJRMyfSJ0S3fDdpcN/tHYwBv6+kl25uTRu2O7yjNYQoqS4usWLcqNpypnITIxKZ6PXvMgGy92i18gpjotRqOQJaiq/SsoAHy57A4gsRM7QOcuQDCwHCp0UzdCoNnDujmmM7Vm83FQ5yyjMeO43se1hq016DnWKt2dX8WzDW77iaz3EGYnwCsH+MFZk2BNwfQTuQrqbleLa45zvsohpk1wNMc/reeVZj0K6giAlpSD1Hn7/F4ZzKSYf9YXjhnH1vyDYrheClenfDPNV/OfYdta18rkFw/Fc/hr/8stXC3iXVtGO7kFWlWjyBCsp5tm1o8l2nUzGruz/+O36B6NE/badTQ1Utq4MYsRyJbsZqHhQYU+Uf+u17LbixzPbvCbAP8VEc8sQCnddtpj9GYrd18FKenrDCMwGDbFPwND9PO9C39U4/Zn0m/dsTF9q0uSwDZ1/Psv0PXmVgJ5O9PNAbrH9zBOxsARGqMMZrv9rZz2nOu1AzPc9X57PN0exohQY3Tlr/WOmZN05eAvtkDUuCi/4ZLZe6d5/kMh0BeEyiP7H+kvPqPf0m/3ocwOXsqqO34uimRxihcMKD/yJ+HVx0pIbA/fLgBR/Ei4FufmeA9lv5vDih4+5wu+LZIAJyd/zC3bXrrkp/ogUx12aVsEU7JU+yO9f5Oao8OodV+3wsKDFFlpdKO6/WLRtYoo731ofvFUCk/Do3j/sFm6Q/fa6taYHRq+prY1HfKoYSt7X4S1fN5JBSmEfdV37SwtY3bp6vBbeltqAHGhctSLV/QxGjd/9LSsvYoPkhX5r8gWVx7gUA3s6zL/7kGwETASTku5OrP4AJrLgX8zuXdsFaA4XmEPsJGTfRrs0S2Y5LRmXI0PK2CMfRtggtJ6EZOC6V4wXIHNFjtDbMhGShNikxXwpAuR/wsOPzzCgXUfJIR9/gj/v3aFt1Bz8qIMWPxKSI3r8AxDDjE4A1orHJZq24wQIPWcd6t9HXdL1a5iyZK0Dik40u1ATwHDkq/2EBfJyI0q6pdzW2e/bcTI7cS99s8VoNhXb0MGtZsVc3V0Y2Emzh7JHManKbsrvYWS+rkyQqC+VjsCmtrErG8gAAAAAAAA==`,iconWidth:160,iconHeight:160},{id:`redux`,name:`Redux`,icon:`data:image/svg+xml,%3c?xml%20version='1.0'%20encoding='utf-8'?%3e%3c!--Uploaded%20to:%20SVG%20Repo,%20www.svgrepo.com,%20Generator:%20SVG%20Repo%20Mixer%20Tools--%3e%3csvg%20width='800px'%20height='800px'%20viewBox='0%20-6%20256%20256'%20xmlns='http://www.w3.org/2000/svg'%20preserveAspectRatio='xMidYMid'%3e%3cpath%20d='M177.381%20169.733c9.447-.978%2016.614-9.122%2016.288-18.896-.325-9.773-8.47-17.592-18.243-17.592h-.651c-10.1.326-17.918%208.796-17.592%2018.895.326%204.887%202.28%209.122%205.212%2012.054-11.076%2021.828-28.016%2037.791-53.426%2051.148-17.266%209.122-35.183%2012.38-53.1%2010.1-14.66-1.955-26.062-8.47-33.23-19.222-10.424-15.963-11.401-33.23-2.605-50.496%206.19-12.38%2015.962-21.502%2022.152-26.063-1.303-4.235-3.258-11.402-4.235-16.614-47.237%2034.207-42.35%2080.468-28.016%20102.295%2010.75%2016.29%2032.577%2026.389%2056.684%2026.389%206.515%200%2013.03-.652%2019.546-2.28%2041.699-8.145%2073.299-32.905%2091.216-69.718zm57.336-40.397c-24.759-28.995-61.245-44.958-102.944-44.958h-5.212c-2.932-5.864-9.122-9.774-15.963-9.774h-.652C99.848%2074.93%2092.03%2083.4%2092.355%2093.5c.326%209.773%208.47%2017.592%2018.243%2017.592h.651c7.167-.326%2013.357-4.887%2015.963-11.077h5.864c24.759%200%2048.214%207.167%2069.39%2021.176%2016.288%2010.751%2028.016%2024.76%2034.531%2041.7%205.538%2013.683%205.212%2027.04-.652%2038.443-9.121%2017.266-24.432%2026.714-44.63%2026.714-13.031%200-25.41-3.91-31.926-6.842-3.583%203.258-10.099%208.47-14.66%2011.729%2014.009%206.515%2028.343%2010.099%2042.025%2010.099%2031.274%200%2054.404-17.267%2063.2-34.533%209.447-18.896%208.795-51.474-15.637-79.165zM69.225%20175.27c.326%209.774%208.47%2017.592%2018.243%2017.592h.652c10.099-.325%2017.917-8.796%2017.591-18.895-.325-9.774-8.47-17.592-18.243-17.592h-.651c-.652%200-1.63%200-2.28.325-13.357-22.153-18.895-46.26-16.94-72.323%201.302-19.547%207.818-36.488%2019.22-50.497%209.447-12.054%2027.69-17.918%2040.07-18.243%2034.531-.652%2049.19%2042.351%2050.168%2059.618%204.235.977%2011.402%203.258%2016.289%204.887C189.434%2027.366%20156.857%200%20125.584%200c-29.32%200-56.359%2021.176-67.11%2052.451-14.985%2041.7-5.212%2081.771%2013.031%20113.372-1.628%202.28-2.606%205.864-2.28%209.448z'%20fill='%23764ABC'/%3e%3c/svg%3e`,iconWidth:800,iconHeight:800,showLabel:!0},{id:`styled`,name:`Styled Components`,icon:`/Software_Engineer_Portfolio/assets/styled_components-C4nijiMQ.webp`,iconWidth:128,iconHeight:128},{id:`supabase`,name:`Supabase`,icon:`/Software_Engineer_Portfolio/assets/supabase_wordmark_light-BslC5xdF.svg`,iconWidth:581,iconHeight:113},{id:`react-query`,name:`React Query`,icon:`data:image/webp;base64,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`,iconWidth:160,iconHeight:102},{id:`vercel`,name:`Vercel`,icon:`data:image/webp;base64,UklGRkIFAABXRUJQVlA4IDYFAAAwHQCdASqgAFkAPmEuk0ckIqGhJFQKwIAMCWkAFeUdgf+T8LfA95G9g9Aj59Povyg/Kr4r/wHgDtU/4P8suCvAB9RP91/WuQDvN/1L/g8ZhH36qX8b/2v8/+Wntc+jf+n/iPgF/ln9c/6X909qr1r/sr7Hn7FFB6JD0SHcwZqoWPbFkKFl1iF82dstrJGd7FnIQyoXsABbBADYK+XxpIjl4eKsGdffnGzWy1PRn35FAxsDW+UkKtMFKkmNm/+1hbIYQ04Bt/yv8MLrBJetXoUzib+zq2VkQQMOMP21+nozHqPkmzwMM6WTYiyhr1N3qbvSgAD+/PQACDFOGtQJsKP5t9Lc6PcnvQQRrdeIC0ehgPi7u+0f4UEj/gyr2fK9x/n2egrzUp5JtUW9Ct3nDRMgjvWc5154mJEi53ptNdyyai1piiLElDHhCSOraiHJhfHD/kKyJK10JKdn0QuSV3fdUnpPkR2szJaMw2cJr6QJDhl/Tk9NjObWJvUuzWEHPYJEEt+5eyQeG9TWueUuYR+mnlaS4ZPUIbxPbYsxDJsz6ME0u0zDPMf3FxrXNflHGKCdMvAwahx7coL+EaGn5OrEGevrRcN9wS6pB/kgmUZR6duSWVSV6mv+TNngnFcXHrGyaPc8KkbKYibMay4DAah9rFJUYrCBZmiKL35f34nnXZkvQUUQlsgFd08be3wvkTk1rFIR97tgekUygAds9JWzBmAe6VN9UFujdHUWmmTITRI+J5WsnlxcXD88OL/fEfePN/4Y5FaqMCZo5lnGtr5KGeenEMyrMRshMf3L+icK/WTa3+lmYAyfTTCjDh+tXwTjOyLKKoMaE/6sjSMFvwV7vlbdbGB/YdJadNes6XZxcc/OFQ8cqb9h8waug3rQoeLkeLjHXb7HTjlRPDT/3rNHnCdJSj2s34BOeVf2gLvDMX84ffmQU20xCcxvlf8NUfi56Znvte4NZflCJkX1fTh2qleslZlGb3+NyrqwaB/11kgl+skab+1lWtxRcZ3JUhxFopL+bZyBjsaK9HPdl7Hxqe5nUrk363Qz9mxh18KAUVD+pKP9L0qSMrdZwhFca+q/Ue1nFBiMYIPy+4f78CO4w/hk1XXB7v4WfJLcK5rfS0H0MDnhg+JMPRtFxXT05yQ8C6hvr18sKCCupQf6xEZxOHvgzXrSFkARtDv7iOXIxL0CCzxlS0lTNOska49QLDb+Tge5G2CFJTPtINzQTAGEvLM9Gv4rbMA6AYnFgsTzgIp9ANDZzSOV2darZBq88gXPTkjN9LT8Ba2ILa2WCyX++F4Ob5KZUqiXrjw4CjOvcsPzwJUXI4XgCNRi449X4xhsyAVIDP/J64gOxok8aPIAGO0Hm35asfCYSwlf8yG980U6dfgYx/odbVGtkQMD92tlroedWb/U78qqPxw8S8hiRV2PSX0jA//EfHrT/0uSVJS+O2LITozmiMCKPtGNWY7KiIsPPALNgpq20PMx67J1kWnZWkRqVHacF/oeX5w6LJx2V1PN7CCkDtslKMymS7VpLzCCA6DJvaI2ukTc/1DLbWoCPQK2nMtdKFMr22vrJkL8z+XOtswm67y01GJI+2WGiqLy+E9EoXQZo6tQOFuvfPlk8IUwYgWeivP0TqFNU1zw+IS4UiRxlUTwkaZyw252nn/toBUhxz27qklqOz9eIHRH+T8nCpw+pMhPjLBxEF1iuReoRYA0fvQnJ9PR1jxhCLNKuNkvK31lNPuY7WnvJFL3QF9Q67D/odaSz7jcYwAAAAAAAA==`,iconWidth:160,iconHeight:89}],sg=[A.jsx(T,{},`brain`),A.jsx(se,{"aria-hidden":`true`},`stripe`),A.jsx(i,{},`robot`),A.jsx(tt,{"aria-hidden":`true`},`framer`),A.jsx(h,{},`sitemap`)],cg=[A.jsx(ae,{},`bolt`),A.jsx(re,{},`expand`),A.jsx(at,{},`laptop`),A.jsx(it,{},`brush`)],lg={hidden:{opacity:0,y:40},visible:{opacity:1,y:0,transition:{duration:.6,ease:`easeOut`,staggerChildren:.08}}},ug={hidden:{opacity:0,y:20},visible:{opacity:1,y:0,transition:{duration:.5}}},dg=()=>{let{home:e}=M(),t=e.toolsShowcase;return A.jsxs(rh,{initial:`hidden`,whileInView:`visible`,viewport:{once:!0,amount:.2},$variants:lg,children:[A.jsxs(ih,{children:[A.jsx(ag,{children:A.jsx(nh,{technologies:og,centerIcon:lf,centerIconWidth:160,centerIconHeight:97,centerLabel:`Next.js`})}),A.jsxs(ah,{children:[A.jsxs(oh,{children:[A.jsx(D,{}),e.skillsetHeader]}),A.jsxs(sh,{children:[A.jsx(ch,{children:t.titlePlain}),` `,A.jsx(lh,{"data-text":t.titleAccent,children:t.titleAccent})]}),A.jsx(uh,{children:t.description}),A.jsx(dh,{children:t.features.map((e,t)=>A.jsxs(eg,{$variants:ug,transition:{type:`spring`,stiffness:300},children:[A.jsx(tg,{children:cg[t]}),A.jsxs(ng,{children:[A.jsx(rg,{children:e.title}),A.jsx(ig,{children:e.subtitle})]})]},t))})]})]}),A.jsxs(uf,{$variants:ug,children:[A.jsxs(df,{children:[A.jsxs(ep,{children:[A.jsx(le,{}),e.learnNextHeader]}),A.jsx(tp,{children:t.exploreParagraph})]}),A.jsxs(np,{role:`region`,"aria-label":t.exploreAriaLabel,tabIndex:0,children:[t.exploreItems.map((e,t)=>A.jsxs(rp,{initial:{opacity:0,y:10},whileInView:{opacity:1,y:0},viewport:{once:!0},transition:{delay:.1+t*.05},whileHover:{scale:1.02},children:[A.jsxs(ip,{children:[sg[t],e.name]}),A.jsx(ap,{children:e.description})]},e.name)),A.jsxs(op,{initial:{opacity:0,y:10},whileInView:{opacity:1,y:0},viewport:{once:!0},transition:{delay:.1+t.exploreItems.length*.05},children:[A.jsxs(sp,{children:[A.jsx(le,{}),t.moreTitle]}),A.jsx(cp,{children:t.moreSubtitle})]})]})]})]})},e_=`/Software_Engineer_Portfolio/profile_image.webp`,t_=`/Software_Engineer_Portfolio/light_theme_profile.webp`,n_=({id:e})=>{let{home:t}=M(),{language:r}=j(),{isDark:i}=on(),a=H[r][2],o=n(),s=I(`(max-width: ${R.breakpoint.md})`),c=I(`(pointer: coarse)`),l=navigator.userAgentData?.mobile??c?t.cvPdfUrl:t.cvUrl,u=s&&a.offsetMobile!=null?a.offsetMobile:a.offset;return A.jsxs(ad,{id:e,children:[A.jsxs(od,{children:[A.jsxs(sd,{children:[A.jsxs(uu,{children:[A.jsx(D,{}),t.welcomeLabel]}),A.jsxs(du,{children:[t.contentHeaderPlain,` `,A.jsx(ed,{"data-text":t.contentHeaderAccent,children:t.contentHeaderAccent})]}),A.jsx(td,{children:t.contentHeaderTechStack}),A.jsx(nd,{children:t.headerParagraph}),A.jsxs(rd,{children:[A.jsxs(lu,{to:a.slug,href:`#${a.slug}`,smooth:!o,offset:u,duration:700,children:[t.viewMyWork,A.jsx(w,{})]}),A.jsxs(Z,{$variant:`outline`,href:l,target:`_blank`,rel:`noopener noreferrer`,children:[t.viewCV,A.jsx(te,{})]})]})]}),A.jsxs(cd,{children:[A.jsx(ld,{ref:e=>e?.setAttribute(`fetchpriority`,`high`),src:i?e_:t_,alt:t.portraitAlt,width:640,height:640}),A.jsx(cf,{})]})]}),A.jsx(dg,{})]})},r_=1200,Q=[{title:{English:`🎵 WTM AI Music Generation Website`,Polish:`🎵 WTM AI Music Generation - Strona Generowania Muzyki AI`,Spanish:`🎵 WTM AI Music Generation - Sitio Web de Generación de Música con IA`},description:{English:`<p>WTM is a production-grade SaaS platform for generating and managing AI-generated music, built with Next.js 16, React 19, and TypeScript on managed cloud infrastructure.</p>
               <p>Users queue generation jobs, monitor progress in real time, and manage their track library through a full-stack architecture designed for production workloads.</p>
               <ul>
                 <li><strong>Async generation pipeline</strong> — BullMQ + Redis workers for long-running AI jobs</li>
@@ -2702,7 +2702,7 @@ A Software Engineer focused on building modern web applications and AI-powered S
                   <li><strong>Estado</strong> — carrito en Redux Toolkit con totales derivados y precio prioritario</li>
                   <li><strong>Interfaz</strong> — estilos utility de Tailwind CSS, responsiva en distintas pantallas</li>
                   <li><strong>Herramientas</strong> — build con Vite, desplegada en GitHub Pages</li>
-                </ul>`},imageURL:`/Software_Engineer_Portfolio/assets/fast_pizza_project--jCPUWBc.webp`,modalImageURL:`/Software_Engineer_Portfolio/assets/fast_pizza_co_modal-CBLbTRXB.webp`,modalImageWidth:573,modalImageHeight:847,technologies:[`React`,`Redux Toolkit`,`React Router`,`Tailwind CSS`],GitHubPagesURLTag:{English:`Go to the Website`,Polish:`Przejdź do Strony`,Spanish:`Ir al Sitio Web`},GitHubRepoURLTag:{English:`Go to the GitHub Repository`,Polish:`Przejdź do Repozytorium GitHub`,Spanish:`Ir al Repositorio de GitHub`},GitHubPagesURL:`https://boostertech.github.io/Fast-Pizza-Co/`,GitHubRepoURL:`https://github.com/BoosterTech/Fast-Pizza-Co.git`}],r_=h`
+                </ul>`},imageURL:`/Software_Engineer_Portfolio/assets/fast_pizza_project--jCPUWBc.webp`,modalImageURL:`/Software_Engineer_Portfolio/assets/fast_pizza_co_modal-CBLbTRXB.webp`,modalImageWidth:573,modalImageHeight:847,technologies:[`React`,`Redux Toolkit`,`React Router`,`Tailwind CSS`],GitHubPagesURLTag:{English:`Go to the Website`,Polish:`Przejdź do Strony`,Spanish:`Ir al Sitio Web`},GitHubRepoURLTag:{English:`Go to the GitHub Repository`,Polish:`Przejdź do Repozytorium GitHub`,Spanish:`Ir al Repositorio de GitHub`},GitHubPagesURL:`https://boostertech.github.io/Fast-Pizza-Co/`,GitHubRepoURL:`https://github.com/BoosterTech/Fast-Pizza-Co.git`}],i_=g`
   0% {
     box-shadow: 0 0 0 0 rgba(var(--color-primary-rgb), 0.45);
   }
@@ -2712,7 +2712,7 @@ A Software Engineer focused on building modern web applications and AI-powered S
   100% {
     box-shadow: 0 0 0 0 rgba(var(--color-primary-rgb), 0);
   }
-`,i_=h`
+`,a_=g`
   0% {
     transform: translateX(-120%);
   }
@@ -2720,7 +2720,7 @@ A Software Engineer focused on building modern web applications and AI-powered S
   100% {
     transform: translateX(280%);
   }
-`,a_=o(c.div)`
+`,o_=o(c.div)`
   position: relative;
   display: inline-flex;
   align-items: center;
@@ -2746,7 +2746,7 @@ A Software Engineer focused on building modern web applications and AI-powered S
     height: 7px;
     border-radius: 50%;
     background: var(--color-primary);
-    animation: ${r_} 2.2s ease-out infinite;
+    animation: ${i_} 2.2s ease-out infinite;
   }
 
   &::after {
@@ -2762,14 +2762,14 @@ A Software Engineer focused on building modern web applications and AI-powered S
       rgba(var(--color-primary-rgb), 0.18),
       transparent
     );
-    animation: ${i_} 3s ease-in-out infinite;
+    animation: ${a_} 3s ease-in-out infinite;
   }
 
-  ${({$inline:e})=>e?d`
+  ${({$inline:e})=>e?f`
           display: flex;
           width: fit-content;
           margin: 0 auto;
-        `:d`
+        `:f`
           position: absolute;
           bottom: var(--spacing-md);
           left: 50%;
@@ -2787,7 +2787,7 @@ A Software Engineer focused on building modern web applications and AI-powered S
       display: none;
     }
   }
-`,o_=o(c.div)`
+`,s_=o(c.div)`
   position: relative;
   flex: 0 0 var(--card-width);
   aspect-ratio: 16 / 10;
@@ -2805,11 +2805,11 @@ A Software Engineer focused on building modern web applications and AI-powered S
     border-color 0.45s ease,
     box-shadow 0.45s ease;
 
-  ${({$isActive:e,$position:t})=>e?d`
+  ${({$isActive:e,$position:t})=>e?f`
           z-index: var(--z-raised);
           border-color: var(--color-primary);
           box-shadow: 0 8px 24px rgba(var(--color-primary-rgb), 0.18);
-        `:d`
+        `:f`
           transform: perspective(1200px)
             ${t===`left`?`rotateY(-14deg)`:t===`right`?`rotateY(14deg)`:`scale(0.92)`}
             scale(0.88);
@@ -2821,14 +2821,14 @@ A Software Engineer focused on building modern web applications and AI-powered S
   @media (max-width: ${({theme:e})=>e.breakpoint.md}) {
     aspect-ratio: 16 / 9;
   }
-`,s_=o.img`
+`,c_=o.img`
   width: 100%;
   height: 100%;
   object-fit: contain;
   object-position: top center;
   display: block;
   pointer-events: none;
-`,c_=o(c.div)`
+`,l_=o(c.div)`
   position: absolute;
   bottom: 0;
   left: 0;
@@ -2840,7 +2840,7 @@ A Software Engineer focused on building modern web applications and AI-powered S
   @media (max-width: ${({theme:e})=>e.breakpoint.md}) {
     display: none;
   }
-`,l_=o.div`
+`,u_=o.div`
   position: relative;
   z-index: var(--z-content);
   display: flex;
@@ -2855,12 +2855,12 @@ A Software Engineer focused on building modern web applications and AI-powered S
   @media (max-width: ${({theme:e})=>e.breakpoint.lg}) {
     padding-bottom: var(--spacing-xs);
   }
-`,u_=o.div`
+`,d_=o.div`
   display: flex;
   align-items: center;
   gap: var(--spacing-md);
   min-width: 0;
-`,d_=o.div`
+`,e1=o.div`
   position: relative;
   z-index: var(--z-content);
   display: flex;
@@ -2872,7 +2872,7 @@ A Software Engineer focused on building modern web applications and AI-powered S
   @media (max-width: ${({theme:e})=>e.breakpoint.md}) {
     display: none;
   }
-`,e1=o(X)`
+`,t1=o(Z)`
   min-height: 0;
   height: clamp(22px, 4.5cqw, 34px);
   padding: clamp(0px, 0.5cqw, var(--spacing-xs))
@@ -2880,7 +2880,7 @@ A Software Engineer focused on building modern web applications and AI-powered S
   font-size: clamp(0.65rem, 1.8cqw, 0.85rem);
   transition: all 0.3s ease;
 
-  ${({$secondary:e})=>e?d`
+  ${({$secondary:e})=>e?f`
           color: var(--color-text-primary);
           background: transparent;
           border: 1px solid rgba(var(--color-text-primary-rgb), 0.35);
@@ -2889,7 +2889,7 @@ A Software Engineer focused on building modern web applications and AI-powered S
             background: rgba(var(--color-text-primary-rgb), 0.1);
             border-color: var(--color-text-primary);
           }
-        `:d`
+        `:f`
           color: var(--color-on-primary);
           background: var(--color-primary);
           border: 1px solid var(--color-primary);
@@ -2905,7 +2905,7 @@ A Software Engineer focused on building modern web applications and AI-powered S
     width: clamp(11px, 2cqw, 14px);
     height: clamp(11px, 2cqw, 14px);
   }
-`,t1=o.button`
+`,n1=o.button`
   position: absolute;
   top: var(--spacing-sm);
   right: var(--spacing-sm);
@@ -2939,7 +2939,7 @@ A Software Engineer focused on building modern web applications and AI-powered S
     width: 14px;
     height: 14px;
   }
-`,n1=({project:e,isActive:t,position:n,onClick:r,onExpand:i})=>{let{language:a}=A(),{projects:o}=j(),s=()=>{let t=e.modalImageURL||e.imageURL;t&&(new Image().src=t)};return k.jsxs(o_,{$isActive:t,$position:n,role:`group`,"aria-roledescription":`slide`,"aria-label":e.title[a],tabIndex:-1,onClick:t?e=>i(e.currentTarget):r,onMouseEnter:s,children:[k.jsx(s_,{src:e.imageURL,alt:o.screenshotAlt.replace(`{title}`,e.title[a]),width:n_,height:675,loading:`lazy`}),t&&e.variant!==`comingSoon`&&k.jsx(t1,{onFocus:s,onClick:e=>{e.stopPropagation(),i(e.currentTarget)},"aria-label":o.expandLabel.replace(`{title}`,e.title[a]),children:k.jsx(re,{})}),e.variant!==`comingSoon`&&k.jsx(c_,{initial:!1,animate:{y:t?0:`100%`},transition:{duration:.35,ease:[.4,0,.2,1]},children:k.jsx(l_,{children:k.jsx(u_,{children:k.jsxs(d_,{children:[t&&e.GitHubPagesURL&&k.jsxs(e1,{href:e.GitHubPagesURL,target:`_blank`,rel:`noopener noreferrer`,onClick:e=>e.stopPropagation(),children:[k.jsx(ne,{}),e.GitHubPagesURLTag?.[a]||o.liveDemoLabel]}),t&&e.GitHubRepoURL&&k.jsxs(e1,{$secondary:!0,href:e.GitHubRepoURL,target:`_blank`,rel:`noopener noreferrer`,onClick:e=>e.stopPropagation(),children:[k.jsx(rt,{}),e.GitHubRepoURLTag?.[a]||o.repoLabel]})]})})})}),e.variant===`comingSoon`&&k.jsx(a_,{children:o.comingSoonLabel})]})},r1=o.section`
+`,r1=({project:e,isActive:t,position:n,onClick:r,onExpand:i})=>{let{language:a}=j(),{projects:o}=M(),s=()=>{let t=e.modalImageURL||e.imageURL;t&&(new Image().src=t)};return A.jsxs(s_,{$isActive:t,$position:n,role:`group`,"aria-roledescription":`slide`,"aria-label":e.title[a],tabIndex:-1,onClick:t?e=>i(e.currentTarget):r,onMouseEnter:s,children:[A.jsx(c_,{src:e.imageURL,alt:o.screenshotAlt.replace(`{title}`,e.title[a]),width:r_,height:675,loading:`lazy`}),t&&e.variant!==`comingSoon`&&A.jsx(n1,{onFocus:s,onClick:e=>{e.stopPropagation(),i(e.currentTarget)},"aria-label":o.expandLabel.replace(`{title}`,e.title[a]),children:A.jsx(re,{})}),e.variant!==`comingSoon`&&A.jsx(l_,{initial:!1,animate:{y:t?0:`100%`},transition:{duration:.35,ease:[.4,0,.2,1]},children:A.jsx(u_,{children:A.jsx(d_,{children:A.jsxs(e1,{children:[t&&e.GitHubPagesURL&&A.jsxs(t1,{href:e.GitHubPagesURL,target:`_blank`,rel:`noopener noreferrer`,onClick:e=>e.stopPropagation(),children:[A.jsx(ne,{}),e.GitHubPagesURLTag?.[a]||o.liveDemoLabel]}),t&&e.GitHubRepoURL&&A.jsxs(t1,{$secondary:!0,href:e.GitHubRepoURL,target:`_blank`,rel:`noopener noreferrer`,onClick:e=>e.stopPropagation(),children:[A.jsx(rt,{}),e.GitHubRepoURLTag?.[a]||o.repoLabel]})]})})})}),e.variant===`comingSoon`&&A.jsx(o_,{children:o.comingSoonLabel})]})},i1=o.section`
   padding: var(--spacing-3xl) 0;
   margin: var(--spacing-md) 0;
   border-radius: var(--radius-xl);
@@ -2950,19 +2950,19 @@ A Software Engineer focused on building modern web applications and AI-powered S
     margin: var(--spacing-2xl) 0;
     padding: 10px var(--spacing-lg) var(--spacing-2xl) var(--spacing-lg);
   }
-`,i1=o.div`
+`,a1=o.div`
   display: flex;
   flex-direction: column;
   align-items: center;
   gap: var(--spacing-xs);
   margin-bottom: var(--spacing-xl);
-  animation: ${W} 0.8s ease-out;
+  animation: ${G} 0.8s ease-out;
 
   @media (max-width: ${({theme:e})=>e.breakpoint.xl}) {
     gap: var(--spacing-xs);
     margin-bottom: var(--spacing-lg);
   }
-`,a1=o.h2`
+`,o1=o.h2`
   font-size: clamp(2.5rem, 6vw, 4rem);
   font-weight: 800;
   margin: 0;
@@ -2985,8 +2985,8 @@ A Software Engineer focused on building modern web applications and AI-powered S
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-size: 200% 200%;
+  ${W}
   ${U}
-  ${H}
 
   @media (max-width: ${({theme:e})=>e.breakpoint.xl}) {
     padding-left: 13px;
@@ -2996,7 +2996,7 @@ A Software Engineer focused on building modern web applications and AI-powered S
     /* Same ȷ compensation, smaller optical offset at mobile size. */
     transform: ${({$lang:e})=>e===`English`?`translateX(0px)`:e===`Polish`?`translateX(1px)`:`none`};
   }
-`,o1=o(c.div)`
+`,s1=o(c.div)`
   width: 100%;
   touch-action: pan-y;
   will-change: transform;
@@ -3019,7 +3019,7 @@ A Software Engineer focused on building modern web applications and AI-powered S
     -webkit-mask-image: none;
     mask-image: none;
   }
-`,s1=o.div`
+`,c1=o.div`
   position: relative;
   width: 100%;
   max-width: 1200px;
@@ -3027,7 +3027,7 @@ A Software Engineer focused on building modern web applications and AI-powered S
   overflow: hidden;
   /* border-radius: var(--radius-xl); */
   /* border-right: 1px solid var(--color-white); */
-`,c1=o.img`
+`,l1=o.img`
   width: 70px;
   height: 70px;
   margin-bottom: calc(-4 * var(--spacing-sm));
@@ -3050,7 +3050,7 @@ A Software Engineer focused on building modern web applications and AI-powered S
   @media (prefers-reduced-motion: reduce) {
     animation: none;
   }
-`,l1=o.div`
+`,u1=o.div`
   --card-width: 70%;
   --card-gap: 2%;
 
@@ -3071,7 +3071,7 @@ A Software Engineer focused on building modern web applications and AI-powered S
     --card-width: 80%;
     --card-gap: 3%;
   }
-`,u1=o.button`
+`,d1=o.button`
   position: absolute;
   top: 50%;
   ${({$left:e})=>e?`left: var(--spacing-md)`:`right: var(--spacing-md)`};
@@ -3104,12 +3104,12 @@ A Software Engineer focused on building modern web applications and AI-powered S
   @media (max-width: ${({theme:e})=>e.breakpoint.md}) {
     display: none;
   }
-`,d1=o.div`
+`,e0=o.div`
   display: flex;
   justify-content: center;
   gap: var(--spacing-sm);
   margin-top: var(--spacing-xl);
-`,e0=o.button`
+`,t0=o.button`
   width: 24px;
   height: 24px;
   border-radius: 50%;
@@ -3123,7 +3123,7 @@ A Software Engineer focused on building modern web applications and AI-powered S
   &:hover {
     background: ${({$active:e})=>e?`var(--color-primary)`:`var(--color-secondary)`};
   }
-`,t0=`modulepreload`,n0=function(e){return`/Software_Engineer_Portfolio/`+e},r0={},$={},i0=function(e){return e.pathname.endsWith(`.css`)},a0=function(e,t,n){if(t in e)return e[t];let r=n();if(!r){e[t]=void 0;return}let i=r.then(()=>{e[t]=void 0},n=>{throw delete e[t],n});return e[t]=i,i},o0=function(e,t,n){let r=Promise.resolve();if(t&&t.length>0){let e,i=document.querySelector(`meta[property=csp-nonce]`),a=i?.nonce||i?.getAttribute(`nonce`);r=function(e){return Promise.all(e.map(e=>Promise.resolve(e).then(e=>({status:`fulfilled`,value:e}),e=>({status:`rejected`,reason:e}))))}(t.map(t=>{var r;t=n0(t,n);let i=(r=t,import.meta.resolve?new URL(import.meta.resolve(r)):new URL(r,import.meta.url)),o=i0(i);return a0(r0,i.href,()=>{if(e===void 0){e={all:new Set,styles:new Set};let t=document.getElementsByTagName(`link`);for(let n=t.length-1;n>=0;n--){let r=t[n];e.all.add(r.href),r.rel===`stylesheet`&&e.styles.add(r.href)}}let t=o?e.styles:e.all,n=o?$[i.href]:void 0;if(!n&&t.has(i.href))return;let r=document.createElement(`link`);if(r.rel=o?`stylesheet`:t0,o||(r.as=`script`),r.crossOrigin=``,r.href=i.href,a&&r.setAttribute(`nonce`,a),n&&delete $[i.href],n?.isConnected?n.replaceWith(r):document.head.appendChild(r),o)return new Promise((e,t)=>{let n=a=>{r.removeEventListener(`load`,n),r.removeEventListener(`error`,n),a.type===`error`?($[i.href]=r,t(Error(`Unable to preload CSS for ${i}`))):e(a)};r.addEventListener(`load`,n),r.addEventListener(`error`,n)})})}).filter(e=>e!==void 0))}function i(e){let t=new Event(`vite:preloadError`,{cancelable:!0});if(t.payload=e,window.dispatchEvent(t),!t.defaultPrevented)throw e}return r.then(t=>{for(let e of t||[])e.status===`rejected`&&i(e.reason);return e().catch(i)})},s0=D.lazy(()=>o0(()=>import(`./ProjectModal-C4KbfV9r.js`),__vite__mapDeps([0,1,2]))),c0=({id:e})=>{let{projects:t}=j(),{language:n}=A(),[r,i]=D.useState(1),[a,o]=D.useState(null),s=a===null?null:Q[a],c=D.useRef(!1),l=D.useRef(null),u=D.useRef(null);D.useEffect(()=>{if(navigator.connection?.saveData)return;let e=u.current;if(!e||typeof IntersectionObserver>`u`)return;let t=()=>{o0(()=>import(`./ProjectModal-C4KbfV9r.js`),__vite__mapDeps([0,1,2])),Q.forEach(e=>{e.modalImageURL&&(new Image().src=e.modalImageURL)})},n=new IntersectionObserver(e=>{e.some(e=>e.isIntersecting)&&(n.disconnect(),`requestIdleCallback`in window?requestIdleCallback(t):t())},{rootMargin:`600px 0px`});return n.observe(e),()=>n.disconnect()},[]);let d=e=>i(e),f=()=>i(e=>Math.max(0,e-1)),p=()=>i(e=>Math.min(Q.length-1,e+1));return k.jsxs(r1,{id:e,ref:u,children:[k.jsxs(i1,{children:[k.jsx(`a`,{href:`https://github.com/BoosterTech`,target:`_blank`,rel:`noopener noreferrer`,"aria-label":t.githubProfileLabel,children:k.jsx(c1,{src:sc,alt:``})}),k.jsx(a1,{$lang:n,"data-text":t.header,"aria-label":V[n][2].name,children:t.header})]}),k.jsxs(s1,{role:`region`,"aria-label":t.regionLabel,onKeyDown:e=>{a===null&&(e.key===`ArrowLeft`&&r>0?(e.preventDefault(),f()):e.key===`ArrowRight`&&r<Q.length-1&&(e.preventDefault(),p()))},children:[r>0&&k.jsx(u1,{$left:!0,onClick:f,"aria-label":t.previousLabel,children:k.jsx(ie,{})}),k.jsx(o1,{drag:`x`,dragDirectionLock:!0,dragConstraints:{left:0,right:0},dragElastic:.15,dragMomentum:!1,onDrag:(e,t)=>{Math.abs(t.offset.x)>8&&(c.current=!0)},onDragEnd:(e,t)=>{let{offset:n,velocity:r}=t;Math.abs(n.x)>Math.abs(n.y)&&(n.x<-60||r.x<-400?p():(n.x>60||r.x>400)&&f()),setTimeout(()=>{c.current=!1},150)},children:k.jsx(l1,{style:{"--active-index":r},children:Q.map((e,t)=>k.jsx(n1,{project:e,isActive:t===r,position:t===r?`center`:t<r?`left`:`right`,onClick:()=>{c.current||d(t)},onExpand:e=>{c.current||(l.current=e,o(t))}},e.title.English))})}),r<Q.length-1&&k.jsx(u1,{onClick:p,"aria-label":t.nextLabel,children:k.jsx(te,{})})]}),k.jsx(d1,{children:Q.map((e,n)=>k.jsx(e0,{$active:n===r,onClick:()=>d(n),"aria-label":`${t.goToLabel} ${n+1}`,"aria-current":n===r?`true`:void 0},n))}),k.jsx(D.Suspense,{fallback:null,children:k.jsx(x,{children:s&&k.jsx(s0,{project:s,onClose:()=>o(null),onPrev:()=>o(e=>Math.max(0,e-1)),onNext:()=>o(e=>Math.min(Q.length-1,e+1)),hasPrev:a>0,hasNext:a<Q.length-1,returnFocusRef:l})})})]})},l0=()=>{let{language:e}=A(),{nav:t}=j();return D.useEffect(()=>{let e=window.location.hash.slice(1);if(!e)return;let t=()=>document.getElementById(e)?.scrollIntoView();return document.readyState===`complete`?t():window.addEventListener(`load`,t,{once:!0}),()=>window.removeEventListener(`load`,t)},[]),k.jsxs(k.Fragment,{children:[k.jsx(`a`,{className:`skip-link`,href:`#main-content`,children:t.skipLinkLabel}),k.jsx(oo,{"aria-hidden":`true`}),k.jsx(no,{}),k.jsxs(tn,{id:`main-content`,children:[k.jsx(t_,{id:V[e][0].slug}),k.jsx(oc,{id:V[e][1].slug}),k.jsx(c0,{id:V[e][2].slug}),k.jsx(ol,{id:V[e][3].slug})]}),k.jsx(ru,{})]})},u0=o.div`
+`,n0=`modulepreload`,r0=function(e){return`/Software_Engineer_Portfolio/`+e},i0={},$={},a0=function(e){return e.pathname.endsWith(`.css`)},o0=function(e,t,n){if(t in e)return e[t];let r=n();if(!r){e[t]=void 0;return}let i=r.then(()=>{e[t]=void 0},n=>{throw delete e[t],n});return e[t]=i,i},s0=function(e,t,n){let r=Promise.resolve();if(t&&t.length>0){let e,i=document.querySelector(`meta[property=csp-nonce]`),a=i?.nonce||i?.getAttribute(`nonce`);r=function(e){return Promise.all(e.map(e=>Promise.resolve(e).then(e=>({status:`fulfilled`,value:e}),e=>({status:`rejected`,reason:e}))))}(t.map(t=>{var r;t=r0(t,n);let i=(r=t,import.meta.resolve?new URL(import.meta.resolve(r)):new URL(r,import.meta.url)),o=a0(i);return o0(i0,i.href,()=>{if(e===void 0){e={all:new Set,styles:new Set};let t=document.getElementsByTagName(`link`);for(let n=t.length-1;n>=0;n--){let r=t[n];e.all.add(r.href),r.rel===`stylesheet`&&e.styles.add(r.href)}}let t=o?e.styles:e.all,n=o?$[i.href]:void 0;if(!n&&t.has(i.href))return;let r=document.createElement(`link`);if(r.rel=o?`stylesheet`:n0,o||(r.as=`script`),r.crossOrigin=``,r.href=i.href,a&&r.setAttribute(`nonce`,a),n&&delete $[i.href],n?.isConnected?n.replaceWith(r):document.head.appendChild(r),o)return new Promise((e,t)=>{let n=a=>{r.removeEventListener(`load`,n),r.removeEventListener(`error`,n),a.type===`error`?($[i.href]=r,t(Error(`Unable to preload CSS for ${i}`))):e(a)};r.addEventListener(`load`,n),r.addEventListener(`error`,n)})})}).filter(e=>e!==void 0))}function i(e){let t=new Event(`vite:preloadError`,{cancelable:!0});if(t.payload=e,window.dispatchEvent(t),!t.defaultPrevented)throw e}return r.then(t=>{for(let e of t||[])e.status===`rejected`&&i(e.reason);return e().catch(i)})},c0=O.lazy(()=>s0(()=>import(`./ProjectModal-BhY9sjTW.js`),__vite__mapDeps([0,1,2]))),l0=({id:e})=>{let{projects:t}=M(),{language:n}=j(),[r,i]=O.useState(1),[a,o]=O.useState(null),c=a===null?null:Q[a],l=O.useRef(!1),u=O.useRef(null),d=O.useRef(null);O.useEffect(()=>{if(navigator.connection?.saveData)return;let e=d.current;if(!e||typeof IntersectionObserver>`u`)return;let t=()=>{s0(()=>import(`./ProjectModal-BhY9sjTW.js`),__vite__mapDeps([0,1,2])),Q.forEach(e=>{e.modalImageURL&&(new Image().src=e.modalImageURL)})},n=new IntersectionObserver(e=>{e.some(e=>e.isIntersecting)&&(n.disconnect(),`requestIdleCallback`in window?requestIdleCallback(t):t())},{rootMargin:`600px 0px`});return n.observe(e),()=>n.disconnect()},[]);let f=e=>i(e),p=()=>i(e=>Math.max(0,e-1)),m=()=>i(e=>Math.min(Q.length-1,e+1));return A.jsxs(i1,{id:e,ref:d,children:[A.jsxs(a1,{children:[A.jsx(`a`,{href:`https://github.com/BoosterTech`,target:`_blank`,rel:`noopener noreferrer`,"aria-label":t.githubProfileLabel,children:A.jsx(l1,{src:sc,alt:``})}),A.jsx(o1,{$lang:n,"data-text":t.header,"aria-label":H[n][2].name,children:t.header})]}),A.jsxs(c1,{role:`region`,"aria-label":t.regionLabel,onKeyDown:e=>{a===null&&(e.key===`ArrowLeft`&&r>0?(e.preventDefault(),p()):e.key===`ArrowRight`&&r<Q.length-1&&(e.preventDefault(),m()))},children:[r>0&&A.jsx(d1,{$left:!0,onClick:p,"aria-label":t.previousLabel,children:A.jsx(ie,{})}),A.jsx(s1,{drag:`x`,dragDirectionLock:!0,dragConstraints:{left:0,right:0},dragElastic:.15,dragMomentum:!1,onDrag:(e,t)=>{Math.abs(t.offset.x)>8&&(l.current=!0)},onDragEnd:(e,t)=>{let{offset:n,velocity:r}=t;Math.abs(n.x)>Math.abs(n.y)&&(n.x<-60||r.x<-400?m():(n.x>60||r.x>400)&&p()),setTimeout(()=>{l.current=!1},150)},children:A.jsx(u1,{style:{"--active-index":r},children:Q.map((e,t)=>A.jsx(r1,{project:e,isActive:t===r,position:t===r?`center`:t<r?`left`:`right`,onClick:()=>{l.current||f(t)},onExpand:e=>{l.current||(u.current=e,o(t))}},e.title.English))})}),r<Q.length-1&&A.jsx(d1,{onClick:m,"aria-label":t.nextLabel,children:A.jsx(S,{})})]}),A.jsx(e0,{children:Q.map((e,n)=>A.jsx(t0,{$active:n===r,onClick:()=>f(n),"aria-label":`${t.goToLabel} ${n+1}`,"aria-current":n===r?`true`:void 0},n))}),A.jsx(O.Suspense,{fallback:null,children:A.jsx(s,{children:c&&A.jsx(c0,{project:c,onClose:()=>o(null),onPrev:()=>o(e=>Math.max(0,e-1)),onNext:()=>o(e=>Math.min(Q.length-1,e+1)),hasPrev:a>0,hasNext:a<Q.length-1,returnFocusRef:u})})})]})},u0=()=>{let{language:e}=j(),{nav:t}=M();return O.useEffect(()=>{let e=window.location.hash.slice(1);if(!e)return;let t=()=>document.getElementById(e)?.scrollIntoView();return document.readyState===`complete`?t():window.addEventListener(`load`,t,{once:!0}),()=>window.removeEventListener(`load`,t)},[]),A.jsxs(A.Fragment,{children:[A.jsx(`a`,{className:`skip-link`,href:`#main-content`,children:t.skipLinkLabel}),A.jsx(oo,{"aria-hidden":`true`}),A.jsx(no,{}),A.jsxs(tn,{id:`main-content`,children:[A.jsx(n_,{id:H[e][0].slug}),A.jsx(oc,{id:H[e][1].slug}),A.jsx(l0,{id:H[e][2].slug}),A.jsx(ol,{id:H[e][3].slug})]}),A.jsx(ru,{})]})},d0=o.div`
   min-height: 100vh;
   display: flex;
   flex-direction: column;
@@ -3134,21 +3134,21 @@ A Software Engineer focused on building modern web applications and AI-powered S
   text-align: center;
   background: var(--color-background);
   color: var(--color-text-primary);
-`,d0=o.h1`
+`,ev=o.h1`
   margin: 0;
   font-size: clamp(1.75rem, 4vw, 2.5rem);
   font-weight: 800;
-`,ev=o.p`
+`,tv=o.p`
   margin: 0;
   max-width: 42ch;
   color: var(--color-text-secondary);
-`,tv=o(X)`
+`,nv=o(Z)`
   margin-top: var(--spacing-sm);
 
   @media (max-width: ${({theme:e})=>e.breakpoint.md}) {
     width: auto;
   }
-`,nv=()=>{let{error:e}=j();return k.jsxs(u0,{role:`alert`,children:[k.jsx(d0,{children:e.title}),k.jsx(ev,{children:e.message}),k.jsx(tv,{as:`button`,$variant:`primary`,onClick:()=>window.location.reload(),children:e.reloadLabel})]})},rv=class extends D.Component{state={hasError:!1};static getDerivedStateFromError(){return{hasError:!0}}componentDidCatch(e,t){console.error(`ErrorBoundary caught:`,e,t.componentStack)}render(){return this.state.hasError?k.jsx(nv,{}):this.props.children}},iv=d`
+`,rv=()=>{let{error:e}=M();return A.jsxs(d0,{role:`alert`,children:[A.jsx(ev,{children:e.title}),A.jsx(tv,{children:e.message}),A.jsx(nv,{as:`button`,$variant:`primary`,onClick:()=>window.location.reload(),children:e.reloadLabel})]})},iv=class extends O.Component{state={hasError:!1};static getDerivedStateFromError(){return{hasError:!0}}componentDidCatch(e,t){console.error(`ErrorBoundary caught:`,e,t.componentStack)}render(){return this.state.hasError?A.jsx(rv,{}):this.props.children}},av=f`
   html {
     box-sizing: border-box;
     scrollbar-gutter: stable;
@@ -3204,7 +3204,7 @@ A Software Engineer focused on building modern web applications and AI-powered S
     background-image: url(${`/Software_Engineer_Portfolio/`}background_dark.webp);
   }
 
-  @media (max-width: ${L.breakpoint.lg}) {
+  @media (max-width: ${R.breakpoint.lg}) {
     body::before {
       background-image: url(${`/Software_Engineer_Portfolio/`}background_light_mobile.webp);
     }
@@ -3319,7 +3319,7 @@ A Software Engineer focused on building modern web applications and AI-powered S
     background: var(--color-primary);
   }
 
-  @media (max-width: ${L.breakpoint.xl}) {
+  @media (max-width: ${R.breakpoint.xl}) {
     /* Hide scrollbar for tablets and mobile devices */
     ::-webkit-scrollbar {
       display: none;
@@ -3358,7 +3358,7 @@ A Software Engineer focused on building modern web applications and AI-powered S
   .portrait-playing *::after {
     animation-play-state: paused !important;
   }
-`,av=p`
+`,ov=m`
 ${nn}
-${iv}
-`;navigator.webdriver&&(s.skipAnimations=!0),st.createRoot(document.getElementById(`root`)).render(k.jsx(D.StrictMode,{children:k.jsx(dt,{children:k.jsx(an,{children:k.jsxs(l,{theme:L,children:[k.jsx(av,{}),k.jsx(y,{features:b,strict:!0,children:k.jsx(rv,{children:k.jsx(l0,{})})})]})})})}));export{F as a,L as i,n_ as n,j as o,X as r,A as s,a_ as t};
+${av}
+`;navigator.webdriver&&(d.skipAnimations=!0),st.createRoot(document.getElementById(`root`)).render(A.jsx(O.StrictMode,{children:A.jsx(dt,{children:A.jsx(an,{children:A.jsxs(l,{theme:R,children:[A.jsx(ov,{}),A.jsx(ee,{features:x,strict:!0,children:A.jsx(b,{reducedMotion:`user`,children:A.jsx(iv,{children:A.jsx(u0,{})})})})]})})})}));export{I as a,R as i,r_ as n,M as o,Z as r,j as s,o_ as t};
