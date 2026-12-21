@@ -61,7 +61,10 @@ backend, no API layer, no auth, no database, no state library. Keep it that way.
 - Horizontal overflow rails use the mask-fade pattern (`overflow-x: auto` +
   `mask-image: linear-gradient(...)` edge fades) — copy an existing rail (marquee,
   explore track, badge row) rather than inventing a fourth variant
-- Respect `prefers-reduced-motion` for animation
+- Respect `prefers-reduced-motion` for animation — including react-scroll:
+  every `Link`/`Button` from react-scroll gets `smooth={!shouldReduceMotion}`
+  (`useReducedMotion` from framer-motion), so reduced-motion users jump
+  instantly instead of riding the 700 ms animation
 - Framer Motion: app is wrapped in `LazyMotion` with the static `domMax`
   feature set and `strict` (`src/index.js`) — `strict` makes using `motion.*`
   a dev-time error, so `m.*` is enforced, not just convention. Don't add an
@@ -127,7 +130,10 @@ backend, no API layer, no auth, no database, no state library. Keep it that way.
   to duration); its caption is kept visible ~3.5 s after `ended` via a timer
   as a scroll nudge. No `poster` attr on the video — it eagerly downloads a
   ~14 KB still that never paints (the element is opacity-0 until `playing`,
-  and `ProfileImage` underneath is already the idle face)
+  and `ProfileImage` underneath is already the idle face). While playing, a
+  `PortraitStopButton` replaces the play button in the same corner — WCAG
+  2.2.2 requires a visible, keyboard-reachable stop; keep it (clicking the
+  video itself is only the mouse convenience path)
 - Tree-wide state changes go through `startTransition`: `toggleTheme`
   (~0.7 s) and `setLanguage` (~1.5 s) re-render/re-style the whole document —
   measured under 4× CPU throttle. Wrap any future provider setter with the
