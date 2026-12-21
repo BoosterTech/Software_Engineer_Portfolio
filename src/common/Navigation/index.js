@@ -197,6 +197,7 @@ const Navigation = () => {
             <StyledScrollLink
               className={activeId === item.slug ? "active" : undefined}
               aria-current={activeId === item.slug ? "location" : undefined}
+              aria-label={isCompact ? item.name : undefined}
               data-testid={`nav-link-${item.slug}`}
               href={`#${item.slug}`}
               to={item.slug}
