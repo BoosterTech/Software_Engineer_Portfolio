@@ -8,9 +8,10 @@ const expected = Object.keys(translations).sort();
 const keyPaths = (obj, prefix = "") =>
   Object.entries(obj).flatMap(([key, value]) => {
     const path = prefix ? `${prefix}.${key}` : key;
-    return value && typeof value === "object" && !Array.isArray(value)
-      ? keyPaths(value, path)
-      : [path];
+    // Arrays recurse too — index paths (features.0.subtitle) must match
+    // across languages or a field deleted inside a collection passes
+    // undetected (re-audit counterexample).
+    return value && typeof value === "object" ? keyPaths(value, path) : [path];
   });
 
 describe("content language parity", () => {
